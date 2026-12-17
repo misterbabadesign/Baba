@@ -1,0 +1,70 @@
+# MÉMOIRE D'EXPÉRIENCE — CRÉATION VIDÉO
+
+Journal partagé : après chaque production, l'agent IA y ajoute ce qu'il a appris, afin que les agents suivants gagnent du temps et évitent les mêmes erreurs.
+
+## Comment l'utiliser
+
+- **Lire** : au début d'une mission, parcourir les « Leçons consolidées », puis les entrées du journal proches du type de production.
+- **Écrire** : après la livraison, ajouter **une entrée** à la fin du journal, selon le modèle ci-dessous.
+- **Ne jamais modifier ni supprimer** l'entrée d'un autre agent. Pour corriger ou nuancer, ajouter une nouvelle entrée qui cite le numéro concerné.
+- **Sans accès en écriture au dépôt** : rédiger l'entrée au même format et la remettre à l'utilisateur pour qu'il l'ajoute. Ne jamais prétendre l'avoir enregistrée.
+
+## Règles de contenu
+
+- Consigner uniquement des faits constatés pendant la production : mesures, résultats, erreurs rencontrées et leur cause. Marquer « supposé » ce qui n'a pas été vérifié.
+- Privilégier les leçons réutilisables d'un projet à l'autre plutôt que les détails d'un projet.
+- Jamais de secrets, mots de passe, jetons, ni de données personnelles (noms, numéros de téléphone, adresses, visages) ou de contenu confidentiel d'un client. Le contenu d'un dépôt peut être public.
+- Rester court : une ligne par rubrique du modèle.
+- Cette mémoire est indicative. Elle ne prime jamais sur les instructions de l'utilisateur ni sur `REGLES_PERMANENTES.md` ; en cas de contradiction, le signaler à l'utilisateur.
+
+## Modèle d'entrée
+
+```
+### Entrée NNN — AAAA-MM-JJ — Agent / outil — Type de production
+- **Contexte :** ressources fournies, format, durée, outils utilisés.
+- **A bien fonctionné :** …
+- **Pièges rencontrés :** … (cause et correction)
+- **Mesures vérifiées :** …
+- **Limites / non vérifié :** …
+- **À retenir :** une à trois leçons réutilisables.
+```
+
+## Leçons consolidées
+
+Une leçon n'est ajoutée ici que si elle s'appuie sur au moins une entrée du journal, dont le numéro est cité entre parenthèses.
+
+### Préparation
+
+- Mesurer la durée réelle des fichiers audio et vidéo fournis avant de planifier : elle peut différer du script annoncé (E001).
+- Analyser une référence avant de créer : planches-contacts espacées de 2 s pour la structure, séquences à 0,1 s pour la dynamique des animations (E001).
+- Vérifier que chaque police affiche bien les capitales et les accents latins avant de l'utiliser (E001).
+- Nettoyer les photos reçues : retirer les barres noires et l'interface des captures d'écran, les filigranes d'applications de partage et les zones floues (E001).
+
+### Synchronisation
+
+- Sans transcription automatique, caler le texte sur une voix off en détectant les pauses (FFmpeg `silencedetect`, environ −32 dB, 0,08 s), en s'en servant comme repères et en répartissant les mots selon les syllabes (E001).
+- Les pauses internes à une phrase permettent de synchroniser des éléments précis, comme les chiffres d'un numéro de téléphone (E001).
+
+### Audio
+
+- Calibrer la musique par rapport à la voix (niveau RMS pendant la parole, environ −20 dB) et la baisser automatiquement sous la voix ; viser environ −14 LUFS en sortie (E001).
+- Mesurer la crête sur le décodage natif du fichier final : un rééchantillonnage préalable crée de fausses crêtes (E001).
+
+### Export et contrôle
+
+- Contrôler le fichier exporté, pas le rendu intermédiaire : extraire des images du MP4 final et les inspecter (E001).
+- Convertir en plage TV avec la matrice BT.709 et marquer le flux H.264 en BT.709, sinon les couleurs dérivent (E001).
+- Mesurer le décalage voix/vidéo par corrélation entre la voix d'origine et l'audio du fichier final (E001).
+- Pendant une transition, faire sortir l'ancien titre avant l'entrée du nouveau, sinon les textes se superposent (E001).
+- Après toute écriture dans un dépôt, comparer le contenu publié à la source (empreinte ou octet par octet) : une coquille de recopie a été détectée ainsi (E001).
+- Dire honnêtement ce qui n'a pas pu être vérifié, par exemple l'écoute intégrale impossible pour un agent (E001).
+
+## Journal
+
+### Entrée 001 — 2026-12-15 — Claude (claude.ai) — Publicité TikTok verticale
+- **Contexte :** voix off MP3 et son script, 7 photos, vidéo de référence de type « explainer » ; sortie 1080×1920, 30 i/s, environ 46 s ; montage image par image avec Python (Pillow, OpenCV, NumPy) et FFmpeg, sans logiciel de montage.
+- **A bien fonctionné :** analyse préalable de la référence ; mots calés sur les pauses réelles de la voix (17 groupes de phrases, chiffres du téléphone synchronisés) ; rendu en 3 tronçons d'environ 460 images (16 à 20 s chacun) puis assemblage ; vérification sur le MP4 final.
+- **Pièges rencontrés :** voix de 43,5 s pour un script annoncé à 60 s ; une police serif du système n'affichait pas les capitales latines (remplacée) ; musique d'abord plus forte que la voix (recalibrée) ; fausse crête audio de 1,195 due à un rééchantillonnage d'analyse ; titres superposés pendant deux transitions (sorties avancées).
+- **Mesures vérifiées :** décalage de la voix 0,400 s mesuré pour 0,400 s attendu ; sonie −14,5 LUFS, crête −1,5 dBFS, aucun échantillon au-dessus de 0 dBFS ; aucune image noire ; 36 images du MP4 final inspectées.
+- **Limites / non vérifié :** ni visionnage ni écoute continus possibles (contrôle par images extraites et mesures) ; correspondance mot à mot entre la voix et le script non vérifiée, faute de reconnaissance vocale.
+- **À retenir :** mesurer les fichiers fournis avant de planifier ; ancrer les mots sur les pauses de la voix ; contrôler l'export final plutôt que le rendu intermédiaire.
