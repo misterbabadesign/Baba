@@ -33,12 +33,17 @@ Confirmer au producteur uniquement les fichiers réellement ouverts (R-HON).
 
 | Skill | À activer quand | Passe avant | Statut dominant |
 | --- | --- | --- | --- |
-| `synchro-voix-animation` | Voix off ou chanson fournie, texte à caler sur l'audio | `animation-typographique` (la voix ancre le timing) | Testée (E001) |
+| `direction-artistique` | Création libre ou semi-libre, avant le storyboard | Tous les autres Skills de conception | Documentée |
+| `retention-storytelling` | Tout récit : accroche, progression, fin, CTA | `animation-typographique` et `transitions` sur le choix des effets | Documentée |
+| `animation-typographique` | Titres, chiffres, textes animés | — | Documentée |
+| `transitions` | Plusieurs scènes enchaînées | — | Documentée |
+| `synchro-voix-animation` | Voix off ou chanson fournie, texte à caler sur l'audio | `animation-typographique` et `transitions` (la voix ancre le timing) | Testée (E001) |
+| `sound-design-musique` | Tout projet avec son : voix, musique, effets | — ; le calage reste à `synchro-voix-animation` | Testée et documentée |
 | `export-controle-technique` | Toute vidéo, avant livraison | — (dernier maillon) | Testée (E001) |
-| `animation-typographique` | Titres, chiffres, textes animés | `retention-storytelling` sur le choix des effets | Documentée |
-| `retention-storytelling` | Tout récit : accroche, progression, fin, CTA | — | Documentée |
 
-Autres compétences à construire (non créées, voir « Reste à faire » du rapport de la branche) : direction artistique, transitions, sound design, identité visuelle et intégration portrait/logo, compositing 2D/3D.
+Ordre habituel d'une production : conception (`direction-artistique`, `retention-storytelling`), réalisation (`animation-typographique`, `transitions`, `synchro-voix-animation`, `sound-design-musique`), contrôle (`export-controle-technique`).
+
+Compétences encore à construire (voir le rapport de la branche) : identité visuelle et intégration portrait/logo, compositing et animation 2D/3D, éclairage et volumes, montage et finition, publicité et communication, écriture de scripts et voix off.
 
 ## 3. Protocoles de tâche (couche 3)
 
