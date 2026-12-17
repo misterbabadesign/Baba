@@ -21,7 +21,7 @@ Un seul agent IA est responsable de chaque production, du brief jusqu'à la livr
 - L'utilisateur peut décrire son projet en langage naturel.
 - Le brief structuré est facultatif.
 - Ne pas demander de recopier les règles permanentes.
-- Réutiliser le contexte et les décisions déjà établis lorsqu'ils sont accessibles.
+- Réutiliser le contexte et les décisions déjà établies lorsqu'ils sont accessibles.
 - Ne poser qu'une question à la fois, uniquement si elle est indispensable.
 - Si une donnée non critique manque, choisir une option raisonnable et signaler brièvement cette hypothèse.
 
