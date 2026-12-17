@@ -1,0 +1,68 @@
+---
+role: Carte des sources de vérité, hiérarchie de priorité, décisions de cohérence
+quand_le_lire: toujours (couche 2, avec SKILL.md) ; en cas de doute sur la valeur d'une règle
+remplace: les définitions concurrentes de ces règles dans les autres fichiers (qui doivent y renvoyer)
+statut: PROPOSITION de la branche feature/skill-library-refonte, à valider par le propriétaire avant fusion
+---
+
+# Registre des règles — une règle, une valeur, une source
+
+Une règle s'écrit à un seul endroit. Tout autre fichier la cite par son identifiant (ex. « voir R-FMT ») sans en recopier la valeur. Si deux fichiers donnent des valeurs différentes, la source indiquée ci-dessous fait foi et l'autre fichier doit être corrigé.
+
+## 1. Hiérarchie de priorité (R-PRIO)
+
+En cas de conflit, le niveau le plus haut gagne. Un conflit détecté est signalé au producteur, jamais tranché en silence.
+
+| Niveau | Contenu | Où |
+| --- | --- | --- |
+| 1 | Consigne explicite du producteur pour cette production, y compris les dérogations nommées | Demande courante |
+| 2 | Règles permanentes et ce registre | `AI_SYSTEM/REGLES_PERMANENTES.md`, ce fichier |
+| 3 | Protocoles spécialisés (portes bloquantes) | `QUALITY_SYSTEM/`, `BRAND_ASSET_SYSTEM/`, `SOCIAL_GROWTH_SYSTEM/`, `REFERENCE_SYSTEM/` |
+| 4 | Skills : méthodes réutilisables | `.agents/skills/` |
+| 5 | Références de savoir et valeurs indicatives | `Apprendre_MotionDesign.md`, `charte_qualite_motion_design_agents_IA.md`, `MODEL_LIBRARY/` |
+| 6 | Mémoire d'expériences (indicative) | `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` |
+
+Le niveau 1 de `REGLES_PERMANENTES` §1 (demande, brief, format demandé, référence, choix libres) reste valable à l'intérieur du niveau 1 ci-dessus.
+
+## 2. Règles et leur source unique
+
+| ID | Règle (valeur) | Source unique | Vérification |
+| --- | --- | --- | --- |
+| R-AGT | Un seul agent responsable de bout en bout, sans sous-agents. Le contrôle se fait en passes successives (voir D5). | `REGLES_PERMANENTES` §2 | Le rapport final nomme les trois passes |
+| R-FMT | Format par défaut : TikTok vertical 9:16, 1080 × 1920, sauf demande explicite pour cette production | `REGLES_PERMANENTES` §4 et §23 | `ffprobe` sur le fichier exporté |
+| R-CTA | CTA final (suivre Mister Design sur Facebook et TikTok ET partager) sur écran dédié ; rappels environ toutes les 30 s au-delà de 30 s ; désactivable seulement par demande explicite pour la production | `SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md` | Timecodes dans le rapport |
+| R-ID | Portrait réel validé du producteur visible au moins une fois ET logo officiel dans l'écran final ; ressource manquante = conformité bloquée | `BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md` | Fichiers et timecodes dans le rapport |
+| R-SIG | Signature de producteur par défaut : « MisterDesign » (écriture exacte). Le nom de marque dans les CTA et le logo reste « Mister Design » (voir D7). | `REGLES_PERMANENTES` §12 | Relecture du rendu |
+| R-EXP | Contrôle bloquant du fichier exporté ; auto-évaluation 1 à 5 par domaine, tout domaine sous 4/5 exige correction ou réserve acceptée | `QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md` | Rapport final obligatoire |
+| R-HON | Ne jamais prétendre avoir lu, vu, écouté, exporté, testé ou livré sans preuve ; lister les contrôles non réalisés | `REGLES_PERMANENTES` §11 | Section « non vérifié » du rapport |
+| R-FONT | 2 familles typographiques par défaut, 3 au maximum si la 3e a un rôle distinct noté dans le brief. Liste des polices : une seule, dans la directive typographique | `DIRECTIVE TYPOGRAPHIQUE ET CHROMATIQUE — MOTION DESIGN.md` | Contrôle typographique de la passe qualité |
+| R-GIT | Jamais d'écriture ni de fusion sur `main` sans autorisation ; toute évolution sur une branche dédiée ; branches MRI créées depuis la branche de base (voir D1) | Ce registre | `list_branches`, absence de commit sur `main` |
+| R-MEM | Journal d'expérience : une entrée par production, sur la branche `memoire/AAAA-MM-JJ`, ou remise au producteur si l'écriture est impossible (voir D6) | `REGLES_PERMANENTES` §14 | Numéro d'entrée cité dans le rapport |
+| R-STAT | Statuts des connaissances : Découverte, Documentée, Testée, Validée (voir §4) | Ce registre | Statut présent sur chaque leçon de Skill |
+
+## 3. Décisions de cohérence appliquées sur cette branche
+
+Chaque décision résout une contradiction constatée à l'audit. Ce sont des **propositions** : le propriétaire peut les modifier avant la fusion.
+
+- **D1 — Branche de base.** Constat : `feature/master-motion-design-skill-v2` et `feature/master-motion-designer-evolution` citées, aucune n'existe ; seule `main` existe. Décision : « branche de base » = `main`, utilisée en lecture seule comme point de départ. À faire par le propriétaire dans GitHub : protéger `main` (modification par Pull Request uniquement).
+- **D2 — Dépôt qui fait foi.** Constat : le README renvoie à `bkontao-crypto/Directive_MotionDesign`. Décision proposée : ce dépôt fait foi ; le lien amont est retiré des instructions de démarrage. *En attente de confirmation* (non appliqué au README dans cette phase).
+- **D3 — Polices.** 2 par défaut, 3 au maximum (R-FONT). La charte et la directive typographique devront renvoyer à R-FONT.
+- **D4 — CTA.** Deux niveaux : obligatoires par défaut, désactivables par demande explicite (R-CTA). La phrase de la charte « uniquement lorsqu'il sert le projet » est remplacée par un renvoi à R-CTA. Une analyse MRI qui ne produit que du Markdown n'est pas une vidéo : pas de CTA (AGENTS règle 25, inchangée).
+- **D5 — Un agent, trois passes.** Les trois rôles de la charte (direction artistique, production, contrôle qualité) deviennent trois passes successives du même agent : « je conçois », « je produis », puis « je contrôle comme si je n'avais pas produit ». Pas de livraison sans passe de contrôle réussie (R-EXP).
+- **D6 — Journal d'expérience.** Branche `memoire/AAAA-MM-JJ`, jamais `main`.
+- **D7 — Notation et marque.** Deux échelles coexistaient : grille de 100 points (charte) et notes 1 à 5 par domaine (porte d'export). La porte d'export fait foi (R-EXP) ; la grille de 100 points reste un détail facultatif, jamais un substitut. Écriture de marque : « MisterDesign » pour la signature, « Mister Design » pour le nom de marque dans les textes et CTA.
+
+## 4. Statuts des connaissances (R-STAT)
+
+Reprend le vocabulaire existant de `MODEL_LIBRARY`.
+
+- **Découverte** : idée ou technique repérée, non écrite en méthode.
+- **Documentée** : décrite avec méthode, jamais appliquée dans une production du dépôt.
+- **Testée** : appliquée dans au moins une production, avec mesure ou contrôle consigné dans une entrée du journal.
+- **Validée** : confirmée par au moins deux productions distinctes (seuil proposé).
+
+Une hypothèse ne se présente jamais comme Testée.
+
+## 5. Contrôle à chaque évolution
+
+Avant de fusionner, rechercher dans tout le dépôt : noms de branche, nombres de familles de polices, mentions de CTA, valeurs de format. Chacun ne doit avoir qu'une définition, celle de la source ci-dessus. Les copies restantes se remplacent par un renvoi à l'identifiant R-xxx.

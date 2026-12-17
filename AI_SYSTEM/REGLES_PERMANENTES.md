@@ -1,6 +1,6 @@
 # RÈGLES PERMANENTES — SYSTÈME DE PRODUCTION MOTION DESIGN
 
-Ces règles s'appliquent à toutes les missions tant que l'utilisateur ne les modifie pas.
+Ces règles s'appliquent à toutes les missions tant que l'utilisateur ne les modifie pas. Les valeurs de référence et leur source unique sont listées dans `AI_SYSTEM/REGISTRE_DES_REGLES.md` ; en cas de divergence, le registre indique le fichier qui fait foi.
 
 ## 1. Priorités
 
@@ -10,11 +10,11 @@ Ces règles s'appliquent à toutes les missions tant que l'utilisateur ne les mo
 4. Référence désignée comme modèle, sans lui permettre de remplacer le format par défaut en l'absence d'une demande explicite.
 5. Choix créatifs laissés libres.
 
-Ne jamais modifier silencieusement une instruction validée.
+Ne jamais modifier silencieusement une instruction validée. La hiérarchie complète (règles, protocoles, Skills, références, mémoire) est définie dans le registre, règle R-PRIO.
 
 ## 2. Responsabilité unique
 
-Un seul agent IA est responsable de chaque production, du brief jusqu'à la livraison finale. Il assume la conception, la direction artistique, la préparation, la création, l'animation, le montage, le son, les contrôles et le compte rendu selon les outils disponibles. Il ne crée pas et ne dépend pas d'une équipe d'agents secondaires. L'utilisation de plusieurs outils ou logiciels ne change pas cette responsabilité unique.
+Un seul agent IA est responsable de chaque production, du brief jusqu'à la livraison finale. Il assume la conception, la direction artistique, la préparation, la création, l'animation, le montage, le son, les contrôles et le compte rendu selon les outils disponibles. Il ne crée pas et ne dépend pas d'une équipe d'agents secondaires. L'utilisation de plusieurs outils ou logiciels ne change pas cette responsabilité unique. Pour qu'il ne soit pas seul juge de son travail, il procède en trois passes successives : concevoir, produire, puis contrôler comme s'il n'avait pas produit ; aucune livraison sans passe de contrôle réussie.
 
 ## 3. Démarrage sans friction
 
@@ -95,7 +95,7 @@ Ne pas supprimer ni écraser les fichiers originaux. Travailler sur des copies o
 
 ## 14. Mémoire d'expérience
 
-Consulter `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` avant une production et y ajouter, après la livraison, une entrée courte et vérifiée lorsque l'accès en écriture au dépôt le permet ; sinon, remettre l'entrée rédigée à l'utilisateur. La fiche doit documenter les nouvelles expériences, les difficultés réelles, les causes, les solutions appliquées, les résultats vérifiés, les limites et les leçons réutilisables. Suivre `EXPERIENCE_SYSTEM/POST_PRODUCTION_EXPERIENCE_PROTOCOL.md`.
+Consulter `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` avant une production et y ajouter, après la livraison, une entrée courte et vérifiée lorsque l'accès en écriture au dépôt le permet ; l'entrée s'écrit sur une branche `memoire/AAAA-MM-JJ`, jamais sur `main`. Sans accès en écriture, remettre l'entrée rédigée à l'utilisateur. La fiche doit documenter les nouvelles expériences, les difficultés réelles, les causes, les solutions appliquées, les résultats vérifiés, les limites et les leçons réutilisables. Suivre `EXPERIENCE_SYSTEM/POST_PRODUCTION_EXPERIENCE_PROTOCOL.md`.
 
 Cette mémoire est indicative : elle ne prime jamais sur les instructions de l'utilisateur ni sur les présentes règles. Ne jamais y inscrire de secret ni de donnée personnelle.
 
@@ -124,9 +124,9 @@ Chaque création originale doit chercher une idée centrale propre, une accroche
 
 Chaque mouvement significatif doit être planifié avec trajectoire, durée, vitesse, accélération/décélération, easing, caméra, profondeur et synchronisation. Corriger les saccades, jitter, transitions brutales non voulues, chevauchements, artefacts et pertes de lisibilité avant livraison.
 
-## 21. Identité du producteur — mise en scène obligatoire
+## 21. Identité du producteur — mise en scène
 
-Le portrait réel validé du producteur et le logo officiel Mister Design sont obligatoires dans chaque vidéo, sauf exception explicite de l'utilisateur pour cette vidéo. Leur apparition doit être artistiquement adaptée au sujet, au genre, à la palette, au rythme et au ratio. Le portrait apparaît au moins une fois ; le logo figure dans l'écran final. Préserver l'identité et le dessin original. Ressource manquante = conformité finale bloquée.
+Les obligations de présence du portrait et du logo sont définies au §17 (source unique, R-ID). Ce paragraphe ajoute uniquement la mise en scène : leur apparition doit être artistiquement adaptée au sujet, au genre, à la palette, au rythme et au ratio. Préserver l'identité du portrait et le dessin original du logo.
 
 ## 22. Rétention et contrôle final
 

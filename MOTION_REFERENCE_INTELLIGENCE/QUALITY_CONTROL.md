@@ -47,7 +47,7 @@
 ## F. Git et livraison
 
 - [ ] La branche est nommée selon la convention.
-- [ ] La branche est créée depuis feature/master-motion-designer-evolution.
+- [ ] La branche est créée depuis la branche de base définie dans `AI_SYSTEM/REGISTRE_DES_REGLES.md` (R-GIT, décision D1).
 - [ ] Aucun commit n'a été effectué sur main.
 - [ ] Aucun merge n'a été effectué.
 - [ ] Le commit et le push sont confirmés.
