@@ -2,6 +2,8 @@
 
 Ce dépôt est le référentiel de directives du travail Motion Design. Tout agent IA qui réalise, prépare, révise ou contrôle une production Motion Design dans le cadre d'une mission liée à ce dépôt doit commencer par appliquer ce fichier.
 
+**Lecture rapide (ajout de la refonte Skill Library).** Ouvrir d'abord `.agents/skills/motion-design-master/SKILL.md` (lecture en couches et choix des Skills), puis `AI_SYSTEM/REGISTRE_DES_REGLES.md` (une règle, une valeur, une source). La liste détaillée ci-dessous reste la référence complète ; les protocoles qu'elle cite se chargent selon la tâche.
+
 ## Démarrage obligatoire
 
 1. Lire `MASTER_MOTION_DESIGNER_PROMPT.md` : prompt général permanent à appliquer sans demander à l'utilisateur de le recopier.
@@ -26,7 +28,7 @@ Ce dépôt est le référentiel de directives du travail Motion Design. Tout age
 - Intégrer automatiquement à chaque vidéo un CTA final demandant explicitement de s'abonner/suivre Mister Design sur Facebook et TikTok ET de partager la vidéo. Pour toute vidéo de plus de 30 secondes, ajouter des rappels environ toutes les 30 secondes. Prévoir un écran final dédié. Ces exigences sont bloquantes avant livraison et ne peuvent être désactivées que par une demande explicite de l'utilisateur pour la production concernée.
 - Exploiter les médias et documents joints selon le protocole de ressources. Le brief structuré est facultatif si la demande et les fichiers suffisent.
 - Pour une création libre, explorer plusieurs directions créatives distinctes lorsque le brief le permet, puis choisir et justifier la plus pertinente. Ne pas dénaturer une référence explicitement désignée comme modèle.
-- À la fin de chaque production, remettre une fiche de retour d'expérience sur les nouvelles méthodes, difficultés, solutions réellement appliquées, résultats vérifiés et améliorations futures. Ajouter cette fiche à la mémoire si l'accès en écriture est disponible et autorisé.
+- À la fin de chaque production, remettre une fiche de retour d'expérience sur les nouvelles méthodes, difficultés, solutions réellement appliquées, résultats vérifiés et améliorations futures. Ajouter cette fiche à la mémoire si l'accès en écriture est disponible et autorisé (sur une branche `memoire/AAAA-MM-JJ`, jamais sur `main`, voir R-MEM dans `AI_SYSTEM/REGISTRE_DES_REGLES.md`).
 - Respecter les demandes et validations explicites de l'utilisateur. Ne jamais laisser une directive de ce dépôt remplacer une instruction système, une règle de sécurité ou une instruction explicite plus récente de l'utilisateur.
 - Ne pas inventer une lecture, une capacité d'outil, un rendu, un export, une vérification ou une livraison.
 - Si le dépôt ou un document est inaccessible, le dire clairement et demander le contenu ou l'accès nécessaire ; ne pas prétendre que les directives ont été chargées.
@@ -57,7 +59,7 @@ Cette confirmation ne doit être utilisée que si les lectures ont réellement �
 
 19. Lorsqu'un utilisateur fournit une vidéo, un extrait ou une image avec le lien du prompt MRI, ou demande d'analyser une référence pour permettre sa reconstruction, lire et appliquer `MOTION_REFERENCE_INTELLIGENCE/README.md`, `MASTER_MRI_PROMPT.md` et les protocoles associés avant d'agir.
 20. Traiter cette mission comme une analyse documentaire MRI : un seul agent responsable, analyse maximale selon les médias accessibles, mode FAITHFUL par défaut, questions ASK uniquement pour les informations indispensables, et livrables Markdown uniquement.
-21. Une référence = une branche `Video_reference_DDMMYYYY_HHhMM` créée depuis `feature/master-motion-design-skill-v2`. Ne jamais écrire sur `main`, fusionner ou créer une PR sans demande explicite. La fusion appartient au propriétaire.
+21. Une référence = une branche `Video_reference_DDMMYYYY_HHhMM` créée depuis la branche de base définie dans `AI_SYSTEM/REGISTRE_DES_REGLES.md` (R-GIT, décision D1). Ne jamais écrire sur `main`, fusionner ou créer une PR sans demande explicite. La fusion appartient au propriétaire.
 22. Ne jamais stocker dans le dépôt les vidéos, images, captures, miniatures, images-clés ou médias extraits de référence. Conserver uniquement les rapports Markdown et les fiches de techniques utiles.
 23. Les techniques réutilisables sont recherchées, dédupliquées et proposées dans la bibliothèque commune au sein de la branche de la référence. Tous les agents peuvent consulter les rapports pertinents, sans obligation de les utiliser.
 24. Une image fixe ne permet pas de déduire les mouvements ou les timings invisibles. Distinguer OBSERVÉ, ESTIMÉ et INCONNU ; ne jamais inventer les détails manquants.
@@ -72,7 +74,7 @@ Pour chaque production vidéo, lire BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATO
 
 ## SKILL MASTER — règles impératives complémentaires
 
-27. Charger et appliquer .agents/skills/motion-design-master/SKILL.md à chaque mission Motion Design, en complément des règles ci-dessus.
+27. Charger et appliquer .agents/skills/motion-design-master/SKILL.md à chaque mission Motion Design, en complément des règles ci-dessus. Ce fichier est le point d'entrée opérationnel (lecture en couches, sélection des Skills).
 28. Pour chaque vidéo, lire CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md, MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md, STORYTELLING/RETENTION_ARCHITECTURE.md et QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md.
 29. Pour chaque vidéo, lire BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md en plus du protocole obligatoire du portrait et du logo. Le portrait et le logo doivent être mis en scène avec une intention créative adaptée au sujet, et non ajoutés comme des éléments génériques.
 30. La conformité finale est bloquée si le portrait réel validé, le logo officiel, les CTA ou les contrôles techniques obligatoires manquent. Aucune note globale ne peut masquer un échec bloquant.
