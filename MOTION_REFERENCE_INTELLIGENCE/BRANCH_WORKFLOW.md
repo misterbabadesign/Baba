@@ -2,11 +2,9 @@
 
 ## 1. Branche de base
 
-Toutes les branches d'analyse MRI sont créées depuis :
+Toutes les branches d'analyse MRI sont créées depuis la branche de base définie dans `AI_SYSTEM/REGISTRE_DES_REGLES.md` (R-GIT).
 
-`feature/master-motion-design-skill-v2`
-
-Cette branche contient les protocoles MRI et la bibliothèque de connaissances de référence. Ne pas utiliser `main` comme branche de travail directe.
+Cette branche doit contenir les protocoles MRI et la bibliothèque de connaissances de référence. Ne jamais écrire directement sur `main`.
 
 Si la branche de base est absente, inaccessible ou ne contient pas la version requise de MRI, arrêter les écritures et demander une décision au propriétaire.
 

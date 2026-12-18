@@ -6,11 +6,15 @@ Référentiel évolutif pour guider un agent IA unique dans la conception, la r�
 
 L'utilisateur peut transmettre le lien du dépôt et sa demande en langage naturel, sans recopier le prompt général à chaque création :
 
-**https://github.com/bkontao-crypto/Directive_MotionDesign**
+**https://github.com/misterbabadesign/Baba**
 
 L'agent doit commencer par lire [`AGENTS.md`](AGENTS.md), puis [`MASTER_MOTION_DESIGNER_PROMPT.md`](MASTER_MOTION_DESIGNER_PROMPT.md) et [`PROMPT_DEMARRAGE_UNIQUE.md`](PROMPT_DEMARRAGE_UNIQUE.md). Il doit confirmer les fichiers réellement consultés.
 
 **Limite technique importante :** un lien GitHub ne force pas automatiquement tous les agents externes à lire le dépôt. L'environnement de l'agent doit pouvoir ouvrir le dépôt ou charger ses instructions de projet. Si ce n'est pas possible, l'agent doit le dire et demander l'accès ou les fichiers, sans prétendre avoir chargé les directives.
+
+## Origine et source de vérité
+
+Ce dépôt, `misterbabadesign/Baba`, fait foi. Le dépôt `bkontao-crypto/Directive_MotionDesign` est l'amont historique : les évolutions se font ici. Les règles et leur source unique sont listées dans [`AI_SYSTEM/REGISTRE_DES_REGLES.md`](AI_SYSTEM/REGISTRE_DES_REGLES.md). Pour lire le dépôt par couches, ouvrir d'abord [`.agents/skills/motion-design-master/SKILL.md`](.agents/skills/motion-design-master/SKILL.md).
 
 ## Un seul agent, de bout en bout
 
@@ -41,7 +45,16 @@ Voir [`RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md`](RESOURCE_SYSTEM/R
 
 Pour chaque vidéo, le portrait réel validé du producteur et le logo Mister Design sont obligatoires. Le portrait doit apparaître de manière visible et soignée au moins une fois ; le logo doit figurer dans l'écran final. Leur mise en scène est conçue spécialement pour le sujet, le style, le rythme et le format de chaque production. Les fichiers personnels restent privés et ne sont pas publiés dans ce dépôt sans autorisation. Une ressource inaccessible bloque la validation finale. Les vidéos de référence servent à analyser les mouvements, le rythme et les principes d'apparition, sans copier les éléments protégés de tiers.
 
-## Skill opérationnel et contrôle d'excellence\n\n- [Skill Master Motion Design](.agents/skills/motion-design-master/SKILL.md) — point d'entrée opérationnel à charger pour chaque production.\n- [Creative Surprise Engine](CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md) — originalité, moment signature et anti-répétition.\n- [Motion Engine](MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md) — mouvements, trajectoires, easing et synchronisation.\n- [Retention Architecture](STORYTELLING/RETENTION_ARCHITECTURE.md) — accroche, progression, point culminant et conclusion.\n- [Intégration cinématique du producteur](BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md) — portrait et logo mis en scène selon chaque projet.\n- [Export Verification Gate](QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md) — contrôle bloquant du fichier final.\n\n## Documents principaux
+## Skill opérationnel et contrôle d'excellence
+
+- [Skill Master Motion Design](.agents/skills/motion-design-master/SKILL.md) — point d'entrée opérationnel à charger pour chaque production.
+- [Creative Surprise Engine](CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md) — originalité, moment signature et anti-répétition.
+- [Motion Engine](MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md) — mouvements, trajectoires, easing et synchronisation.
+- [Retention Architecture](STORYTELLING/RETENTION_ARCHITECTURE.md) — accroche, progression, point culminant et conclusion.
+- [Intégration cinématique du producteur](BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md) — portrait et logo mis en scène selon chaque projet.
+- [Export Verification Gate](QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md) — contrôle bloquant du fichier final.
+
+## Documents principaux
 
 - [`AGENTS.md`](AGENTS.md) — point d'entrée obligatoire.
 - [`MASTER_MOTION_DESIGNER_PROMPT.md`](MASTER_MOTION_DESIGNER_PROMPT.md) — prompt général permanent à stocker dans le dépôt.
@@ -105,7 +118,7 @@ Le protocole `CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md` est 
 - `Photo du producteur ou  tu peux proposer/` — portraits validés et propositions de références de portrait à faire approuver.
 - `Les Logos/` — logos fournis par le propriétaire, avec leurs variantes de couleurs et versions adaptées aux différents fonds.
 
-Ces dossiers contiennent des README et peuvent être vides au départ. Les fichiers personnels ne doivent pas être publiés dans ce dépôt public sans autorisation.
+Ces dossiers contiennent un README et les fichiers dont le propriétaire a autorisé la publication (décision D8 du registre). Tout nouveau fichier personnel ne doit pas être publié dans ce dépôt public sans autorisation.
 
 Voir `CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md` pour les règles complètes.
 
@@ -123,15 +136,13 @@ MRI transforme les vidéos, extraits et images de référence en rapports Markdo
 - [Contrôle qualité MRI](MOTION_REFERENCE_INTELLIGENCE/QUALITY_CONTROL.md)
 - [Bibliothèque de rapports et techniques](MODEL_LIBRARY/README.md)
 
-Chaque référence dispose de sa branche `Video_reference_DDMMYYYY_HHhMM`, créée depuis `feature/master-motion-design-skill-v2`. L'agent ne touche pas à `main` et ne fusionne jamais. Le propriétaire garde la décision de fusion.
+Chaque référence dispose de sa branche `Video_reference_DDMMYYYY_HHhMM`, créée depuis la branche de base définie dans le registre des règles (R-GIT). L'agent ne touche pas à `main` et ne fusionne jamais. Le propriétaire garde la décision de fusion.
 
 La bibliothèque conserve uniquement des rapports Markdown et des fiches techniques. Aucune vidéo, image, capture ou image-clé de référence n'est stockée dans le dépôt. Tous les agents peuvent consulter les rapports pertinents, et les techniques utiles sont proposées dans la bibliothèque commune au sein de la branche de référence.
 
 ## Exigences obligatoires à chaque production vidéo
 
-Le Social Growth System impose un CTA final demandant explicitement les deux actions : **s'abonner/suivre Mister Design sur Facebook et TikTok ET partager la vidéo**. Les deux demandes doivent apparaître sur un écran final dédié. Pour les vidéos de plus de 30 secondes, ajouter des rappels environ toutes les 30 secondes. Une absence bloque la validation finale, sauf demande explicite de désactivation par le propriétaire pour la vidéo concernée.
-
-Le portrait réel validé du producteur et le logo personnel Mister Design sont également obligatoires dans chaque vidéo : le portrait apparaît visiblement au moins une fois et le logo figure dans l'écran final. L'agent doit rechercher les fichiers dans les pièces jointes, l'espace privé de production et les dossiers personnels dédiés. Si un fichier est inaccessible, il le demande et bloque la validation finale au lieu de l'omettre. Les fichiers personnels ne sont pas publiés dans ce dépôt public sans autorisation.
+Le CTA social (R-CTA), le portrait et le logo du producteur (R-ID), le format 9:16 (R-FMT) et le contrôle d'export (R-EXP) sont définis une seule fois dans [`AI_SYSTEM/REGISTRE_DES_REGLES.md`](AI_SYSTEM/REGISTRE_DES_REGLES.md). Une absence bloque la validation finale, sauf demande explicite du propriétaire pour la vidéo concernée.
 
 Protocoles de référence :
 - SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md
