@@ -79,4 +79,4 @@ Lire BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md pour chaque vid�
 
 ## Skill et contrôles complémentaires
 
-Appliquer .agents/skills/motion-design-master/SKILL.md, CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md, MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md, STORYTELLING/RETENTION_ARCHITECTURE.md, BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md et QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md. La présence du portrait et du logo ne suffit pas : leur intégration doit être soignée, adaptée au contexte et vérifiée dans le fichier expédié exporté.
+Appliquer .agents/skills/motion-design-master/SKILL.md, CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md, MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md, STORYTELLING/RETENTION_ARCHITECTURE.md, BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md et QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md. La présence du portrait et du logo ne suffit pas : leur intégration doit être soignée, adaptée au contexte et vérifiée dans le fichier exporté.
