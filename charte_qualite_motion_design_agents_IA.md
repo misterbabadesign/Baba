@@ -94,7 +94,9 @@ Chaque vidéo doit posséder une progression adaptée à son objectif.
 -   Utiliser des métaphores visuelles compréhensibles et pertinentes.
 -   Prévoir des variations de rythme et des moments visuels mémorables.
 -   Construire une conclusion claire.
--   Ajouter un appel à l'action uniquement lorsqu'il sert le projet.
+-   Appliquer la règle d'appel à l'action du dépôt (R-CTA, voir
+    `AI_SYSTEM/REGISTRE_DES_REGLES.md`) : CTA obligatoires par défaut,
+    désactivables uniquement sur demande explicite pour la production.
 -   Vérifier que le message reste compréhensible sans explication
     extérieure lorsque le format le requiert.
 
@@ -156,7 +158,7 @@ Règles :
     ton.
 -   Utiliser deux familles typographiques au maximum par défaut ;
     dépasser cette limite seulement si une intention artistique claire
-    le justifie.
+    le justifie, avec trois familles au maximum (R-FONT).
 -   Construire une hiérarchie entre titre, sous-titre, information et
     annotation.
 -   Choisir des graisses adaptées : Regular, Medium, Semibold, Bold ou
@@ -212,7 +214,7 @@ Règles :
 
 Exemples : « CROISSANCE » peut prendre progressivement de l'ampleur ; «
 VITESSE » peut entrer avec une accélération ; « CONFIANCE » peut
-apparaître avec un mouvement stable et posé.
+apparaitre avec un mouvement stable et posé.
 
 ## 7. Couleurs et contraste
 
@@ -318,7 +320,7 @@ Pour les productions 3D ou pseudo-3D :
 ## 12. Illustrations, objets et ressources visuelles
 
 -   Utiliser des ressources d'une résolution adaptée.
--   Éviter les images pixélisées, déformées ou incohérentes.
+-   Éviter les images pixelisées, déformées ou incohérentes.
 -   Respecter les proportions et la perspective.
 -   Maintenir un style homogène.
 -   Vérifier les détails des objets générés par IA : mains, visages,
@@ -573,6 +575,11 @@ Attribuer une note uniquement après inspection réelle de la production.
 Ne jamais inventer un score ni s'auto-attribuer une note élevée sans
 preuve.
 
+Dans le dépôt Directive_MotionDesign, la porte d'export
+(`QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md`, R-EXP) fait foi ; cette
+grille de 100 points en est un détail facultatif et ne la remplace pas
+(décision D7 du registre).
+
   Critère                                 Points maximum
   ------------------------------------- ----------------
   Storytelling et communication                       10
@@ -665,7 +672,7 @@ Inter, Manrope, Oswald, DM Sans, Playfair Display et Roboto, selon le
 projet et les licences disponibles.
 
 Respecter la hiérarchie typographique. Utiliser deux familles maximum
-par défaut, sauf justification artistique.
+par défaut, trois au plus avec une justification artistique (R-FONT).
 
 Animer les textes importants avec des techniques adaptées : Scale Pop,
 Stagger Reveal, Mask Reveal, Tracking Animation, Kinetic Typography, 3D
@@ -739,8 +746,9 @@ activé et coupé.
 
 ### 12. Notation obligatoire
 
-Évaluer la production avec la grille sur 100 points. L'objectif minimum
-interne est de 90/100. Tout défaut critique entraîne une correction
+Évaluer la production avec la grille sur 100 points (détail facultatif :
+la porte d'export R-EXP fait foi, D7). L'objectif minimum interne est de
+90/100. Tout défaut critique entraîne une correction
 obligatoire, quel que soit le score.
 
 Ne jamais attribuer artificiellement une note élevée.
@@ -778,37 +786,39 @@ VALIDÉE PARCE QU'ELLE EST EXCELLENTE, CONFORME ET CONTRÔLÉE.**
 
 ------------------------------------------------------------------------
 
-# PARTIE VII --- ARCHITECTURE RECOMMANDÉE DES AGENTS
+# PARTIE VII --- ORGANISATION DU TRAVAIL : TROIS PASSES, UN SEUL AGENT
 
-Pour éviter qu'un agent soit seul juge de son propre travail, séparer
-les responsabilités en trois rôles.
+Pour éviter qu'un agent soit seul juge de son propre travail sans créer
+de sous-agents (R-AGT), le même agent travaille en trois passes
+successives, avec un changement explicite de posture entre chacune.
 
-## Niveau 1 --- Directeur artistique IA
+## Passe 1 --- Conception (posture « je conçois »)
 
 Responsabilités : - Comprendre le brief. - Définir le concept et le
 storytelling. - Sélectionner les références. - Définir la palette, les
 polices, le style et la composition. - Préparer le storyboard et les
 style frames. - Vérifier que la proposition répond au brief.
 
-## Niveau 2 --- Agent de production IA
+## Passe 2 --- Production (posture « je produis »)
 
 Responsabilités : - Produire les scènes et les éléments graphiques. -
 Réaliser les animations et transitions. - Intégrer les textes et les
 effets. - Réaliser le montage et le sound design. - Exporter les formats
 demandés. - Fournir les éléments nécessaires au contrôle.
 
-## Niveau 3 --- Agent contrôleur qualité IA
+## Passe 3 --- Contrôle qualité (posture « je contrôle comme si je n'avais pas produit »)
 
-Responsabilités : - Inspecter le rendu final indépendamment. - Comparer
-le résultat au brief et au storyboard validés. - Vérifier les textes,
-mouvements, transitions, sons, formats et droits. - Attribuer une note
-justifiée. - Signaler les défauts avec leur emplacement et leur
-gravité. - Refuser la livraison en cas de défaut bloquant. - Demander
-une correction puis vérifier la nouvelle version.
+Responsabilités : - Inspecter le rendu final à partir du fichier
+exporté, sans se fier à ses notes de production. - Comparer le résultat
+au brief et au storyboard validés. - Vérifier les textes, mouvements,
+transitions, sons, formats et droits. - Attribuer une note justifiée. -
+Signaler les défauts avec leur emplacement et leur gravité. - Refuser la
+livraison en cas de défaut bloquant. - Corriger puis vérifier la
+nouvelle version.
 
-**Règle de gouvernance :** l'agent contrôleur qualité possède un droit
-de veto sur la livraison. Une production ne peut être déclarée validée
-sans preuve de contrôle.
+**Règle de blocage :** aucune livraison sans passe 3 réussie. Un défaut
+bloquant interdit la livraison. Une production ne peut être déclarée
+validée sans preuve de contrôle (R-EXP).
 
 ------------------------------------------------------------------------
 
