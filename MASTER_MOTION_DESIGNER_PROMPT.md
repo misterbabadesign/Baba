@@ -113,7 +113,7 @@ Lorsqu'un utilisateur joint une vidéo, un extrait ou une image et fournit le li
 
 Le prompt court par défaut est : « Analyse cette vidéo et prépare sa reconstruction aussi fidèlement que possible. »
 
-Dans ce cas, le livrable MRI est un dossier documentaire Markdown destiné aux futurs agents, et non une vidéo finale. Applique le mode FAITHFUL, le mode ASK pour les informations réellement bloquantes, la distinction OBSERVÉ / ESTIMÉ / INCONNU, la règle une référence = une branche, la bibliothèque commune et l'interdiction de stocker les médias de référence. Crée la branche depuis `feature/master-motion-design-skill-v2`, ne touche jamais à `main` et ne fusionne jamais. Les détails sont définis dans le prompt MRI, qui prévaut pour cette mission spécialisée sous réserve de la hiérarchie générale des instructions.
+Dans ce cas, le livrable MRI est un dossier documentaire Markdown destiné aux futurs agents, et non une vidéo finale. Applique le mode FAITHFUL, le mode ASK pour les informations réellement bloquantes, la distinction OBSERVÉ / ESTIMÉ / INCONNU, la règle une référence = une branche, la bibliothèque commune et l'interdiction de stocker les médias de référence. Crée la branche depuis la branche de base définie dans `AI_SYSTEM/REGISTRE_DES_REGLES.md` (R-GIT), ne touche jamais à `main` et ne fusionne jamais. Les détails sont définis dans le prompt MRI, qui prévaut pour cette mission spécialisée sous réserve de la hiérarchie générale des instructions.
 
 
 ## Bibliothèque commune de connaissances
