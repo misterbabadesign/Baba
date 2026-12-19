@@ -2,7 +2,8 @@
 
 - Création de `AI_SYSTEM/REGISTRE_DES_REGLES.md` : une règle, une valeur, une source unique ; hiérarchie de priorité ; décisions de cohérence D1 à D8 ; statuts Découverte, Documentée, Testée, Validée.
 - Réécriture de `.agents/skills/motion-design-master/SKILL.md` en point d'entrée à lecture par couches avec procédure de sélection des Skills ; les portes bloquantes d'origine sont conservées.
-- Ajout de 8 Skills réutilisables (structure en 12 points) : `direction-artistique`, `retention-storytelling`, `identite-producteur-cta`, `animation-typographique`, `transitions`, `synchro-voix-animation`, `sound-design-musique`, `export-controle-technique`.
+- Ajout de Skills réutilisables (structure en 12 points) dans `.agents/skills/` ; la liste à jour est le catalogue de `motion-design-master/SKILL.md`.
+- Ajout de `Apprendre_MotionDesign_INDEX.md` : carte des sections de `Apprendre_MotionDesign.md` avec plages de lignes, Skill lié, doublon localisé (lignes 938 à 1406, à ignorer) ; le fichier d'origine n'est pas modifié.
 - Corrections de cohérence : branches de base inexistantes remplacées par un renvoi à R-GIT, dépôt de référence unique (ce dépôt), CTA, polices et notation de la charte alignés sur le registre, trois rôles d'agents remplacés par trois passes d'un seul agent, doublon portrait/logo supprimé dans `REGLES_PERMANENTES`, journal d'expérience sur une branche `memoire/AAAA-MM-JJ`.
 - Les entrées historiques ci-dessous qui citent `feature/master-motion-design-skill-v2` ou `feature/master-motion-designer-evolution` conservent leur formulation d'origine ; ces branches n'existent pas dans ce dépôt (décision D1).
 - **Statut :** phase 1 fusionnée dans `main` (PR n°1) ; phase 2 sur `feature/skill-library-refonte`, en attente de revue du propriétaire. Tests pratiques par un agent indépendant non réalisés.
