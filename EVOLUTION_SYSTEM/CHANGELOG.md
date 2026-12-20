@@ -6,7 +6,7 @@
 - Ajout de `Apprendre_MotionDesign_INDEX.md` : carte des sections de `Apprendre_MotionDesign.md` avec plages de lignes, Skill lié, doublon localisé (lignes 938 à 1406, à ignorer) ; le fichier d'origine n'est pas modifié.
 - Corrections de cohérence : branches de base inexistantes remplacées par un renvoi à R-GIT, dépôt de référence unique (ce dépôt), CTA, polices et notation de la charte alignés sur le registre, trois rôles d'agents remplacés par trois passes d'un seul agent, doublon portrait/logo supprimé dans `REGLES_PERMANENTES`, journal d'expérience sur une branche `memoire/AAAA-MM-JJ`.
 - Les entrées historiques ci-dessous qui citent `feature/master-motion-design-skill-v2` ou `feature/master-motion-designer-evolution` conservent leur formulation d'origine ; ces branches n'existent pas dans ce dépôt (décision D1).
-- **Statut :** phase 1 fusionnée dans `main` (PR n°1) ; phase 2 sur `feature/skill-library-refonte`, en attente de revue du propriétaire. Tests pratiques par un agent indépendant non réalisés.
+- **Statut :** phases 1 et 2 fusionnées dans `main` (PR n°1 et n°2). Tests pratiques par un agent indépendant non réalisés.
 
 ## 2026-12-17 — Format de livraison TikTok par défaut rendu impératif
 
