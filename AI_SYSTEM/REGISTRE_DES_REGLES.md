@@ -2,7 +2,7 @@
 role: Carte des sources de vérité, hiérarchie de priorité, décisions de cohérence
 quand_le_lire: toujours (couche 2, avec SKILL.md) ; en cas de doute sur la valeur d'une règle
 remplace: les définitions concurrentes de ces règles dans les autres fichiers (qui doivent y renvoyer)
-statut: branche feature/skill-library-refonte ; D2 et D8 validées par le propriétaire le 2026-12-17, les autres décisions restent des propositions à valider avant fusion
+statut: fusionné dans main (PR n°1 et n°2) ; D2 et D8 validées explicitement par le propriétaire le 2026-12-17 ; D1, D3 à D7 proposées en phase 1 et fusionnées sans validation distincte
 ---
 
 # Registre des règles — une règle, une valeur, une source
