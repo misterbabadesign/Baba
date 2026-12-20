@@ -119,7 +119,7 @@ Pour chaque référence, crée une branche propre nommée :
 - Utilise la date et l'heure de début de mission, avec le fuseau horaire connu.
 - Utilise des caractères ASCII dans le nom Git.
 - En cas de collision, ajoute un suffixe court unique.
-- Crée la branche depuis `feature/master-motion-design-skill-v2`, pas depuis `main`.
+- Crée la branche depuis la branche de base définie dans `AI_SYSTEM/REGISTRE_DES_REGLES.md` (R-GIT).
 - Vérifie que la branche de base existe et contient les directives MRI attendues.
 - N'écrase jamais une branche existante.
 - N'écris jamais sur `main`.

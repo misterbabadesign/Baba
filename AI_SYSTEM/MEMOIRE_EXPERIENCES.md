@@ -50,6 +50,11 @@ Une leçon n'est ajoutée ici que si elle s'appuie sur au moins une entrée du j
 - Calibrer la musique par rapport à la voix (niveau RMS pendant la parole, environ −20 dB) et la baisser automatiquement sous la voix ; viser environ −14 LUFS en sortie (E001).
 - Mesurer la crête sur le décodage natif du fichier final : un rééchantillonnage préalable crée de fausses crêtes (E001).
 
+### Dépôt et Git
+
+- Vérifier l'existence d'une branche (liste des branches) avant de la citer comme base dans une règle (E002).
+- Comparer le contenu publié à la source après chaque écriture ; une réécriture de fichier entier expose aux coquilles de recopie (E002).
+
 ### Export et contrôle
 
 - Contrôler le fichier exporté, pas le rendu intermédiaire : extraire des images du MP4 final et les inspecter (E001).
@@ -68,3 +73,11 @@ Une leçon n'est ajoutée ici que si elle s'appuie sur au moins une entrée du j
 - **Mesures vérifiées :** décalage de la voix 0,400 s mesuré pour 0,400 s attendu ; sonie −14,5 LUFS, crête −1,5 dBFS, aucun échantillon au-dessus de 0 dBFS ; aucune image noire ; 36 images du MP4 final inspectées.
 - **Limites / non vérifié :** ni visionnage ni écoute continus possibles (contrôle par images extraites et mesures) ; correspondance mot à mot entre la voix et le script non vérifiée, faute de reconnaissance vocale.
 - **À retenir :** mesurer les fichiers fournis avant de planifier ; ancrer les mots sur les pauses de la voix ; contrôler l'export final plutôt que le rendu intermédiaire.
+
+### Entrée 002 — 2026-12-17 — Claude (claude.ai) — Refonte documentaire du dépôt (aucune vidéo produite)
+- **Contexte :** audit de cohérence puis refonte du dépôt en bibliothèque de Skills ; lecture et écriture via l'API GitHub, clone local en lecture pour comparer ; branche dédiée, jamais `main`.
+- **A bien fonctionné :** comparaison de la branche à `main` (diff) avant et après chaque écriture ; contrôle octet par octet des fichiers publiés ; catalogue de Skills recoupé avec les dossiers présents ; commits séparés par sujet.
+- **Pièges rencontrés :** les branches de base citées dans les règles n'existaient pas (seule `main`) ; l'outil de publication remplace le fichier entier, donc la recopie manuelle de gros fichiers a introduit des coquilles (une faute d'accord, une expression erronée, deux graphies modifiées), détectées par la comparaison, corrigées sauf les deux graphies admises, signalées ; sortie d'un `cut -c` par octets invalide (remplacée par une recherche sans découpe).
+- **Mesures vérifiées :** catalogue 7 Skills = 7 dossiers ; 7 Skills avec les 12 sections ; chemins `.md` cités tous présents ; fichiers réécrits identiques à la version attendue après correction.
+- **Limites / non vérifié :** aucun agent indépendant n'a testé la sélection des Skills ; commandes FFmpeg des Skills non exécutées ; plusieurs protocoles non relus (`Apprendre_MotionDesign.md`, directive typographique, registre des fonctionnalités).
+- **À retenir :** vérifier l'existence d'une branche avant de la citer dans une règle ; comparer systématiquement le contenu publié à la source ; préférer des fichiers courts pour limiter le risque de recopie.

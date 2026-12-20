@@ -2,7 +2,7 @@
 role: Carte des sources de vérité, hiérarchie de priorité, décisions de cohérence
 quand_le_lire: toujours (couche 2, avec SKILL.md) ; en cas de doute sur la valeur d'une règle
 remplace: les définitions concurrentes de ces règles dans les autres fichiers (qui doivent y renvoyer)
-statut: PROPOSITION de la branche feature/skill-library-refonte, à valider par le propriétaire avant fusion
+statut: branche feature/skill-library-refonte ; D2 et D8 validées par le propriétaire le 2026-12-17, les autres décisions restent des propositions à valider avant fusion
 ---
 
 # Registre des règles — une règle, une valeur, une source
@@ -42,15 +42,16 @@ Le niveau 1 de `REGLES_PERMANENTES` §1 (demande, brief, format demandé, réfé
 
 ## 3. Décisions de cohérence appliquées sur cette branche
 
-Chaque décision résout une contradiction constatée à l'audit. Ce sont des **propositions** : le propriétaire peut les modifier avant la fusion.
+Chaque décision résout une contradiction constatée à l'audit. Celles marquées **validée** ont été confirmées par le propriétaire ; les autres sont des **propositions** qu'il peut modifier avant la fusion.
 
-- **D1 — Branche de base.** Constat : `feature/master-motion-design-skill-v2` et `feature/master-motion-designer-evolution` citées, aucune n'existe ; seule `main` existe. Décision : « branche de base » = `main`, utilisée en lecture seule comme point de départ. À faire par le propriétaire dans GitHub : protéger `main` (modification par Pull Request uniquement).
-- **D2 — Dépôt qui fait foi.** Constat : le README renvoie à `bkontao-crypto/Directive_MotionDesign`. Décision proposée : ce dépôt fait foi ; le lien amont est retiré des instructions de démarrage. *En attente de confirmation* (non appliqué au README dans cette phase).
-- **D3 — Polices.** 2 par défaut, 3 au maximum (R-FONT). La charte et la directive typographique devront renvoyer à R-FONT.
-- **D4 — CTA.** Deux niveaux : obligatoires par défaut, désactivables par demande explicite (R-CTA). La phrase de la charte « uniquement lorsqu'il sert le projet » est remplacée par un renvoi à R-CTA. Une analyse MRI qui ne produit que du Markdown n'est pas une vidéo : pas de CTA (AGENTS règle 25, inchangée).
-- **D5 — Un agent, trois passes.** Les trois rôles de la charte (direction artistique, production, contrôle qualité) deviennent trois passes successives du même agent : « je conçois », « je produis », puis « je contrôle comme si je n'avais pas produit ». Pas de livraison sans passe de contrôle réussie (R-EXP).
-- **D6 — Journal d'expérience.** Branche `memoire/AAAA-MM-JJ`, jamais `main`.
-- **D7 — Notation et marque.** Deux échelles coexistaient : grille de 100 points (charte) et notes 1 à 5 par domaine (porte d'export). La porte d'export fait foi (R-EXP) ; la grille de 100 points reste un détail facultatif, jamais un substitut. Écriture de marque : « MisterDesign » pour la signature, « Mister Design » pour le nom de marque dans les textes et CTA.
+- **D1 — Branche de base** *(proposition)*. Constat : `feature/master-motion-design-skill-v2` et `feature/master-motion-designer-evolution` citées, aucune n'existe ; seule `main` existait. Décision : « branche de base » = `main`, utilisée en lecture seule comme point de départ. À faire par le propriétaire dans GitHub : protéger `main` (modification par Pull Request uniquement).
+- **D2 — Dépôt qui fait foi** *(validée le 2026-12-17)*. Ce dépôt, `misterbabadesign/Baba`, fait foi. Le dépôt `bkontao-crypto/Directive_MotionDesign` est l'amont historique ; les instructions de démarrage ne doivent plus y renvoyer. Les évolutions se font ici. Reste à appliquer : retirer le lien amont du README (phase suivante).
+- **D3 — Polices** *(proposition)*. 2 par défaut, 3 au maximum (R-FONT). La charte et la directive typographique devront renvoyer à R-FONT.
+- **D4 — CTA** *(proposition)*. Deux niveaux : obligatoires par défaut, désactivables par demande explicite (R-CTA). La phrase de la charte « uniquement lorsqu'il sert le projet » est à remplacer par un renvoi à R-CTA. Une analyse MRI qui ne produit que du Markdown n'est pas une vidéo : pas de CTA (AGENTS règle 25, inchangée).
+- **D5 — Un agent, trois passes** *(proposition)*. Les trois rôles de la charte (direction artistique, production, contrôle qualité) deviennent trois passes successives du même agent : « je conçois », « je produis », puis « je contrôle comme si je n'avais pas produit ». Pas de livraison sans passe de contrôle réussie (R-EXP).
+- **D6 — Journal d'expérience** *(proposition)*. Branche `memoire/AAAA-MM-JJ`, jamais `main`.
+- **D7 — Notation et marque** *(proposition)*. Deux échelles coexistaient : grille de 100 points (charte) et notes 1 à 5 par domaine (porte d'export). La porte d'export fait foi (R-EXP) ; la grille de 100 points reste un détail facultatif, jamais un substitut. Écriture de marque : « MisterDesign » pour la signature, « Mister Design » pour le nom de marque dans les textes et CTA.
+- **D8 — Dossiers du producteur dans le dépôt public** *(validée le 2026-12-17)*. Les dossiers `Les Logos/` et `Photo du producteur ou  tu peux proposer/` restent tels quels dans le dépôt public : le propriétaire en autorise la publication. Cette autorisation vaut pour les fichiers présents à cette date. Tout nouveau fichier personnel (portrait, document) nécessite une autorisation distincte (R-ID). Observation non traitée : une capture de même nom et de même taille (518 645 octets) figure dans les deux dossiers.
 
 ## 4. Statuts des connaissances (R-STAT)
 

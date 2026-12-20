@@ -12,11 +12,7 @@ Le prompt opérationnel à transmettre à un agent est :
 
 - [MASTER_MRI_PROMPT.md](MASTER_MRI_PROMPT.md)
 
-Lien direct sur la branche d'évolution :
-
-https://github.com/bkontao-crypto/Directive_MotionDesign/blob/feature/master-motion-designer-evolution/MOTION_REFERENCE_INTELLIGENCE/MASTER_MRI_PROMPT.md
-
-Après fusion de cette évolution par le propriétaire, le lien stable pourra pointer sur `main`.
+Lien direct : https://github.com/misterbabadesign/Baba/blob/main/MOTION_REFERENCE_INTELLIGENCE/MASTER_MRI_PROMPT.md
 
 ## Déclenchement sans répétition du brief
 
@@ -33,7 +29,7 @@ Un lien GitHub ne force pas techniquement un agent externe à lire le dépôt : 
 - Un seul agent responsable de bout en bout.
 - Une référence = une branche indépendante.
 - Branche de référence nommée `Video_reference_DDMMYYYY_HHhMM`.
-- Base de travail : `feature/master-motion-designer-evolution`, jamais `main` directement.
+- Base de départ : la branche de base définie dans `AI_SYSTEM/REGISTRE_DES_REGLES.md` (R-GIT) ; aucune écriture directe sur `main`.
 - Aucun merge automatique, aucune fusion par l'agent.
 - Aucun stockage des vidéos, images, captures, miniatures ou images-clés originales/extraites dans le dépôt.
 - Les livrables persistants sont des documents Markdown uniquement.

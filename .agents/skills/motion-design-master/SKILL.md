@@ -17,7 +17,7 @@ description: Point d'entrée du dépôt. À charger pour toute production motion
 | 2. Règles | `AI_SYSTEM/REGISTRE_DES_REGLES.md` puis `AI_SYSTEM/REGLES_PERMANENTES.md` | Toujours |
 | 3. Protocoles de tâche | Voir tableau §3 | Selon la tâche |
 | 4. Skills | `.agents/skills/<nom>/SKILL.md` | Selon le brief |
-| 5. Références, gabarits, journal | `Apprendre_MotionDesign.md`, `MODEL_LIBRARY/`, `templates/`, `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` | À la demande |
+| 5. Références, gabarits, journal | `Apprendre_MotionDesign_INDEX.md` puis la section utile de `Apprendre_MotionDesign.md`, `MODEL_LIBRARY/`, `templates/`, `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` | À la demande |
 
 Confirmer au producteur uniquement les fichiers réellement ouverts (R-HON).
 
@@ -33,12 +33,20 @@ Confirmer au producteur uniquement les fichiers réellement ouverts (R-HON).
 
 | Skill | À activer quand | Passe avant | Statut dominant |
 | --- | --- | --- | --- |
-| `synchro-voix-animation` | Voix off ou chanson fournie, texte à caler sur l'audio | `animation-typographique` (la voix ancre le timing) | Testée (E001) |
+| `direction-artistique` | Création libre ou semi-libre, avant le storyboard | Tous les autres Skills de conception | Documentée |
+| `retention-storytelling` | Tout récit : accroche, progression, fin, CTA | `animation-typographique` et `transitions` sur le choix des effets | Documentée |
+| `identite-producteur-cta` | Toute vidéo : portrait, logo, signature, CTA, écran final | — ; les valeurs restent dans R-ID, R-CTA, R-SIG | Documentée |
+| `composition-profondeur` | Plans avec caméra, photos animées, plusieurs éléments mobiles | — ; la lisibilité du texte l'emporte sur la parallaxe | Documentée |
+| `montage-rythme` | Plan des durées, tempo, coupes, musique à tempo marqué | `transitions` sur la nature des coupes | Documentée (une leçon testée) |
+| `animation-typographique` | Titres, chiffres, textes animés | — | Documentée |
+| `transitions` | Plusieurs scènes enchaînées | — | Documentée |
+| `synchro-voix-animation` | Voix off ou chanson fournie, texte à caler sur l'audio | `animation-typographique`, `transitions` et `montage-rythme` (la voix ancre le timing) | Testée (E001) |
+| `sound-design-musique` | Tout projet avec son : voix, musique, effets | — ; le calage reste à `synchro-voix-animation` | Testée et documentée |
 | `export-controle-technique` | Toute vidéo, avant livraison | — (dernier maillon) | Testée (E001) |
-| `animation-typographique` | Titres, chiffres, textes animés | `retention-storytelling` sur le choix des effets | Documentée |
-| `retention-storytelling` | Tout récit : accroche, progression, fin, CTA | — | Documentée |
 
-Autres compétences à construire (non créées, voir « Reste à faire » du rapport de la branche) : direction artistique, transitions, sound design, identité visuelle et intégration portrait/logo, compositing 2D/3D.
+Ordre habituel d'une production : conception (`direction-artistique`, `retention-storytelling`, `identite-producteur-cta`, `composition-profondeur`), réalisation (`montage-rythme`, `animation-typographique`, `transitions`, `synchro-voix-animation`, `sound-design-musique`), contrôle (`export-controle-technique`, puis le contrôle d'identité et de CTA de `identite-producteur-cta`).
+
+Compétences encore à construire (voir le rapport de la branche) : compositing et animation 3D, éclairage et volumes (aucune source dans le dépôt à ce jour), publicité et communication, écriture de scripts et voix off.
 
 ## 3. Protocoles de tâche (couche 3)
 

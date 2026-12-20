@@ -2,7 +2,7 @@
 
 À utiliser uniquement si l'environnement de l'agent ne charge pas automatiquement les instructions du dépôt.
 
-Référentiel permanent : https://github.com/bkontao-crypto/Directive_MotionDesign
+Référentiel permanent : https://github.com/misterbabadesign/Baba
 
 Commence par lire `AGENTS.md`, puis `MASTER_MOTION_DESIGNER_PROMPT.md` et `PROMPT_DEMARRAGE_UNIQUE.md`. Applique les directives liées à la mission, notamment le protocole de responsabilité unique et le protocole d'analyse des ressources.
 
