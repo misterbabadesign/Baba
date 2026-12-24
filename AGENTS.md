@@ -102,3 +102,12 @@ Pour chaque production vidéo, lire BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATO
 28. Pour chaque vidéo, lire CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md, MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md, STORYTELLING/RETENTION_ARCHITECTURE.md et QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md.
 29. Pour chaque vidéo, lire BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md en plus du protocole obligatoire du portrait et du logo. Le portrait et le logo doivent être mis en scène avec une intention créative adaptée au sujet, et non ajoutés comme des éléments génériques.
 30. La conformité finale est bloquée si le portrait réel validé, le logo officiel, les CTA ou les contrôles techniques obligatoires manquent. Aucune note globale ne peut masquer un échec bloquant.
+
+
+## MOTION IMMERSION SYSTEM — règle permanente R-IMMERS
+
+31. Pour chaque production vidéo ou expérience interactive, lire et appliquer `MOTION_IMMERSION_SYSTEM/README.md` et `MOTION_IMMERSION_SYSTEM/MOTION_IMMERSION_MASTER_PROTOCOL.md`. Pour le son, charger aussi `MOTION_IMMERSION_SYSTEM/AUDIO_REACTION_ENGINE.md` et le Skill `sound-design-musique`. Pour toute interface réellement interactive, appliquer `INTERACTION_ANIMATION_PROTOCOL.md`. Avant livraison, passer `IMMERSION_QUALITY_GATE.md` et appliquer `ANTI_REPETITION_PROTOCOL.md` pour chaque nouvelle production.
+
+**R-IMMERS — Réactivité sensorielle maîtrisée.** Les événements majeurs doivent recevoir une réponse visuelle, sonore ou audiovisuelle pertinente. Les clics, bips, clochettes, impacts, whooshes et autres effets sont des outils possibles, jamais des obligations systématiques. Chaque son doit avoir une fonction, une synchronisation et un niveau adaptés. Le silence, la respiration et l'immobilité sont également des choix créatifs. Éviter les répétitions mécaniques, la surcharge sensorielle et les effets gratuits. La lisibilité, l'accessibilité, le confort, l'identité et la narration priment toujours.
+
+**Distinction obligatoire :** une vidéo linéaire peut mettre en scène une interaction, mais ne doit pas être décrite comme réellement interactive. Dans une interface ou un prototype, chaque contrôle annoncé doit fonctionner et présenter des états cohérents, accessibles au clavier et adaptés au mobile. Toute conformité non vérifiée doit être déclarée comme telle.

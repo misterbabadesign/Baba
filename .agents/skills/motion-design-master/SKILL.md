@@ -95,3 +95,10 @@ Cette section reprend le texte antérieur de ce fichier, sans changement de sens
 Create a distinctive visual idea and at least one memorable signature moment. Avoid repeating the same visual formula across projects. Surprise must come from relevance, craft and storytelling, not random effects. Make the first second compelling, maintain purposeful progression, and reward the viewer at the end.
 
 Final report: list deliverables and formats; actual portrait/logo assets and timecodes; CTA placements; checks performed; corrections; remaining limitations; and the experience note. Never claim an export, playback, test or delivery without evidence.
+
+
+## 6. Immersion sensorielle et réactivité (R-IMMERS)
+
+Pour chaque production, lire `MOTION_IMMERSION_SYSTEM/README.md` et `MOTION_IMMERSION_SYSTEM/MOTION_IMMERSION_MASTER_PROTOCOL.md`. Charger `AUDIO_REACTION_ENGINE.md` dès qu'un son ou une musique est conçu ; charger `INTERACTION_ANIMATION_PROTOCOL.md` pour une interface ou un prototype réellement manipulable. Appliquer `ANTI_REPETITION_PROTOCOL.md` avant chaque nouvelle production et `IMMERSION_QUALITY_GATE.md` avant livraison.
+
+Cartographier les événements majeurs et leurs réponses visuelles/sonores. Utiliser les sons (clics, bips, clochettes, impacts, whooshes, textures ou silences) selon leur fonction et non comme décoration automatique. Distinguer une simulation vidéo d'une interaction fonctionnelle. Préserver lisibilité, accessibilité, confort et cohérence avec R-SON, R-MOUV et R-EXP.
