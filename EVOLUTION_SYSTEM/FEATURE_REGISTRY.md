@@ -90,3 +90,10 @@ Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer 
 | ID | Capacité | Source | Statut |
 |---|---|---|---|
 | F-026 | Contrôle automatique du mouvement du MP4, fiches créatives anti-répétition, fiches techniques réutilisables | `QUALITY_SYSTEM/controle_mouvement.py`, `AI_SYSTEM/fiches_creatives/`, `MODEL_LIBRARY/REUSABLE_TECHNIQUES/` | Seuils calibrés sur une seule vidéo — à ajuster |
+
+
+## Capacité ajoutée — Motion Immersion System
+
+| ID | Capacité | Source | Statut |
+|---|---|---|---|
+| F-027 | Motion Immersion System : cartographie des événements, réponses visuelles et sonores, conception audio réactive, protocole d'interactions réelles, anti-répétition et porte qualité dédiée | `MOTION_IMMERSION_SYSTEM/` | Documenté — validation pratique à réaliser |
