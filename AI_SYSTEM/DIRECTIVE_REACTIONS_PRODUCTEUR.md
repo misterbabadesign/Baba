@@ -22,7 +22,7 @@ La planche de références est la bibliothèque gestuelle officielle. Aucune ré
 Préserver le visage réel, les traits, la morphologie, la couleur de peau, les proportions et les caractéristiques distinctives. Interdit : déformer, modifier le physique, créer des expressions ou des gestes réalistes absents des références approuvées. Méthode : images originales, détourage, animations de composition.
 
 ## 4. Position
-À gauche, à droite, en bas à gauche ou à droite, dans un espace libre ou un encadrement graphique adapté. Ne jamais recouvrir interfaces, démonstrations, textes, sous-titres, graphiques, chiffres ou informations essentielles. Si la place manque : réduire, déplacer ou choisir un autre moment. Jamais de filigrane permanent.
+À gauche, à droite, en bas à gauche ou à droite, dans un espace libre ou un encadrement graphique adapté. Ne jamais recouvrir interfaces, démonstrations, textes, sous-titres, graphiques, chiffres ou informations essentielles. Si la place manque : réduire, déplacer ou choisir un autre moment. Jamais de filigrane permanent, à la seule exception de la signature d'en-tête R-BADGE (`AI_SYSTEM/DIRECTIVE_SIGNATURE_PERMANENTE.md`).
 
 ### Style des apparitions
 - Portrait détouré proprement, sans liseré.
