@@ -87,3 +87,6 @@ Une hypothèse ne se présente jamais comme Testée.
 ## 5. Contrôle à chaque évolution
 
 Avant de fusionner, rechercher dans tout le dépôt : noms de branche, nombres de familles de polices, mentions de CTA, valeurs de format. Chacun ne doit avoir qu'une définition, celle de la source ci-dessus. Les copies restantes se remplacent par un renvoi à l'identifiant R-xxx.
+
+
+| R-IMMERS | Réactivité sensorielle maîtrisée : événements majeurs accompagnés d'un feedback visuel/sonore pertinent ; son fonctionnel et non systématique ; silence et respiration autorisés ; anti-répétition, lisibilité et accessibilité prioritaires ; distinction entre simulation vidéo et interaction réellement fonctionnelle | `MOTION_IMMERSION_SYSTEM/` | `IMMERSION_QUALITY_GATE.md` ; rapport de contrôle avant livraison |
