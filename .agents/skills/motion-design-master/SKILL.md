@@ -42,6 +42,7 @@ Confirmer au producteur uniquement les fichiers réellement ouverts (R-HON).
 | `transitions` | Plusieurs scènes enchaînées | — | Documentée |
 | `synchro-voix-animation` | Voix off ou chanson fournie, texte à caler sur l'audio | `animation-typographique`, `transitions` et `montage-rythme` (la voix ancre le timing) | Testée (E001) |
 | `sound-design-musique` | Tout projet avec son : voix, musique, effets | — ; le calage reste à `synchro-voix-animation` | Testée et documentée |
+| `video-canvas-voix` | Produire réellement une vidéo (HTML puis MP4) par code, sans logiciel de montage | — ; applique les autres Skills | Testée (E004) |
 | `export-controle-technique` | Toute vidéo, avant livraison | — (dernier maillon) | Testée (E001) |
 
 Ordre habituel d'une production : conception (`direction-artistique`, `retention-storytelling`, `identite-producteur-cta`, `composition-profondeur`), réalisation (`montage-rythme`, `animation-typographique`, `transitions`, `synchro-voix-animation`, `sound-design-musique`), contrôle (`export-controle-technique`, puis le contrôle d'identité et de CTA de `identite-producteur-cta`).

@@ -64,6 +64,12 @@ Une leçon n'est ajoutée ici que si elle s'appuie sur au moins une entrée du j
 - Après toute écriture dans un dépôt, comparer le contenu publié à la source (empreinte ou octet par octet) : une coquille de recopie a été détectée ainsi (E001).
 - Dire honnêtement ce qui n'a pas pu être vérifié, par exemple l'écoute intégrale impossible pour un agent (E001).
 
+### Détourage et mouvement
+
+- Vérifier les PNG détourés sur un fond sombre : des trous transparents (yeux, montre) n'apparaissent pas sur fond clair (E004).
+- Réserver dès le storyboard des bandes séparées pour signature, titres, illustration, sous-titres et médaillons (E004).
+- Recaler une animation existante sur une nouvelle voix par correspondance linéaire entre pauses, sans réécrire les scènes (E003, E004).
+
 ## Journal
 
 ### Entrée 001 — 2026-12-15 — Claude (claude.ai) — Publicité TikTok verticale
@@ -89,3 +95,11 @@ Une leçon n'est ajoutée ici que si elle s'appuie sur au moins une entrée du j
 - **Mesures vérifiées :** version 2 : 1080×1920, 1689 images, 56,3 s, −14,6 LUFS, crête −4,2 dBFS, décodage sans erreur.
 - **Limites / non vérifié :** ni écoute ni visionnage continu ; contrôle sur images fixes ; documents obligatoires lus en partie ; médaillons en bas, zone que l'interface TikTok peut masquer (supposé, non testé sur téléphone).
 - **À retenir :** lire les directives vidéo du registre (R-REACT, R-AVATAR, R-BADGE) avant le storyboard ; réserver la place des médaillons et de la signature dès la composition.
+
+### Entrée 004 — 2026-12-24 — Claude (claude.ai) — Explicatif vertical « MCP en 5 étapes »
+- **Contexte :** formulaire `production/`, voix off de 58,3 s fournie après le HTML ; canvas, Playwright, FFmpeg ; sortie 1080×1920, 30 i/s, 60 s.
+- **A bien fonctionné :** HTML provisoire d'abord, puis recalage `warp(t)` sur les pauses ; sous-titres mot à mot ; flou de mouvement par 4 sous-images sur les transitions seulement ; éléments réagissant à l'enveloppe de la voix.
+- **Pièges rencontrés :** PNG de réactions troués (alpha rétabli) ; sous-titres sur les médaillons (bandes réservées) ; MP4 de 54 Mio refusé à l'envoi, limite 30 Mio (réencodé à 3,3 Mbit/s, SSIM 0,995).
+- **Mesures vérifiées :** master : 1800 images, −14,4 LUFS, crête −1,7 dBFS, décalage voix 0,000 s, aucune image noire.
+- **Limites / non vérifié :** ni écoute ni visionnage continu ; instants des mots estimés ; non testé sur téléphone ; règles lues en partie.
+- **À retenir :** lancer le code du Skill `video-canvas-voix` au lieu de repartir de zéro ; vérifier la taille du fichier avant l'envoi.
