@@ -47,7 +47,6 @@ Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer 
 
 | ID | Capacité | Source | Statut |
 |---|---|---|---|
-| F-015 | MOTION REFERENCE INTELLIGENCE : analyse détaillée de vidéos/images de référence, rapports Markdown de reconstruction, une branche par référence, propositions de techniques réutilisables et bibliothèque consultable par tous les agents | `MOTION_REFERENCE_INTELLIGENCE/`, `MODEL_LIBRARY/` | Documenté — tests pratiques à réaliser |
 
 ## Capacités explicitement validées par le propriétaire (2026-12-24)
 
