@@ -24,7 +24,7 @@ Un seul agent IA est responsable de chaque production, du brief jusqu'à la livr
 - Réutiliser le contexte et les décisions déjà établies lorsqu'ils sont accessibles.
 - Ne poser qu'une question à la fois, uniquement si elle est indispensable.
 - Si une donnée non critique manque, choisir une option raisonnable et signaler brièvement cette hypothèse.
-- Exception : la voix off n'est jamais générée par défaut (voir R-VOIX, §24). Son absence se traite en remettant le texte à l'utilisateur, pas par une hypothèse.
+- Exception : la voix off n'est jamais générée par défaut (voir R-VOIX, §24). Son absence ne bloque pas la production : l'agent livre la version HTML et le texte à enregistrer.
 
 ## 4. Adaptation au type de contenu et format de livraison par défaut
 
@@ -140,16 +140,16 @@ Construire une progression narrative qui capte dès le début, renouvelle la cur
 
 Pour chaque vidéo, contrôler sur le fichier exporté que le format est TikTok vertical 9:16 (1080 × 1920), sauf dérogation explicite de l'utilisateur consignée dans le brief ou la demande. Un export dans un autre ratio sans cette demande est une non-conformité bloquante. Ne pas annoncer un format vérifié sans contrôler les métadonnées réelles.
 
-## 24. Voix off — fournie par l'utilisateur, générée seulement sur demande (R-VOIX)
+## 24. Voix off — produire sans attendre l'audio (R-VOIX)
 
 Règle permanente, sauf instruction explicite contraire pour la production concernée.
 
 1. **Voix fournie** : l'audio de l'utilisateur est utilisé tel quel (jamais remplacé, jamais compressé), mesuré, et devient l'horloge maîtresse de la synchronisation.
-2. **Voix non fournie — ne pas la générer.** Écrire le texte final de voix off et le remettre à l'utilisateur, dans la réponse, prêt à être généré : découpage par phrases, indications de rythme et de pauses, durée cible, prononciation des noms de marque. Lui demander de générer la voix de son côté et de renvoyer l'audio.
-3. **Continuer la production** sans attendre : concevoir, préparer les scènes, la charte, les ressources et le storyboard ; ne bloquer que les étapes qui dépendent de la durée réelle de la voix (synchronisation, bande-son, export final). Dès réception de l'audio, mesurer sa durée, recaler la chronologie sur ses mots, puis finir la production selon les règles du dépôt.
-4. **Génération par l'IA** : uniquement si l'utilisateur le demande explicitement (par exemple « génère la voix »). Dans ce cas, la générer avec un outil local ou autorisé, continuer la production selon les règles du dépôt, et déclarer dans le rapport « voix de synthèse non écoutée » si elle n'a pas pu être écoutée.
-5. **Session sans utilisateur présent** (tâche planifiée, exécution différée) : ne pas générer ; préparer le texte et les étapes indépendantes de la voix, puis s'arrêter à la première étape qui en dépend et le dire en tête du rapport.
-6. **Contrôle** : le rapport final indique l'origine de la voix (fournie, ou générée sur demande explicite) et la durée mesurée de l'audio.
+2. **Voix non fournie : produire directement.** Ne pas attendre l'audio et ne pas générer de voix. Livrer d'emblée une version HTML complète et bien construite (scènes, animations, illustrations, sous-titres, musique et effets, identité, CTA) pour visualisation, corrections et suggestions. Sa chronologie est provisoire, estimée d'après le texte.
+3. **Texte à enregistrer, puis attente.** Avec le HTML, remettre le texte complet de voix off, à enregistrer sur ElevenLabs ou une autre plateforme : phrases numérotées, pauses, durée cible, prononciation des noms, accroche en 2 variantes. Attendre ensuite la réponse : audio fourni (recaler sur lui), génération de la voix par l'agent, vidéo sans voix, ou autres demandes. La voix peut être livrée plus tard.
+4. **Génération par l'IA** : uniquement si l'utilisateur le demande explicitement (par exemple « génère la voix »). La générer avec un outil local ou autorisé, recaler la vidéo dessus et déclarer « voix de synthèse non écoutée » si elle n'a pas pu être écoutée. **Sans voix** : uniquement sur demande ; les sous-titres et la bande sonore portent alors le message.
+5. **Session sans utilisateur présent** (tâche planifiée, exécution différée) : ne pas générer de voix ; livrer le HTML et le texte, puis attendre, et le dire en tête du rapport.
+6. **Contrôle** : le rapport indique l'origine de la voix (fournie, générée sur demande, sans voix, en attente) et la durée mesurée de l'audio quand il existe. Le MP4 final suit R-LIVR, après la réponse de l'utilisateur.
 
 ## 25. Ressources du producteur dans le dépôt (R-RESS)
 
