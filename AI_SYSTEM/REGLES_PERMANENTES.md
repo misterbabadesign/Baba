@@ -162,7 +162,7 @@ Règle permanente, sauf instruction explicite contraire pour la production conce
 5. **Noms de fichiers** : ne pas déplacer, renommer ni supprimer un fichier référencé. Les noms de dossiers contiennent des espaces (deux dans le dossier du portrait) : les écrire exactement, avec `%20` dans une URL.
 6. **Contrôle** : le rapport final nomme le logo et le portrait utilisés, avec leurs timecodes.
 
-## 26. Accroche vocale — la voix off commence par une phrase qui capte l'attention (R-HOOK)
+## 26. Accroche vocale et visuelle — la voix off et l'animation frappent dès le début (R-HOOK)
 
 Règle permanente, sauf instruction explicite contraire pour la production concernée.
 
@@ -171,5 +171,5 @@ Règle permanente, sauf instruction explicite contraire pour la production conce
 3. **Honnêteté** : l'accroche ne contient ni chiffre, ni statistique, ni promesse non vérifiés (R-HON).
 4. **Texte remis à l'utilisateur** (R-VOIX) : il commence par l'accroche, et l'agent en propose deux variantes pour que le producteur choisisse.
 5. **Audio fourni** : il n'est jamais remplacé ni coupé. Si son ouverture n'accroche pas, l'agent le signale au producteur et lui propose de le régénérer avec une accroche, sans bloquer la production.
-6. **Image** : la première image est synchronisée avec l'accroche (mot-clé ou idée forte visible dès le premier plan).
+6. **Image et animation brutales** : l'ouverture visuelle frappe aussi fort que la voix. Impact dès la première image, sans fondu d'entrée, sans écran noir ni logo d'intro : mot-clé ou visuel géant, contraste fort, plan serré ou zoom-punch, secousse ou éclair synchronisé sur le premier mot, mouvement dans les 0,3 premières secondes. « Brutal » veut dire percutant et immédiat, jamais violent ni choquant. Texte et éléments restent lisibles et dans les zones de sécurité.
 7. **Contrôle** : le rapport final cite la phrase d'accroche et son timecode.
