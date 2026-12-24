@@ -150,3 +150,14 @@ Règle permanente, sauf instruction explicite contraire pour la production conce
 4. **Génération par l'IA** : uniquement si l'utilisateur le demande explicitement (par exemple « génère la voix »). Dans ce cas, la générer avec un outil local ou autorisé, continuer la production selon les règles du dépôt, et déclarer dans le rapport « voix de synthèse non écoutée » si elle n'a pas pu être écoutée.
 5. **Session sans utilisateur présent** (tâche planifiée, exécution différée) : ne pas générer ; préparer le texte et les étapes indépendantes de la voix, puis s'arrêter à la première étape qui en dépend et le dire en tête du rapport.
 6. **Contrôle** : le rapport final indique l'origine de la voix (fournie, ou générée sur demande explicite) et la durée mesurée de l'audio.
+
+## 25. Ressources du producteur dans le dépôt (R-RESS)
+
+Règle permanente, sauf instruction explicite contraire pour la production concernée. Elle précise où trouver les ressources exigées par R-ID (§17) ; elle ne les remplace pas.
+
+1. **Logo** : les variantes sont dans `Les Logos/`. L'agent les inventorie et choisit pour chaque production celle qui assure le meilleur contraste avec le fond et la palette (choix laissé à l'agent par le propriétaire le 2026-12-24). Il ne déforme, ne recolore et ne détoure jamais le logo, et cite dans le rapport le fichier utilisé.
+2. **Portrait** : le fichier nommé `producteur` (toute extension) dans `Photo du producteur ou  tu peux proposer/` fait foi. À défaut, le portrait validé par le propriétaire le 2026-12-24 est `Photo du producteur ou  tu peux proposer/Screenshot_20261216_060208_Gallery.jpg`. Pour changer de portrait, le propriétaire supprime l'ancien et ajoute le nouveau nommé `producteur`.
+3. **Photos de réactions** : elles ne sont pas dans le dépôt. Elles viennent du skill ou de l'utilisateur ; si elles manquent, le dire et les demander (R-REACT).
+4. **Lecture** : l'agent lit ces fichiers directement dans le dépôt avec l'accès dont il dispose. L'utilisateur n'a pas à les joindre à chaque demande. Si l'accès est impossible, demander le fichier, ne jamais inventer ni remplacer (R-ID).
+5. **Noms de fichiers** : ne pas déplacer, renommer ni supprimer un fichier référencé. Les noms de dossiers contiennent des espaces (deux dans le dossier du portrait) : les écrire exactement, avec `%20` dans une URL.
+6. **Contrôle** : le rapport final nomme le logo et le portrait utilisés, avec leurs timecodes.
