@@ -47,6 +47,7 @@ Le niveau 1 de `REGLES_PERMANENTES` §1 (demande, brief, format demandé, réfé
 | R-GIT | Jamais d'écriture ni de fusion sur `main` sans autorisation ; toute évolution sur une branche dédiée ; branches MRI créées depuis la branche de base (voir D1) | Ce registre | `list_branches`, absence de commit sur `main` |
 | R-MEM | Journal d'expérience : une entrée par production, sur la branche `memoire/AAAA-MM-JJ`, ou remise au producteur si l'écriture est impossible (voir D6) | `REGLES_PERMANENTES` §14 | Numéro d'entrée cité dans le rapport |
 | R-STAT | Statuts des connaissances : Découverte, Documentée, Testée, Validée (voir §4) | Ce registre | Statut présent sur chaque leçon de Skill |
+| R-PROD | Quand le producteur renvoie vers `production/` (ex. « lis misterbabadesign/Baba/production »), l'agent affiche d'abord le formulaire de ce dossier, avec options recommandées ✅ ; « parfait » = option recommandée ; puis il lance la production sans autre question | `production/README.md` | Récapitulatif des choix (dont ceux pris par défaut) dans la réponse |
 
 ## 3. Décisions de cohérence
 
