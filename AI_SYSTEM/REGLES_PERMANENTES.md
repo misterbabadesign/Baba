@@ -110,6 +110,8 @@ Chaque vidéo doit demander explicitement au public de s'abonner/suivre Mister D
 
 ## 17. Portrait et logo personnels obligatoires dans chaque vidéo
 
+**Réactions du producteur (R-REACT, R-AVATAR).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : apparitions multiples et justifiées, storyboard des apparitions, avatar dans les appels à l’action. Seule une demande explicite pour la production concernée suspend cette règle.
+
 Chaque vidéo doit intégrer le portrait réel validé du producteur (au moins une apparition visible) et le logo Mister Design (au minimum dans l'écran final). Rechercher les ressources dans les pièces jointes, l'espace privé de production, « Photo du producteur ou  tu peux proposer » et « Les Logos ». Si un fichier est introuvable ou inaccessible, le demander et bloquer la validation finale ; ne jamais omettre silencieusement, inventer un portrait ou redessiner le logo. Une exception n'est valable que sur demande explicite de l'utilisateur pour la vidéo concernée. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md. Ne jamais publier ces fichiers personnels dans le dépôt public sans autorisation.
 
 
