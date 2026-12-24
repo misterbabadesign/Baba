@@ -1,0 +1,48 @@
+# Directive permanente : réactions visuelles du producteur (R-REACT) et avatar des CTA (R-AVATAR)
+
+S'applique à toutes les productions vidéo, sauf demande explicite contraire pour une production particulière.
+
+## 1. Présence récurrente
+Le producteur n'apparaît pas seulement en introduction ou en conclusion : il intervient à plusieurs moments pertinents, selon la narration, les émotions de la voix off, les événements à l'écran (surprise, étonnement, réflexion, satisfaction, interrogation) et les transitions importantes. Il est le fil conducteur visuel.
+
+## 2. Choix des expressions
+La planche de références est la bibliothèque gestuelle officielle. Aucune réaction au hasard : chaque apparition a une justification narrative.
+
+| Situation | Expression |
+|---|---|
+| Révélation inattendue | Surprise |
+| Information impressionnante | Étonnement |
+| Explication complexe | Réflexion |
+| Bonne nouvelle | Satisfaction |
+| Erreur ou incohérence | Désapprobation |
+| Question importante | Interrogation |
+| Conclusion positive | Confiance |
+
+## 3. Identité physique (non négociable)
+Préserver le visage réel, les traits, la morphologie, la couleur de peau, les proportions et les caractéristiques distinctives. Interdit : déformer, modifier le physique, créer des expressions ou des gestes réalistes absents des références approuvées. Méthode : images originales, détourage, animations de composition.
+
+## 4. Position
+À gauche, à droite, en bas à gauche ou à droite, dans un espace libre ou un encadrement graphique adapté. Ne jamais recouvrir interfaces, démonstrations, textes, sous-titres, graphiques, chiffres ou informations essentielles. Si la place manque : réduire, déplacer ou choisir un autre moment. Jamais de filigrane permanent.
+
+## 5. Rythme
+Apparitions régulières du début à la fin, adaptées à la durée et au contenu, synchronisées avec la narration, sans répétition mécanique.
+
+## 6. Logo
+Élément indépendant du portrait : dessin, couleurs, proportions et orthographe intacts ; présent sur l'écran final.
+
+## 7. Storyboard obligatoire avant production
+Pour chaque apparition : timecode, expression, image de référence, raison, position, taille, durée, transitions d'entrée et de sortie.
+
+## 8. Avatar des appels à l'action (R-AVATAR)
+Dans chaque appel à l'abonnement ou au partage : visage du producteur en profil rond à contour blanc, recadrage carré serré (casquette et visage), sans retouche.
+
+## 9. À chaque production
+1. Rechercher la planche de réactions.
+2. Analyser le scénario et la voix off.
+3. Choisir les expressions.
+4. Planifier les apparitions.
+5. Positionner le portrait.
+6. Vérifier le respect du visage et du physique.
+7. Contrôler la vidéo exportée.
+
+Si la planche est introuvable : le signaler, ne pas inventer d'images de remplacement. La planche n'est pas encore versionnée dans le dépôt : la demander au producteur. Tout nouveau portrait ajouté au dépôt public demande son autorisation (voir D8 du registre).
