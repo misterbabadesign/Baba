@@ -2,7 +2,7 @@
 
 ## Objectif
 
-Permettre à l'utilisateur de fournir une vidéo de référence, son portrait et son logo afin que le producteur puisse devenir un fil conducteur visuel de la création. Cette capacité est facultative et s'applique uniquement lorsque les ressources sont fournies et que l'utilisateur souhaite leur intégration.
+Analyser une vidéo de référence tout en appliquant l'identité permanente du producteur. Pour toute vidéo produite à partir d'une référence, le portrait validé du producteur et le logo Mister Design restent obligatoires selon la section 11 et le protocole d'identité ; seule une exception explicite de l'utilisateur pour cette production peut les désactiver. Ce document définit leur traitement créatif et leur articulation avec la référence.
 
 ## 1. Inventaire et analyse de la référence
 
@@ -17,7 +17,7 @@ Ne jamais affirmer avoir visionné intégralement ou analysé image par image un
 
 ## 2. Portrait du producteur
 
-Lorsque l'utilisateur fournit une photo et demande son intégration :
+Le portrait validé du producteur reste obligatoire dans la vidéo et dans chaque CTA selon le protocole d'identité. Lorsqu'une photo particulière est fournie et que l'utilisateur demande son intégration :
 - conserver le fichier original et travailler sur une copie ;
 - vérifier la netteté, le cadrage, l'éclairage et les possibilités de détourage ;
 - proposer, selon la matière disponible, un détourage, une séparation sujet/fond, un effet de profondeur 2.5D, une parallaxe, un travelling simulé ou une apparition en filigrane ;
@@ -55,7 +55,7 @@ Avant animation, établir une mini-timeline indiquant :
 - relation avec la voix off, les titres et les temps forts musicaux ;
 - durée minimale de lisibilité de la signature finale.
 
-Pour une vidéo courte, privilégier une progression narrative : indice visuel discret au début, présence maîtrisée pendant le développement, puis signature claire à la conclusion. Adapter ce schéma au brief plutôt que l'appliquer mécaniquement.
+Le portrait apparaît au moins une fois dans la vidéo et dans chaque CTA, y compris les rappels intermédiaires. En dehors de ces présences obligatoires, l'agent choisit librement une progression narrative (indice visuel, présence pendant le développement ou plan dédié) selon le brief, sans placement mécanique.
 
 ## 6. Ratios et déclinaisons
 

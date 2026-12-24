@@ -8,7 +8,7 @@ Créer une signature CTA cohérente et reconnaissable, intégrée à la directio
 
 - Marque : Mister Design.
 - Couleurs de référence : bleu et orange du logo fourni par le propriétaire, à confirmer depuis le fichier de marque disponible dans chaque projet.
-- Les traitements lumineux, 3D, holographiques ou cinématiques peuvent varier selon le sujet.
+- Les traitements lumineux, 3D, holographiques ou cinématiques peuvent varier selon le sujet. La couleur de l'arc autour du portrait est adaptée automatiquement à la palette et à l'ambiance de chaque vidéo selon R-ARC ; les couleurs du logo Mister Design restent intactes.
 - Préserver la lisibilité des noms Facebook et TikTok et l'intégrité de leurs signes distinctifs.
 
 ## Rappel intermédiaire
@@ -22,7 +22,7 @@ Prévoir une composition de conclusion qui peut contenir :
 - phrase d'abonnement courte ;
 - noms ou icônes Facebook et TikTok ;
 - identifiants ou URL uniquement s'ils ont été fournis et validés ;
-- portrait du producteur si cela sert la création et si son utilisation a été demandée ou autorisée ;
+- portrait réel validé du producteur obligatoire dans chaque CTA, y compris les rappels intermédiaires et l'écran final (R-AVATAR). L'agent adapte librement sa position, sa taille et son animation à la composition, sans l'omettre ;
 - animation de sortie et temps de lecture suffisant.
 
 ## Variété maîtrisée

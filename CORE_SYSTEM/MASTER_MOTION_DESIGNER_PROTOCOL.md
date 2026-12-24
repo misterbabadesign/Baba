@@ -93,7 +93,7 @@ Appliquer BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md à cha
 
 ## 9. Identité personnelle du producteur obligatoire
 
-Pour chaque vidéo, utiliser obligatoirement le portrait réel validé du producteur et le logo personnel Mister Design. Le portrait doit apparaître visiblement au moins une fois dans le montage ; le logo doit figurer dans l'écran final/signature. Rechercher les ressources dans les pièces jointes, l'espace de production privé, « Photo du producteur ou  tu peux proposer » et « Les Logos ». Si une ressource manque ou est inaccessible, demander le fichier et bloquer la validation finale. Ne jamais inventer le portrait ni redessiner le logo. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md. Les fichiers personnels ne doivent pas être copiés dans le dépôt public sans autorisation.
+Pour chaque vidéo, utiliser obligatoirement le portrait réel validé du producteur et le logo personnel Mister Design. Le portrait doit apparaître au moins une fois dans le montage et dans chaque CTA, y compris les rappels intermédiaires ; l'agent choisit librement les apparitions supplémentaires selon la composition. Le logo doit figurer dans l'écran final/signature. La couleur de l'arc du portrait s'adapte à la palette et à l'ambiance de la vidéo selon R-ARC. Rechercher les ressources dans les pièces jointes, l'espace de production privé, « Photo du producteur ou  tu peux proposer » et « Les Logos ». Si une ressource manque ou est inaccessible, demander le fichier et bloquer la validation finale. Ne jamais inventer le portrait ni redessiner le logo. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md. Les fichiers personnels déjà présents dans le dépôt public sont autorisés ; toute nouvelle photo ou tout nouveau logo personnel exige l'approbation du propriétaire avant publication.
 
 ## 10. Validation bloquante des CTA et de l'identité
 
@@ -102,7 +102,7 @@ Avant livraison, contrôler le fichier vidéo exporté et confirmer :
 - partage demandé explicitement ;
 - les deux demandes présentes dans l'écran final ;
 - rappels environ toutes les 30 secondes si la vidéo dépasse 30 secondes ;
-- portrait du producteur visible ;
+- portrait du producteur visible au moins une fois dans la vidéo et dans chaque CTA, y compris les rappels ;
 - logo Mister Design visible et intact.
 
 Si un seul élément obligatoire manque, la vidéo reste non conforme et ne peut pas être annoncée comme livrée. Une exception n'est permise que sur instruction explicite de l'utilisateur pour la production concernée.

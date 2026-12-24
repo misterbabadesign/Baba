@@ -43,7 +43,7 @@ Voir [`RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md`](RESOURCE_SYSTEM/R
 
 ### Référence vidéo et signature du producteur
 
-Pour chaque vidéo, le portrait réel validé du producteur et le logo Mister Design sont obligatoires. Le portrait doit apparaître de manière visible et soignée au moins une fois ; le logo doit figurer dans l'écran final. Leur mise en scène est conçue spécialement pour le sujet, le style, le rythme et le format de chaque production. Les fichiers personnels restent privés et ne sont pas publiés dans ce dépôt sans autorisation. Une ressource inaccessible bloque la validation finale. Les vidéos de référence servent à analyser les mouvements, le rythme et les principes d'apparition, sans copier les éléments protégés de tiers.
+Pour chaque vidéo, le portrait réel validé du producteur et le logo Mister Design sont obligatoires. Le portrait apparaît au moins une fois dans la vidéo et dans chaque CTA, y compris les rappels intermédiaires ; l'agent choisit les apparitions supplémentaires selon la composition. Le logo figure dans l'écran final. La couleur de l'arc du portrait s'adapte à la palette et à l'ambiance de chaque vidéo (R-ARC), sans recolorer le logo. Les fichiers personnels déjà présents dans ce dépôt ont été autorisés par le propriétaire ; toute nouvelle photo ou tout nouveau logo personnel nécessite son approbation explicite avant publication. Une ressource inaccessible bloque la validation finale. Les vidéos de référence servent à analyser les mouvements, le rythme et les principes d'apparition, sans copier les éléments protégés de tiers.
 
 ## Skill opérationnel et contrôle d'excellence
 
@@ -118,7 +118,7 @@ Le protocole `CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md` est 
 - `Photo du producteur ou  tu peux proposer/` — portraits validés et propositions de références de portrait à faire approuver.
 - `Les Logos/` — logos fournis par le propriétaire, avec leurs variantes de couleurs et versions adaptées aux différents fonds.
 
-Ces dossiers contiennent un README et les fichiers dont le propriétaire a autorisé la publication (décision D8 du registre). Tout nouveau fichier personnel ne doit pas être publié dans ce dépôt public sans autorisation.
+Ces dossiers contiennent un README et les fichiers dont le propriétaire a autorisé la publication (décision D8 du registre). Cette autorisation couvre les fichiers déjà présents ; tout nouveau fichier personnel ne peut être publié dans ce dépôt public qu'après approbation explicite du propriétaire.
 
 Voir `CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md` pour les règles complètes.
 

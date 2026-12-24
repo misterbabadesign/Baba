@@ -3,7 +3,7 @@
 S'applique à toutes les productions vidéo, sauf demande explicite contraire pour une production particulière.
 
 ## 1. Présence récurrente
-Le producteur n'apparaît pas seulement en introduction ou en conclusion : il intervient à plusieurs moments pertinents, selon la narration, les émotions de la voix off, les événements à l'écran (surprise, étonnement, réflexion, satisfaction, interrogation) et les transitions importantes. Il est le fil conducteur visuel.
+Le portrait validé du producteur apparaît au moins une fois dans chaque vidéo et dans chaque CTA (rappel intermédiaire comme CTA final). En dehors des CTA, l'agent choisit librement les apparitions supplémentaires selon la narration, la composition, les émotions de la voix off et les temps forts. Le portrait peut ainsi devenir un fil conducteur, sans imposer un nombre mécanique d'apparitions.
 
 ## 2. Choix des expressions
 La planche de références est la bibliothèque gestuelle officielle. Aucune réaction au hasard : chaque apparition a une justification narrative.
@@ -26,7 +26,7 @@ Préserver le visage réel, les traits, la morphologie, la couleur de peau, les 
 
 ### Style des apparitions
 - Portrait détouré proprement, sans liseré.
-- Cercle clair derrière le portrait, arc orange sur sa moitié basse.
+- Cercle clair derrière le portrait ; arc dont la couleur est choisie automatiquement pour chaque vidéo selon sa palette, son sujet et son ambiance (R-ARC). La couleur retenue reste cohérente sur les apparitions du portrait et les CTA de cette même vidéo.
 - La tête (casquette comprise) dépasse du haut du cercle ; le bas du buste reste dans le cercle.
 - Entrée animée : le cercle apparaît, l'arc se dessine, puis le portrait monte.
 
@@ -40,7 +40,7 @@ Apparitions régulières du début à la fin, adaptées à la durée et au conte
 Pour chaque apparition : timecode, expression, image de référence, raison, position, taille, durée, transitions d'entrée et de sortie.
 
 ## 8. Avatar des appels à l'action (R-AVATAR)
-Dans chaque appel à l'abonnement ou au partage : photo du producteur en profil, dans le même style que les apparitions (cercle clair, arc orange, tête qui dépasse), sans retouche.
+Dans chaque CTA social, sans exception (abonnement/suivi, partage, rappel intermédiaire et écran final) : photo réelle validée du producteur en profil, dans le même style que les apparitions (cercle clair, arc adaptatif selon R-ARC, tête qui dépasse), sans retouche. Le CTA ne peut pas être dépourvu du portrait. L'agent adapte sa taille et sa position pour préserver la lisibilité et le contenu essentiel.
 
 Animation de l'appel à l'abonnement, d'après le modèle fourni par le producteur (non versionné) :
 

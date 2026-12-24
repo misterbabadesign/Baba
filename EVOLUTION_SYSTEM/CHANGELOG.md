@@ -1,3 +1,12 @@
+## 2026-12-24 — Réconciliation globale des règles de l'identité producteur et validation des capacités
+
+- Remplacement de la couleur fixe de l'arc du portrait par une adaptation automatique à la palette, au sujet et à l'ambiance de chaque vidéo ; cohérence conservée entre les apparitions, les CTA et la signature d'une même production, sans recoloration du logo officiel.
+- Clarification de la présence du portrait : obligatoire au moins une fois dans chaque vidéo et dans chaque CTA (rappels intermédiaires compris) ; les apparitions supplémentaires sont laissées au choix de l'agent selon la composition.
+- Harmonisation des protocoles de réaction, d'identité, de branding social, de signature permanente, de reconstruction de référence, des Skills, du README et des contrôles qualité.
+- Clarification de la règle de publication : les photos et logos personnels déjà présents sont autorisés ; toute nouvelle ressource personnelle exige une approbation explicite avant publication.
+- Réorganisation du registre des fonctionnalités : F-013, F-014 et F-015 (MRI) figurent une seule fois et sont marqués « validés et opérationnels selon confirmation du propriétaire ». Les tests indépendants non consignés ne sont pas présentés comme réalisés.
+- Audit documentaire en lecture seule préalable ; aucune image, photo, logo, vidéo, planche de réactions ni autre média binaire n'a été modifié.
+
 ## 2026-12-17 — Refonte Skill Library (phases 1 et 2)
 
 - Création de `AI_SYSTEM/REGISTRE_DES_REGLES.md` : une règle, une valeur, une source unique ; hiérarchie de priorité ; décisions de cohérence D1 à D8 ; statuts Découverte, Documentée, Testée, Validée.

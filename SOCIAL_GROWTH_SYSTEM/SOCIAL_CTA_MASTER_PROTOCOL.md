@@ -4,6 +4,8 @@
 
 Par défaut, toute vidéo produite selon ce référentiel doit contenir un CTA explicite qui demande à la fois de suivre/s'abonner ET de partager la vidéo. Cette obligation s'applique à chaque production vidéo, quelle que soit sa durée, son sujet ou sa plateforme, sauf demande explicite de désactivation par l'utilisateur pour cette production.
 
+**Portrait obligatoire dans chaque CTA (R-AVATAR) :** chaque appel social doit intégrer le portrait réel validé du producteur, y compris les rappels intermédiaires et le CTA final. L'agent adapte librement le cadrage, la taille et la position à la composition, mais ne peut pas omettre le portrait d'un CTA. La couleur de l'arc du cadre s'adapte à la palette de la vidéo selon R-ARC.
+
 Le CTA final doit toujours comporter les deux actions :
 1. S'abonner / suivre Mister Design sur Facebook et TikTok.
 2. Partager la vidéo avec des amis, proches ou personnes susceptibles d'être intéressées.

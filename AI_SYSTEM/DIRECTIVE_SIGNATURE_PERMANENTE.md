@@ -13,9 +13,9 @@ En haut à gauche ou en haut à droite, au choix selon la place disponible et la
 - Texte exact : « Mister Design production » (en capitales espacées, sur deux lignes : « MISTER DESIGN » puis « PRODUCTION »).
 
 ## 4. Apparence (modèle : capture fournie par le producteur, non versionnée)
-- Profil dans un cercle au contour clair lumineux, doublé d'un arc cyan côté texte.
-- Capsule horizontale bleu nuit à bordure cyan, partant de derrière le cercle.
-- Première ligne en cyan clair, seconde en blanc, police géométrique grasse (type Poppins), alignées à gauche.
+- Profil dans un cercle au contour clair lumineux, doublé d'un arc dont la couleur est choisie automatiquement selon la palette et l'ambiance de la vidéo (R-ARC).
+- Capsule horizontale bleu nuit partant de derrière le cercle ; sa bordure reprend la couleur d'arc retenue pour cette production.
+- Première ligne dans la couleur d'accent retenue, seconde en blanc, police géométrique grasse (type Poppins), alignées à gauche. La couleur d'accent peut changer d'une vidéo à l'autre, mais reste cohérente au sein d'une même vidéo.
 
 Repères indicatifs en 1080 × 1920 (version gauche) : cercle d'environ 145 px centré vers x = 150, y = 240 ; capsule d'environ 95 px de haut, jusqu'à x = 715.
 
