@@ -24,6 +24,12 @@ Préserver le visage réel, les traits, la morphologie, la couleur de peau, les 
 ## 4. Position
 À gauche, à droite, en bas à gauche ou à droite, dans un espace libre ou un encadrement graphique adapté. Ne jamais recouvrir interfaces, démonstrations, textes, sous-titres, graphiques, chiffres ou informations essentielles. Si la place manque : réduire, déplacer ou choisir un autre moment. Jamais de filigrane permanent.
 
+### Style des apparitions
+- Portrait détouré proprement, sans liseré.
+- Cercle clair derrière le portrait, arc orange sur sa moitié basse.
+- La tête (casquette comprise) dépasse du haut du cercle ; le bas du buste reste dans le cercle.
+- Entrée animée : le cercle apparaît, l'arc se dessine, puis le portrait monte.
+
 ## 5. Rythme
 Apparitions régulières du début à la fin, adaptées à la durée et au contenu, synchronisées avec la narration, sans répétition mécanique.
 
@@ -34,7 +40,18 @@ Apparitions régulières du début à la fin, adaptées à la durée et au conte
 Pour chaque apparition : timecode, expression, image de référence, raison, position, taille, durée, transitions d'entrée et de sortie.
 
 ## 8. Avatar des appels à l'action (R-AVATAR)
-Dans chaque appel à l'abonnement ou au partage : visage du producteur en profil rond à contour blanc, recadrage carré serré (casquette et visage), sans retouche.
+Dans chaque appel à l'abonnement ou au partage : photo du producteur en profil, dans le même style que les apparitions (cercle clair, arc orange, tête qui dépasse), sans retouche.
+
+Animation de l'appel à l'abonnement, d'après le modèle fourni par le producteur (non versionné) :
+
+1. Barre sombre inclinée en perspective, avec contour fin décalé, qui s'ouvre puis se referme.
+2. Profil du producteur et nom « Mister Design ».
+3. Un curseur clique sur « J'aime » (l'icône devient bleue).
+4. Il clique sur « S'abonner », qui devient « Abonné ».
+5. Il clique sur la cloche, qui sonne.
+6. Sons de clic et de cloche synchronisés.
+
+Les exigences de R-CTA restent applicables. Aucun faux compteur et aucun logo de plateforme recréé.
 
 ## 9. À chaque production
 1. Rechercher la planche de réactions.
