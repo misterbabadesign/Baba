@@ -32,7 +32,6 @@ Ce registre suit les capacités du référentiel. Il distingue les règles déj�
 | F-011 | Analyse des vidéos de référence et intégration progressive du portrait/logo du producteur, avec planification multi-ratios | `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md` | Documenté |
 | F-012 | Social Growth System obligatoire par défaut : CTA final sur chaque vidéo, rappels environ toutes les 30 secondes au-delà de 30 secondes, textes adaptatifs, identité sociale et contrôle qualité ; désactivation uniquement sur demande explicite | `SOCIAL_GROWTH_SYSTEM/` | Documenté |
 
-| F-015 | MOTION REFERENCE INTELLIGENCE : analyse détaillée des vidéos/images de référence, rapports Markdown de reconstruction, une branche par référence, proposition de techniques réutilisables et accès des futurs agents à la bibliothèque | `MOTION_REFERENCE_INTELLIGENCE/`, `MODEL_LIBRARY/` | Documenté — tests pratiques à réaliser |
 
 ## Propositions futures
 
@@ -42,9 +41,6 @@ Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer 
 |---|---|---|---|
 | — | Aucune proposition enregistrée pour le moment | — | — |
 
-| F-013 | Recherche obligatoire des logos officiels des entités existantes, interdiction d'inventer un logo tiers présenté comme authentique, création de remplacement uniquement après autorisation explicite ; format vidéo par défaut TikTok vertical 9:16 sauf avis contraire | BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md | Documenté |
-
-| F-014 | Clarification interactive avec recommandations et champ libre ; innovation au-delà du dépôt ; accroche impérative dès la première seconde ; animation intentionnelle et storyboard intégral précis ; dossiers permanents pour portrait du producteur et variantes de logos | `CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md`, `Photo du producteur ou  tu peux proposer/`, `Les Logos/` | Documenté |
 
  
 ## Capacité MRI ajoutée
@@ -52,6 +48,14 @@ Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer 
 | ID | Capacité | Source | Statut |
 |---|---|---|---|
 | F-015 | MOTION REFERENCE INTELLIGENCE : analyse détaillée de vidéos/images de référence, rapports Markdown de reconstruction, une branche par référence, propositions de techniques réutilisables et bibliothèque consultable par tous les agents | `MOTION_REFERENCE_INTELLIGENCE/`, `MODEL_LIBRARY/` | Documenté — tests pratiques à réaliser |
+
+## Capacités explicitement validées par le propriétaire (2026-12-24)
+
+| ID | Capacité | Source | Statut |
+|---|---|---|---|
+| F-013 | Recherche obligatoire des logos officiels des entités existantes, interdiction d'inventer un logo tiers présenté comme authentique, création de remplacement uniquement après autorisation explicite ; format vidéo par défaut TikTok vertical 9:16 sauf avis contraire | `BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md` | Validé et opérationnel selon confirmation du propriétaire ; tests indépendants non consignés |
+| F-014 | Clarification interactive avec recommandations et champ libre ; innovation au-delà du dépôt ; accroche impérative dès la première seconde ; animation intentionnelle et storyboard intégral précis ; dossiers permanents pour portrait du producteur et variantes de logos | `CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md`, `Photo du producteur ou  tu peux proposer/`, `Les Logos/` | Validé et opérationnel selon confirmation du propriétaire ; tests indépendants non consignés |
+| F-015 | MOTION REFERENCE INTELLIGENCE : analyse détaillée des vidéos/images de référence, rapports Markdown de reconstruction, une branche par référence, propositions de techniques réutilisables et bibliothèque consultable par tous les agents | `MOTION_REFERENCE_INTELLIGENCE/`, `MODEL_LIBRARY/` | Validé et opérationnel selon confirmation du propriétaire ; tests indépendants non consignés |
 
 ## Capacités ajoutées — correction CTA et identité du producteur
 
