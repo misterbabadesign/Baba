@@ -2,6 +2,8 @@
 
 **Contrôle bloquant R-REACT / R-AVATAR** (`AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md`), sauf exception explicite : apparitions conformes au storyboard sur le fichier exporté, visage et physique intacts, aucun texte ni information masqués, avatar présent dans chaque appel à l’action. Tout écart bloque la livraison.
 
+**Contrôle bloquant R-MOUV / R-VARIE :** `QUALITY_SYSTEM/controle_mouvement.py` doit sortir sans blocage sur le MP4 final, sauf exception explicite du producteur, citée dans le rapport.
+
 ## Principe
 Un storyboard complet ou un projet de montage ne prouve pas que le fichier exporté est conforme. La validation porte sur le fichier final réellement livré.
 
