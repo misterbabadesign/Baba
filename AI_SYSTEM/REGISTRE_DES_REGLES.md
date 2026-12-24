@@ -48,6 +48,9 @@ Le niveau 1 de `REGLES_PERMANENTES` §1 (demande, brief, format demandé, réfé
 main
 | R-LIVR | Livrer d'abord un HTML jouable, puis le MP4 après validation du producteur ; MP4 direct seulement s'il le demande | Ce registre | Fichiers livrés et validation citée dans le rapport |
 | R-SON | Sonie du fichier exporté d'environ -14 LUFS, pic <= -1,5 dBFS | Ce registre | `ffmpeg ebur128` sur le fichier exporté |
+| R-VIRAL | Création virale obligatoire : recherche de tendances, caméra vivante, transitions, typographie cinétique, illustration animée par idée | `AGENTS.md`, section R-VIRAL | Sources et techniques citées dans le rapport |
+| R-MOUV | Mouvement mesuré sur le MP4 : mouvement dès 0,3 s ; pas d'image quasi fixe de plus de 1,5 s ni de plus de 3 s sans changement fort, écran final exclu. Seuils de départ, à ajuster | `QUALITY_SYSTEM/controle_mouvement.py` | Sortie du script jointe au rapport |
+| R-VARIE | Trois accroches imaginées avant de coder ; au moins 2 éléments sur 3 (accroche, transitions, moment signature) changés depuis la production précédente ; une technique nouvelle par production | `AI_SYSTEM/fiches_creatives/README.md` | Fiche JSON et sortie du script |
 | R-SIG | Signature de producteur par défaut : « MisterDesign » (écriture exacte). Le nom de marque dans les CTA et le logo reste « Mister Design » (voir D7). | `REGLES_PERMANENTES` §12 | Relecture du rendu |
 | R-EXP | Contrôle bloquant du fichier exporté ; auto-évaluation 1 à 5 par domaine, tout domaine sous 4/5 exige correction ou réserve acceptée | `QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md` | Rapport final obligatoire |
 | R-HON | Ne jamais prétendre avoir lu, vu, écouté, exporté, testé ou livré sans preuve ; lister les contrôles non réalisés | `REGLES_PERMANENTES` §11 | Section « non vérifié » du rapport |

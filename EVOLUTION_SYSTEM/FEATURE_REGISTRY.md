@@ -84,3 +84,9 @@ Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer 
 | ID | Capacité | Source | Statut |
 |---|---|---|---|
 | F-025 | Skill et scripts : animation canvas, recalage sur la voix réelle, export MP4 et contrôles | `.agents/skills/video-canvas-voix/` | Testé sur une production (E004) — en attente de validation du propriétaire |
+
+## Capacité ajoutée — mouvement mesuré et variété
+
+| ID | Capacité | Source | Statut |
+|---|---|---|---|
+| F-026 | Contrôle automatique du mouvement du MP4, fiches créatives anti-répétition, fiches techniques réutilisables | `QUALITY_SYSTEM/controle_mouvement.py`, `AI_SYSTEM/fiches_creatives/`, `MODEL_LIBRARY/REUSABLE_TECHNIQUES/` | Seuils calibrés sur une seule vidéo — à ajuster |
