@@ -30,9 +30,10 @@
 - C Autre : …
 
 **3. Voix off**
-- A ✅ Tu me donnes le texte de voix off (accroche en 2 variantes), je génère l'audio avec ma voix et je te l'envoie, puis tu continues — recommandé : meilleure qualité
+- A ✅ Pas encore d'audio : produis directement la version HTML et donne-moi le texte de voix off (accroche en 2 variantes) ; j'enverrai l'audio plus tard — recommandé
 - B J'ai déjà l'audio, je le joins : utilise-le tel quel
 - C Génère la voix toi-même (voix de synthèse, non écoutée par l'agent)
+- D Sans voix off
 
 ### 🟠 IMPORTANT
 
@@ -93,9 +94,9 @@
 
 1. **Équivalences.** `parfait`, `fais le bon choix`, une ligne laissée vide ou `passe` = prendre l'option ✅ recommandée de cette ligne, et la déclarer dans le récapitulatif. `parfait pour tout` = toutes les options ✅.
 2. **Récapitulatif.** Écris en 5 lignes au plus les choix retenus (dont ceux pris par défaut), puis **lance la production sans redemander de confirmation**. Ne repose une question que si une ressource indispensable manque (R-ID).
-3. **Voix off (R-VOIX).** N'en génère jamais sans la ligne 3C ou une demande explicite. Choix 3A : remets le texte de voix off (phrases numérotées, pauses, durée cible, prononciation des marques, accroche en 2 variantes) et continue ce qui ne dépend pas de la voix ; recale sur l'audio reçu.
+3. **Voix off (R-VOIX).** Sans audio, commence toujours la production : livre la version HTML complète avec le texte de voix off à enregistrer (ElevenLabs ou autre), puis attends la réponse. N’en génère jamais sans la ligne 3C ou une demande explicite. Dès réception de l’audio, recale sur lui.
 4. **Accroche (R-HOOK).** Voix et ouverture visuelle frappent dès la première seconde.
 5. **Ressources (R-RESS).** Lis logo, portrait et réactions dans ce dépôt, sans pièce jointe : `Les Logos/`, `Photo du producteur ou  tu peux proposer/`, `Reactions_producteur/`.
 6. **Méthode.** Applique le skill `production-video-misterdesign` s'il est disponible, sinon `AI_SYSTEM/REGLES_PERMANENTES.md` et `AI_SYSTEM/REGISTRE_DES_REGLES.md`. Un seul agent, trois passes (concevoir, produire, contrôler), rapport final avec preuves, contrôles non faits et limites.
 7. **Dépôt (R-GIT).** Ne jamais écrire sur `main`, ne jamais fusionner. Toute modification du dépôt passe par une branche dédiée et la validation du producteur.
-8. **Session sans le producteur présent.** Prends les options ✅ pour toutes les lignes, dis-le en tête du rapport, et applique R-VOIX : sans audio, arrête-toi à la première étape qui dépend de la voix.
+8. **Session sans le producteur présent.** Prends les options ✅ pour toutes les lignes, dis-le en tête du rapport, et applique R-VOIX : sans audio, livre le HTML et le texte, puis attends.
