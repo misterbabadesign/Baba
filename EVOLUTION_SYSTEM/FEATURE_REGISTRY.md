@@ -78,3 +78,9 @@ Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer 
 | ID | Capacité | Source | Statut |
 |---|---|---|---|
 | F-024 | Livraison vidéo obligatoirement en TikTok vertical 9:16 (1080 × 1920) par défaut ; autre format uniquement sur demande explicite ; vérification bloquante sur l'export réel | `BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md`, `QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md` | Documenté — tests pratiques à réaliser |
+
+## Capacité ajoutée — production vidéo par code
+
+| ID | Capacité | Source | Statut |
+|---|---|---|---|
+| F-025 | Skill et scripts : animation canvas, recalage sur la voix réelle, export MP4 et contrôles | `.agents/skills/video-canvas-voix/` | Testé sur une production (E004) — en attente de validation du propriétaire |
