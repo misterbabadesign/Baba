@@ -53,13 +53,20 @@ Animation de l'appel à l'abonnement, d'après le modèle fourni par le producte
 
 Les exigences de R-CTA restent applicables. Aucun faux compteur et aucun logo de plateforme recréé.
 
-## 9. À chaque production
-1. Rechercher la planche de réactions.
+## 9. Bibliothèque de réactions versionnée dans le dépôt
+La bibliothèque officielle existe dans `Reactions_producteur/` et doit être utilisée directement, sans demander au producteur de renvoyer les fichiers à chaque mission :
+- `Reactions_producteur/planche_reactions.png` : planche originale, à préserver sans l'écraser ;
+- `Reactions_producteur/01_…` à `12_…` : douze expressions détourées ;
+- `Reactions_producteur/rond/` : recadrages ronds, version par défaut pour les apparitions en cercle ;
+- `Reactions_producteur/reactions.json` : correspondance entre chaque expression et son contexte narratif.
+
+À chaque production :
+1. Lire `Reactions_producteur/README.md` et `Reactions_producteur/reactions.json`, puis sélectionner les images réellement présentes dans le dépôt.
 2. Analyser le scénario et la voix off.
-3. Choisir les expressions.
-4. Planifier les apparitions.
-5. Positionner le portrait.
+3. Choisir les expressions selon leur contexte narratif.
+4. Planifier les apparitions et les documenter dans le storyboard.
+5. Positionner le portrait sans masquer le contenu.
 6. Vérifier le respect du visage et du physique.
 7. Contrôler la vidéo exportée.
 
-Si la planche est introuvable : le signaler, ne pas inventer d'images de remplacement. La planche n'est pas encore versionnée dans le dépôt : la demander au producteur. Tout nouveau portrait ajouté au dépôt public demande son autorisation (voir D8 du registre).
+Si un fichier précis de cette bibliothèque est absent ou inaccessible, le signaler et ne pas inventer d'image de remplacement. La planche et les douze réactions sont déjà versionnées dans le dépôt : ne pas les redemander au producteur. Tout nouveau portrait ou toute nouvelle réaction ajoutée au dépôt public demande une autorisation distincte (voir D8 et R-ID du registre).

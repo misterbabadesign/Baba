@@ -196,8 +196,9 @@ L'accent ne dépasse **jamais 10 % de la surface typographique**.
 
 ## 10. Cohérence de marque
 
-- **1 seule couleur d'accent par spot** — jamais deux accents concurrents.
-- **La couleur d'accent est réservée aux mots-clés** : chiffres, CTA, bénéfice principal. Elle ne colore jamais un paragraphe entier.
+- **1 seule couleur d'accent typographique par spot** — jamais deux accents concurrents pour les mots-clés, chiffres, CTA ou textes mis en évidence.
+- **Exception de marque validée :** l'arc orange du cadre circulaire du portrait producteur (cercle clair + arc orange, tête dépassant du cercle), défini par R-REACT/R-AVATAR, est un élément structurel fixe de l'identité visuelle. Il est conservé tel quel et ne compte pas comme une deuxième couleur d'accent typographique. Cette exception ne permet pas d'utiliser l'orange ailleurs comme accent supplémentaire : les textes et autres éléments d'accent conservent une seule couleur choisie pour le spot.
+- **La couleur d'accent typographique est réservée aux mots-clés** : chiffres, CTA, bénéfice principal. Elle ne colore jamais un paragraphe entier.
 - **Couleur de marque = couleur primaire** : si la marque impose une charte, elle prime sur la palette par défaut, mais le ratio de contraste reste non négociable.
 - **Mode sombre / clair** : chaque production doit être testée dans les deux modes si diffusion multi-support.
 
@@ -207,7 +208,7 @@ L'accent ne dépasse **jamais 10 % de la surface typographique**.
 
 - [ ] Contraste texte/fond ≥ 4,5:1 (vérifié au colorimètre)
 - [ ] Maximum 5 rôles chromatiques
-- [ ] 1 seul accent, ≤ 10 % de surface
+- [ ] 1 seul accent typographique, ≤ 10 % de surface (arc orange du cadre portrait R-REACT/R-AVATAR exclu du décompte)
 - [ ] Aucun dégradé sur ExtraBold
 - [ ] Scrim présent sur tout texte au-dessus d'une vidéo
 - [ ] Couleur stable pendant l'animation du texte
