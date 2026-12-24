@@ -136,7 +136,7 @@
   }
  ],
  "modes": {
-  "rond": "DÉFAUT. Cellule carrée d'origine (fond gris clair de la planche) recadrée dans un cercle, anneau orange partiel, comme les exemples validés par le producteur (en bas à gauche, sans masquer le contenu). Ne pas recadrer plus serré que le cercle inscrit.",
+  "rond": "DÉFAUT. Cellule carrée d'origine (fond gris clair de la planche) recadrée dans un cercle, anneau partiel dont la couleur est choisie automatiquement selon la palette et l'ambiance de chaque vidéo (R-ARC), comme dans le principe des exemples validés par le producteur (en bas à gauche, sans masquer le contenu). Ne pas recadrer plus serré que le cercle inscrit.",
   "detoure": "Option : PNG détouré (fond transparent), pour une grande apparition sans cadre quand l'espace libre le permet. Détourage automatique par GrabCut : montres argentées et éclats blancs des manches partiellement perdus, à signaler."
  }
 }
