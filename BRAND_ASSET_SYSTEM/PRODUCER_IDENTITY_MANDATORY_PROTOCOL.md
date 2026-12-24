@@ -20,7 +20,7 @@ Les noms de dossiers sont des emplacements de référence, pas la preuve que les
 
 ## 3. Intégration obligatoire du portrait
 
-**Réactions du producteur (R-REACT, R-AVATAR).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : apparitions multiples et justifiées, storyboard des apparitions, avatar dans les appels à l’action. Seule une demande explicite pour la production concernée suspend cette règle.
+**Réactions du producteur (R-REACT, R-AVATAR, R-ARC).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : portrait au moins une fois dans la vidéo et dans chaque CTA, y compris les rappels intermédiaires. L'agent choisit les apparitions supplémentaires selon la composition. La couleur de l'arc s'adapte à chaque production selon R-ARC. Seule une demande explicite pour la production concernée suspend ces obligations.
 
 - Sélectionner une photo réelle et validée du producteur ; ne jamais substituer une personne générée ou une image générique.
 - Prévoir au minimum une apparition visible et intentionnelle du portrait dans la vidéo, intégrée à la direction artistique et au récit.
@@ -67,7 +67,7 @@ Le rapport final doit nommer les fichiers utilisés et indiquer les timecodes co
 
 ## 7. Protection des fichiers personnels
 
-Les ressources personnelles peuvent rester dans l'espace privé de production et ne doivent pas être ajoutées au dépôt GitHub public sans autorisation explicite. Le dépôt public conserve le protocole et les références de dossiers, pas les photos ni les logos personnels eux-mêmes.
+Les photos et logos personnels déjà présents dans ce dépôt public sont autorisés par le propriétaire. Cette autorisation est limitée aux fichiers déjà présents au moment de sa décision. Toute nouvelle photo, tout nouveau portrait ou tout nouveau logo personnel doit recevoir une approbation explicite avant publication. Les ressources non approuvées restent dans l'espace privé de production.
 
 
 ## 8. Mise en scène artistique adaptée à chaque vidéo
