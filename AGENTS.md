@@ -106,7 +106,7 @@ Pour chaque production vidéo, lire BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATO
 
 ## MOTION IMMERSION SYSTEM — règle permanente R-IMMERS
 
-31. Pour chaque production vidéo ou expérience interactive, lire et appliquer `MOTION_IMMERSION_SYSTEM/README.md` et `MOTION_IMMERSION_SYSTEM/MOTION_IMMERSION_MASTER_PROTOCOL.md`. Pour le son, charger aussi `AUDIO_REACTION_ENGINE.md) et le Skill `sound-design-musique`. Pour toute interface réellement interactive, appliquer `INTERACTION_ANIMATION_PROTOCOL.md`. Avant livraison, passer `IMMERSION_QUALITY_GATE.md` et appliquer `ANTI_REPETITION_PROTOCOL.md` pour chaque nouvelle production.
+31. Pour chaque production vidéo ou expérience interactive, lire et appliquer `MOTION_IMMERSION_SYSTEM/README.md` et `MOTION_IMMERSION_SYSTEM/MOTION_IMMERSION_MASTER_PROTOCOL.md`. Pour le son, charger aussi `MOTION_IMMERSION_SYSTEM/AUDIO_REACTION_ENGINE.md` et le Skill `sound-design-musique`. Pour toute interface réellement interactive, appliquer `INTERACTION_ANIMATION_PROTOCOL.md`. Avant livraison, passer `IMMERSION_QUALITY_GATE.md` et appliquer `ANTI_REPETITION_PROTOCOL.md` pour chaque nouvelle production.
 
 **R-IMMERS — Réactivité sensorielle maîtrisée.** Les événements majeurs doivent recevoir une réponse visuelle, sonore ou audiovisuelle pertinente. Les clics, bips, clochettes, impacts, whooshes et autres effets sont des outils possibles, jamais des obligations systématiques. Chaque son doit avoir une fonction, une synchronisation et un niveau adaptés. Le silence, la respiration et l'immobilité sont également des choix créatifs. Éviter les répétitions mécaniques, la surcharge sensorielle et les effets gratuits. La lisibilité, l'accessibilité, le confort, l'identité et la narration priment toujours.
 
