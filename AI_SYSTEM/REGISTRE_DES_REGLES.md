@@ -59,6 +59,7 @@ main
 | R-MEM | Journal d'expérience : une entrée par production, sur la branche `memoire/AAAA-MM-JJ`, ou remise au producteur si l'écriture est impossible (voir D6) | `REGLES_PERMANENTES` §14 | Numéro d'entrée cité dans le rapport |
 | R-STAT | Statuts des connaissances : Découverte, Documentée, Testée, Validée (voir §4) | Ce registre | Statut présent sur chaque leçon de Skill |
 | R-PROD | Quand le producteur renvoie vers `production/` (ex. « lis misterbabadesign/Baba/production »), l'agent affiche d'abord le formulaire de ce dossier, avec options recommandées ✅ ; « parfait » = option recommandée ; puis il lance la production sans autre question | `production/README.md` | Récapitulatif des choix (dont ceux pris par défaut) dans la réponse |
+| R-IMMERS | Réactivité sensorielle maîtrisée : réponses visuelles/sonores pertinentes aux événements majeurs, son non systématique, silence autorisé, anti-répétition et accessibilité prioritaires, distinction simulation/interaction réelle | `MOTION_IMMERSION_SYSTEM/` | `IMMERSION_QUALITY_GATE.md` et rapport final |
 
 ## 3. Décisions de cohérence
 
@@ -87,6 +88,3 @@ Une hypothèse ne se présente jamais comme Testée.
 ## 5. Contrôle à chaque évolution
 
 Avant de fusionner, rechercher dans tout le dépôt : noms de branche, nombres de familles de polices, mentions de CTA, valeurs de format. Chacun ne doit avoir qu'une définition, celle de la source ci-dessus. Les copies restantes se remplacent par un renvoi à l'identifiant R-xxx.
-
-
-| R-IMMERS | Réactivité sensorielle maîtrisée : événements majeurs accompagnés d'un feedback visuel/sonore pertinent ; son fonctionnel et non systématique ; silence et respiration autorisés ; anti-répétition, lisibilité et accessibilité prioritaires ; distinction entre simulation vidéo et interaction réellement fonctionnelle | `MOTION_IMMERSION_SYSTEM/` | `IMMERSION_QUALITY_GATE.md` ; rapport de contrôle avant livraison |
