@@ -7,11 +7,11 @@ description: Planifier, mettre en scène et contrôler le portrait du producteur
 
 ## 1. Identité
 
-**Réactions du producteur (R-REACT, R-AVATAR).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : apparitions multiples et justifiées, storyboard des apparitions, avatar dans les appels à l’action. Seule une demande explicite pour la production concernée suspend cette règle.
+**Réactions du producteur (R-REACT, R-AVATAR, R-ARC).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : portrait au moins une fois dans la vidéo et dans chaque CTA, y compris les rappels intermédiaires ; apparitions supplémentaires choisies par l'agent selon la composition ; arc adaptatif selon R-ARC.
 Intégration de marque : portrait réel validé, logo officiel, signature textuelle, écran final et appels à l'action. Les valeurs normatives sont dans le registre (R-ID, R-CTA, R-SIG). Protocoles sources : `BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md`, `BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md`, `SOCIAL_GROWTH_SYSTEM/CTA_TIMING_AND_DURATION_RULES.md`, `SOCIAL_GROWTH_SYSTEM/CTA_QUALITY_CONTROL.md`. Ce Skill donne la méthode, pas les valeurs.
 
 ## 2. Objectif
-Que chaque vidéo contienne, visibles et fidèles dans le fichier exporté, le portrait, le logo et les CTA, intégrés à la direction artistique plutôt que collés.
+Que chaque vidéo contienne, visibles et fidèles dans le fichier exporté, le portrait au moins une fois et dans chaque CTA, le logo et les CTA, intégrés à la direction artistique plutôt que collés.
 
 ## 3. Quand l'utiliser
 Au storyboard de toute vidéo, puis au contrôle final. Pour une analyse MRI qui ne produit que du Markdown, ne pas l'activer (AGENTS règle 25).
@@ -25,12 +25,12 @@ Inventaire réel des ressources : pièces jointes, espace de production, dossier
 3. **Choisir la variante du logo** selon le fond, le contraste et le ratio.
 4. **Concevoir la chorégraphie du portrait** : fichier, timecode, durée, taille, position, détourage, profondeur, entrée/sortie, lien avec le récit. Animer le cadre, la lumière, la profondeur ou la caméra, jamais le visage.
 5. **Concevoir la chorégraphie du logo** : révélation par masque, lumière, profondeur ou mouvement de caméra ; placer et animer dans le logiciel de composition, sans générer le logo par un générateur d'image.
-6. **Calculer les CTA** sur la durée totale : CTA final seul jusqu'à 30 s ; au-delà, rappels environ toutes les 30 s, décalés vers la respiration la plus proche si besoin ; réserver dans le storyboard les 5 à 8 secondes du CTA final (repère de conception du protocole).
+6. **Calculer les CTA** sur la durée totale : CTA final seul jusqu'à 30 s ; au-delà, rappels environ toutes les 30 s, décalés vers la respiration la plus proche si besoin. Chaque rappel et le CTA final incluent le portrait du producteur. Réserver dans le storyboard les 5 à 8 secondes du CTA final (repère de conception du protocole).
 7. **Composer l'écran final** : logo, signature textuelle et deux demandes (suivre/s'abonner ET partager) sans concurrence visuelle.
 8. **Contrôler l'export** : relever les timecodes réels du portrait, du logo et des CTA sur le fichier final et remplir le rapport de `CTA_QUALITY_CONTROL.md`.
 
 ## 6. Principes d'excellence
-Une apparition différente d'une vidéo à l'autre, justifiée par le sujet. Le portrait et le logo ne masquent ni message, ni produit, ni texte important. Taille lisible sur mobile, zones de sécurité respectées, pas de filigrane permanent intrusif par défaut.
+Une apparition du portrait au moins une fois dans la vidéo et dans chaque CTA ; les apparitions supplémentaires sont choisies librement par l'agent et justifiées par le sujet. Le portrait et le logo ne masquent ni message, ni produit, ni texte important. Taille lisible sur mobile, zones de sécurité respectées, pas de filigrane permanent intrusif par défaut.
 
 ## 7. Erreurs à éviter
 Mention dans le storyboard prise pour preuve de présence. Logo recoloré, étiré ou réécrit. Portrait généré ou parole inventée. Faux identifiants, liens, QR codes ou nombres d'abonnés. CTA ajouté après coup qui allonge la durée sans le signaler.
