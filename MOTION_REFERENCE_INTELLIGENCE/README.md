@@ -64,4 +64,4 @@ La fidélité visuelle est recherchée dans la mesure des médias, des outils, d
 
 ## Statut
 
-MRI est documenté dans la branche d'évolution. Les tests pratiques avec différentes vidéos, images et environnements d'agents restent nécessaires avant de déclarer la capacité opérationnellement validée.
+Statut : **validé et opérationnel selon confirmation explicite du propriétaire le 2026-12-24**. Cette validation confirme le statut fonctionnel retenu pour le référentiel ; elle ne constitue pas un rapport de tests indépendants. Les environnements d'agents et les cas pratiques peuvent continuer à faire l'objet de contrôles et d'améliorations.
