@@ -24,7 +24,7 @@ Un seul agent IA est responsable de chaque production, du brief jusqu'à la livr
 - Réutiliser le contexte et les décisions déjà établies lorsqu'ils sont accessibles.
 - Ne poser qu'une question à la fois, uniquement si elle est indispensable.
 - Si une donnée non critique manque, choisir une option raisonnable et signaler brièvement cette hypothèse.
-- Exception : la voix off n'est jamais générée par défaut (voir R-VOIX, §24). Son absence se traite en remettant le texte à l'utilisateur, pas par une hypothèse.
+- Exception : la voix off n'est jamais générée par défaut (voir R-VOIX, §24). Son absence ne bloque pas la production : l'agent livre la version HTML et le texte à enregistrer.
 
 ## 4. Adaptation au type de contenu et format de livraison par défaut
 
@@ -110,6 +110,8 @@ Chaque vidéo doit demander explicitement au public de s'abonner/suivre Mister D
 
 ## 17. Portrait et logo personnels obligatoires dans chaque vidéo
 
+**Réactions du producteur (R-REACT, R-AVATAR).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : apparitions multiples et justifiées, storyboard des apparitions, avatar dans les appels à l’action. Seule une demande explicite pour la production concernée suspend cette règle.
+
 Chaque vidéo doit intégrer le portrait réel validé du producteur (au moins une apparition visible) et le logo Mister Design (au minimum dans l'écran final). Rechercher les ressources dans les pièces jointes, l'espace privé de production, « Photo du producteur ou  tu peux proposer » et « Les Logos ». Si un fichier est introuvable ou inaccessible, le demander et bloquer la validation finale ; ne jamais omettre silencieusement, inventer un portrait ou redessiner le logo. Une exception n'est valable que sur demande explicite de l'utilisateur pour la vidéo concernée. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md. Ne jamais publier ces fichiers personnels dans le dépôt public sans autorisation.
 
 
@@ -138,13 +140,36 @@ Construire une progression narrative qui capte dès le début, renouvelle la cur
 
 Pour chaque vidéo, contrôler sur le fichier exporté que le format est TikTok vertical 9:16 (1080 × 1920), sauf dérogation explicite de l'utilisateur consignée dans le brief ou la demande. Un export dans un autre ratio sans cette demande est une non-conformité bloquante. Ne pas annoncer un format vérifié sans contrôler les métadonnées réelles.
 
-## 24. Voix off — fournie par l'utilisateur, générée seulement sur demande (R-VOIX)
+## 24. Voix off — produire sans attendre l'audio (R-VOIX)
 
 Règle permanente, sauf instruction explicite contraire pour la production concernée.
 
 1. **Voix fournie** : l'audio de l'utilisateur est utilisé tel quel (jamais remplacé, jamais compressé), mesuré, et devient l'horloge maîtresse de la synchronisation.
-2. **Voix non fournie — ne pas la générer.** Écrire le texte final de voix off et le remettre à l'utilisateur, dans la réponse, prêt à être généré : découpage par phrases, indications de rythme et de pauses, durée cible, prononciation des noms de marque. Lui demander de générer la voix de son côté et de renvoyer l'audio.
-3. **Continuer la production** sans attendre : concevoir, préparer les scènes, la charte, les ressources et le storyboard ; ne bloquer que les étapes qui dépendent de la durée réelle de la voix (synchronisation, bande-son, export final). Dès réception de l'audio, mesurer sa durée, recaler la chronologie sur ses mots, puis finir la production selon les règles du dépôt.
-4. **Génération par l'IA** : uniquement si l'utilisateur le demande explicitement (par exemple « génère la voix »). Dans ce cas, la générer avec un outil local ou autorisé, continuer la production selon les règles du dépôt, et déclarer dans le rapport « voix de synthèse non écoutée » si elle n'a pas pu être écoutée.
-5. **Session sans utilisateur présent** (tâche planifiée, exécution différée) : ne pas générer ; préparer le texte et les étapes indépendantes de la voix, puis s'arrêter à la première étape qui en dépend et le dire en tête du rapport.
-6. **Contrôle** : le rapport final indique l'origine de la voix (fournie, ou générée sur demande explicite) et la durée mesurée de l'audio.
+2. **Voix non fournie : produire directement.** Ne pas attendre l'audio et ne pas générer de voix. Livrer d'emblée une version HTML complète et bien construite (scènes, animations, illustrations, sous-titres, musique et effets, identité, CTA) pour visualisation, corrections et suggestions. Sa chronologie est provisoire, estimée d'après le texte.
+3. **Texte à enregistrer, puis attente.** Avec le HTML, remettre le texte complet de voix off, à enregistrer sur ElevenLabs ou une autre plateforme : phrases numérotées, pauses, durée cible, prononciation des noms, accroche en 2 variantes. Attendre ensuite la réponse : audio fourni (recaler sur lui), génération de la voix par l'agent, vidéo sans voix, ou autres demandes. La voix peut être livrée plus tard.
+4. **Génération par l'IA** : uniquement si l'utilisateur le demande explicitement (par exemple « génère la voix »). La générer avec un outil local ou autorisé, recaler la vidéo dessus et déclarer « voix de synthèse non écoutée » si elle n'a pas pu être écoutée. **Sans voix** : uniquement sur demande ; les sous-titres et la bande sonore portent alors le message.
+5. **Session sans utilisateur présent** (tâche planifiée, exécution différée) : ne pas générer de voix ; livrer le HTML et le texte, puis attendre, et le dire en tête du rapport.
+6. **Contrôle** : le rapport indique l'origine de la voix (fournie, générée sur demande, sans voix, en attente) et la durée mesurée de l'audio quand il existe. Le MP4 final suit R-LIVR, après la réponse de l'utilisateur.
+
+## 25. Ressources du producteur dans le dépôt (R-RESS)
+
+Règle permanente, sauf instruction explicite contraire pour la production concernée. Elle précise où trouver les ressources exigées par R-ID (§17) ; elle ne les remplace pas.
+
+1. **Logo** : les variantes sont dans `Les Logos/`. L'agent les inventorie et choisit pour chaque production celle qui assure le meilleur contraste avec le fond et la palette (choix laissé à l'agent par le propriétaire le 2026-12-24). Il ne déforme, ne recolore et ne détoure jamais le logo, et cite dans le rapport le fichier utilisé.
+2. **Portrait** : le fichier nommé `producteur` (toute extension) dans `Photo du producteur ou  tu peux proposer/` fait foi. À défaut, le portrait validé par le propriétaire le 2026-12-24 est `Photo du producteur ou  tu peux proposer/Screenshot_20261216_060208_Gallery.jpg`. Pour changer de portrait, le propriétaire supprime l'ancien et ajoute le nouveau nommé `producteur`.
+3. **Photos de réactions** : les 12 expressions du producteur sont dans `Reactions_producteur/` (versions rondes dans `rond/`, `reactions.json` pour le moment narratif de chaque expression), publiées avec l'autorisation explicite du propriétaire le 2026-12-24. Les utiliser selon R-REACT ; si un fichier manque, le dire et le demander. Ne pas écraser la planche d'origine.
+4. **Lecture** : l'agent lit ces fichiers directement dans le dépôt avec l'accès dont il dispose. L'utilisateur n'a pas à les joindre à chaque demande. Si l'accès est impossible, demander le fichier, ne jamais inventer ni remplacer (R-ID).
+5. **Noms de fichiers** : ne pas déplacer, renommer ni supprimer un fichier référencé. Les noms de dossiers contiennent des espaces (deux dans le dossier du portrait) : les écrire exactement, avec `%20` dans une URL.
+6. **Contrôle** : le rapport final nomme le logo et le portrait utilisés, avec leurs timecodes.
+
+## 26. Accroche vocale et visuelle — la voix off et l'animation frappent dès le début (R-HOOK)
+
+Règle permanente, sauf instruction explicite contraire pour la production concernée.
+
+1. **Ouverture** : la voix off commence toujours par une phrase d'accroche, qui capte l'attention dès la première écoute, avant toute explication.
+2. **Forme** : parole dès la première seconde (silence initial de 0,2 s au plus), environ 3 secondes et 12 mots au plus. Formes possibles : question directe, affirmation surprenante, promesse de bénéfice, tension à résoudre. Aucune salutation, présentation, nom de marque ni formule de politesse en ouverture.
+3. **Honnêteté** : l'accroche ne contient ni chiffre, ni statistique, ni promesse non vérifiés (R-HON).
+4. **Texte remis à l'utilisateur** (R-VOIX) : il commence par l'accroche, et l'agent en propose deux variantes pour que le producteur choisisse.
+5. **Audio fourni** : il n'est jamais remplacé ni coupé. Si son ouverture n'accroche pas, l'agent le signale au producteur et lui propose de le régénérer avec une accroche, sans bloquer la production.
+6. **Image et animation brutales** : l'ouverture visuelle frappe aussi fort que la voix. Impact dès la première image, sans fondu d'entrée, sans écran noir ni logo d'intro : mot-clé ou visuel géant, contraste fort, plan serré ou zoom-punch, secousse ou éclair synchronisé sur le premier mot, mouvement dans les 0,3 premières secondes. « Brutal » veut dire percutant et immédiat, jamais violent ni choquant. Texte et éléments restent lisibles et dans les zones de sécurité.
+7. **Contrôle** : le rapport final cite la phrase d'accroche et son timecode.

@@ -32,9 +32,20 @@ Le niveau 1 de `REGLES_PERMANENTES` §1 (demande, brief, format demandé, réfé
 | R-FMT | Format par défaut : TikTok vertical 9:16, 1080 × 1920, sauf demande explicite pour cette production | `REGLES_PERMANENTES` §4 et §23 | `ffprobe` sur le fichier exporté |
 | R-CTA | CTA final (suivre Mister Design sur Facebook et TikTok ET partager) sur écran dédié ; rappels environ toutes les 30 s au-delà de 30 s ; désactivable seulement par demande explicite pour la production | `SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md` | Timecodes dans le rapport |
 | R-ID | Portrait réel validé du producteur visible au moins une fois ET logo officiel dans l'écran final ; ressource manquante = conformité bloquée. La fréquence des apparitions est fixée par R-REACT. | `BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md` | Fichiers et timecodes dans le rapport |
-| R-REACT | Producteur présent à plusieurs moments avec une réaction justifiée, sans déformer son identité ni masquer le contenu ; storyboard des apparitions obligatoire ; désactivable seulement par demande explicite | `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` | Storyboard et images de la vidéo exportée |
-| R-AVATAR | Visage en profil rond à contour blanc dans chaque appel à l'abonnement et au partage | `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` §8 | Images de chaque CTA |
+| R-RESS | Logo : variante choisie par l'agent parmi celles de `Les Logos/` ; portrait : fichier nommé `producteur` du dossier Photo, à défaut le screenshot validé ; lecture directe dans le dépôt, sans pièce jointe à chaque demande | `REGLES_PERMANENTES` §25 | Fichiers de logo et de portrait utilisés cités dans le rapport |
+| R-REACT | Producteur présent à plusieurs moments avec une réaction justifiée, sans déformer son identité ni masquer le contenu ; cercle clair, arc orange et tête qui dépasse ; storyboard des apparitions obligatoire ; désactivable seulement par demande explicite | `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` | Storyboard et images de la vidéo exportée |
+| R-AVATAR | Photo du producteur en profil (cercle clair, arc orange) dans chaque appel à l'abonnement et au partage ; appel à l'abonnement animé (barre inclinée, J'aime, S'abonner, cloche) | `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` §8 | Images de chaque CTA |
+| R-BADGE | Signature d'en-tête permanente en haut à gauche ou à droite, du début à la fin : profil (photo en priorité, sinon logo) et texte « Mister Design production » ; désactivable seulement par demande explicite | `AI_SYSTEM/DIRECTIVE_SIGNATURE_PERMANENTE.md` | Images au début, au milieu et à la fin de l'export |
+ regles/accroche-vocale
 | R-VOIX | Voix off : jamais générée par défaut. Si l'utilisateur ne fournit pas l'audio, lui remettre le texte de voix off pour qu'il la génère et l'envoie ; la générer soi-même uniquement sur sa demande explicite ; une voix fournie est l'horloge maîtresse et n'est jamais remplacée | `REGLES_PERMANENTES` §24 | Origine de la voix (fournie / générée sur demande) dans le rapport final |
+ regle/livraison-et-son
+
+| R-HOOK | La voix off s'ouvre toujours par une phrase d'accroche qui capte l'attention dès la première écoute (parole dès la première seconde, environ 3 s et 12 mots au plus, ni salutation ni présentation), accompagnée d'une ouverture visuelle et animée tout aussi percutante dès la première image ; le texte remis à l'utilisateur la propose ; un audio fourni n'est jamais remplacé, seulement signalé si son ouverture n'accroche pas | `REGLES_PERMANENTES` §26 | Phrase d'accroche et son timecode dans le rapport final |
+
+| R-VOIX | Voix off non fournie : produire directement, sans attendre, la version HTML complète avec le texte de voix off à enregistrer, puis attendre la réponse (audio, voix générée par l'agent, vidéo sans voix ou corrections). Ne générer la voix que sur demande explicite ; une voix fournie est l'horloge maîtresse et n'est jamais remplacée | `REGLES_PERMANENTES` §24 | Origine de la voix (fournie / générée sur demande / sans voix / en attente) dans le rapport |
+| R-HOOK | La voix off s'ouvre toujours par une phrase d'accroche qui capte l'attention dès la première écoute (parole dès la première seconde, environ 3 s et 12 mots au plus, ni salutation ni présentation) ; le texte remis à l'utilisateur la propose ; un audio fourni n'est jamais remplacé, seulement signalé si son ouverture n'accroche pas | `REGLES_PERMANENTES` §26 | Phrase d'accroche et son timecode dans le rapport final |
+ main
+main
 | R-LIVR | Livrer d'abord un HTML jouable, puis le MP4 après validation du producteur ; MP4 direct seulement s'il le demande | Ce registre | Fichiers livrés et validation citée dans le rapport |
 | R-SON | Sonie du fichier exporté d'environ -14 LUFS, pic <= -1,5 dBFS | Ce registre | `ffmpeg ebur128` sur le fichier exporté |
 | R-SIG | Signature de producteur par défaut : « MisterDesign » (écriture exacte). Le nom de marque dans les CTA et le logo reste « Mister Design » (voir D7). | `REGLES_PERMANENTES` §12 | Relecture du rendu |
@@ -44,6 +55,7 @@ Le niveau 1 de `REGLES_PERMANENTES` §1 (demande, brief, format demandé, réfé
 | R-GIT | Jamais d'écriture ni de fusion sur `main` sans autorisation ; toute évolution sur une branche dédiée ; branches MRI créées depuis la branche de base (voir D1) | Ce registre | `list_branches`, absence de commit sur `main` |
 | R-MEM | Journal d'expérience : une entrée par production, sur la branche `memoire/AAAA-MM-JJ`, ou remise au producteur si l'écriture est impossible (voir D6) | `REGLES_PERMANENTES` §14 | Numéro d'entrée cité dans le rapport |
 | R-STAT | Statuts des connaissances : Découverte, Documentée, Testée, Validée (voir §4) | Ce registre | Statut présent sur chaque leçon de Skill |
+| R-PROD | Quand le producteur renvoie vers `production/` (ex. « lis misterbabadesign/Baba/production »), l'agent affiche d'abord le formulaire de ce dossier, avec options recommandées ✅ ; « parfait » = option recommandée ; puis il lance la production sans autre question | `production/README.md` | Récapitulatif des choix (dont ceux pris par défaut) dans la réponse |
 
 ## 3. Décisions de cohérence
 

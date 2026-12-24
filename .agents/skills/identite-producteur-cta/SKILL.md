@@ -6,6 +6,8 @@ description: Planifier, mettre en scène et contrôler le portrait du producteur
 # Identité du producteur et CTA
 
 ## 1. Identité
+
+**Réactions du producteur (R-REACT, R-AVATAR).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : apparitions multiples et justifiées, storyboard des apparitions, avatar dans les appels à l’action. Seule une demande explicite pour la production concernée suspend cette règle.
 Intégration de marque : portrait réel validé, logo officiel, signature textuelle, écran final et appels à l'action. Les valeurs normatives sont dans le registre (R-ID, R-CTA, R-SIG). Protocoles sources : `BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md`, `BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md`, `SOCIAL_GROWTH_SYSTEM/CTA_TIMING_AND_DURATION_RULES.md`, `SOCIAL_GROWTH_SYSTEM/CTA_QUALITY_CONTROL.md`. Ce Skill donne la méthode, pas les valeurs.
 
 ## 2. Objectif

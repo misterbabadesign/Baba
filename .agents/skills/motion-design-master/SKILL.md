@@ -75,6 +75,8 @@ Après chaque production : ajouter une entrée au journal (R-MEM), puis, si une 
 
 ## Portes bloquantes (texte d'origine conservé)
 
+**Réactions du producteur (R-REACT, R-AVATAR).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : apparitions multiples et justifiées, storyboard des apparitions, avatar dans les appels à l’action. Seule une demande explicite pour la production concernée suspend cette règle. La présence « au moins une fois » citée plus bas est un minimum, complété par R-REACT.
+
 Cette section reprend le texte antérieur de ce fichier, sans changement de sens. Les valeurs de référence sont dans le registre (R-ID, R-CTA, R-FMT, R-HON).
 
 - Every delivered video contains the real approved producer portrait visibly at least once and the official Mister Design logo in the final brand/signature frame. A second, contextual logo appearance may be used when it improves the design.

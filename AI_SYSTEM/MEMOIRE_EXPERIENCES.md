@@ -81,3 +81,11 @@ Une leçon n'est ajoutée ici que si elle s'appuie sur au moins une entrée du j
 - **Mesures vérifiées :** catalogue 7 Skills = 7 dossiers ; 7 Skills avec les 12 sections ; chemins `.md` cités tous présents ; fichiers réécrits identiques à la version attendue après correction.
 - **Limites / non vérifié :** aucun agent indépendant n'a testé la sélection des Skills ; commandes FFmpeg des Skills non exécutées ; plusieurs protocoles non relus (`Apprendre_MotionDesign.md`, directive typographique, registre des fonctionnalités).
 - **À retenir :** vérifier l'existence d'une branche avant de la citer dans une règle ; comparer systématiquement le contenu publié à la source ; préférer des fichiers courts pour limiter le risque de recopie.
+
+### Entrée 003 — 2026-12-24 — Claude (claude.ai) — Vidéo explicative verticale avec réactions du producteur
+- **Contexte :** animation HTML (canvas) fournie, nouvelle voix off MP3 de 53,3 s, planche de 12 expressions, logo ; sortie 1080×1920, 30 i/s, 56,3 s ; Playwright, OpenCV et FFmpeg.
+- **A bien fonctionné :** réutiliser le moteur HTML et le recaler sur la nouvelle voix par correspondance linéaire par segments entre les pauses (`silencedetect`) ; détourage GrabCut des expressions sur fond uni, sans retoucher le visage ; rendu en 3 tranches d'environ 565 images.
+- **Pièges rencontrés :** la voix intégrée au HTML différait de la voix fournie (recalage) ; la directive des réactions a été lue après la première version, qui n'avait ni le style d'entrée ni l'appel à l'abonnement animé (corrigé en version 2).
+- **Mesures vérifiées :** version 2 : 1080×1920, 1689 images, 56,3 s, −14,6 LUFS, crête −4,2 dBFS, décodage sans erreur.
+- **Limites / non vérifié :** ni écoute ni visionnage continu ; contrôle sur images fixes ; documents obligatoires lus en partie ; médaillons en bas, zone que l'interface TikTok peut masquer (supposé, non testé sur téléphone).
+- **À retenir :** lire les directives vidéo du registre (R-REACT, R-AVATAR, R-BADGE) avant le storyboard ; réserver la place des médaillons et de la signature dès la composition.

@@ -4,7 +4,31 @@ Ce dépôt est le référentiel de directives du travail Motion Design. Tout age
 
 **Lecture rapide (ajout de la refonte Skill Library).** Ouvrir d'abord `.agents/skills/motion-design-master/SKILL.md` (lecture en couches et choix des Skills), puis `AI_SYSTEM/REGISTRE_DES_REGLES.md` (une règle, une valeur, une source). La liste détaillée ci-dessous reste la référence complète ; les protocoles qu'elle cite se chargent selon la tâche.
 
+## RÈGLE OBLIGATOIRE — R-VIRAL : création virale, jamais de simple texte sur fond simple
+
+S'applique à tous les agents IA et à toutes les vidéos, sauf demande explicite contraire du producteur. Les autres règles (polices, couleurs, voix, signature, portrait, CTA) restent applicables.
+
+### Avant de créer
+- Rechercher sur le web les tendances TikTok et Reels **du moment** pour le sujet : accroches, mouvements, transitions, rythme.
+- Noter dans le rapport les sources consultées, leur date et les techniques retenues. Sans accès au web, le dire ; ne jamais inventer une tendance.
+- S'inspirer des techniques, sans copier la vidéo, la marque ou la musique d'autrui.
+
+### Minimum exigé dans chaque vidéo
+1. Accroche visuelle et sonore dès la première seconde.
+2. Caméra vivante : zoom continu, coups de zoom et secousses sur les temps forts.
+3. Au moins 3 transitions différentes (glissé avec flou, traversée en zoom, flash, volet).
+4. Typographie cinétique (lettre par lettre ou mot par mot) et sous-titres synchronisés, mots clés en couleur d'accent.
+5. Une illustration animée propre à chaque idée (cartes, jauge, duel, scan, objets en perspective), jamais un texte seul.
+6. Fond animé avec profondeur (plusieurs plans).
+7. Un changement visuel environ toutes les 2 à 3 secondes, avec un son associé.
+8. Un moment « signature » mémorable, différent d'une vidéo à l'autre.
+
+### Refus de livraison
+Une vidéo faite de textes posés sur un fond uni ou un simple dégradé n'est **pas livrable**. Avant de livrer, l'agent contrôle les 8 points un par un, sur des images du fichier exporté, et signale ce qui n'a pas pu être vu en mouvement ou écouté. La lisibilité passe avant les effets. Ne jamais promettre qu'une vidéo deviendra virale.
+
 ## Démarrage obligatoire
+
+**Réactions du producteur (R-REACT, R-AVATAR).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : apparitions multiples et justifiées, storyboard des apparitions, avatar dans les appels à l’action. Seule une demande explicite pour la production concernée suspend cette règle.
 
 1. Lire `MASTER_MOTION_DESIGNER_PROMPT.md` : prompt général permanent à appliquer sans demander à l'utilisateur de le recopier.
 2. Lire `PROMPT_DEMARRAGE_UNIQUE.md`.

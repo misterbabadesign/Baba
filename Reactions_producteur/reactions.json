@@ -1,0 +1,142 @@
+{
+ "auteur": "Baba KONTAO dit Mister",
+ "avertissement": "Étiquettes d'expression proposées par l'assistant à partir de la planche ; le producteur peut les renommer.",
+ "reactions": [
+  {
+   "id": "01_sourire",
+   "expression": "Sourire naturel",
+   "quand_l_utiliser": "accueil, introduction, transition douce, début de vidéo",
+   "emotion": "neutre-positif",
+   "largeur": 317,
+   "hauteur": 349,
+   "source": "planche_reactions.png (cellule ligne/colonne selon l'ordre 01..12)",
+   "fichier_detoure": "01_sourire.png",
+   "fichier_rond": "rond/01_sourire.jpg"
+  },
+  {
+   "id": "02_explication",
+   "expression": "Explication, main ouverte",
+   "quand_l_utiliser": "explication d'un concept, présentation d'un point, « voici comment »",
+   "emotion": "pédagogique",
+   "largeur": 321,
+   "hauteur": 349,
+   "source": "planche_reactions.png (cellule ligne/colonne selon l'ordre 01..12)",
+   "fichier_detoure": "02_explication.png",
+   "fichier_rond": "rond/02_explication.jpg"
+  },
+  {
+   "id": "03_etonnement",
+   "expression": "Étonnement, mains sur la tête",
+   "quand_l_utiliser": "révélation inattendue, chiffre ou fait impressionnant, « incroyable », surprise forte",
+   "emotion": "surprise",
+   "largeur": 338,
+   "hauteur": 350,
+   "source": "planche_reactions.png (cellule ligne/colonne selon l'ordre 01..12)",
+   "fichier_detoure": "03_etonnement.png",
+   "fichier_rond": "rond/03_etonnement.jpg"
+  },
+  {
+   "id": "04_reflexion",
+   "expression": "Réflexion, main au menton",
+   "quand_l_utiliser": "explication complexe, question à méditer, comparaison, hésitation entre options",
+   "emotion": "réflexion",
+   "largeur": 295,
+   "hauteur": 350,
+   "source": "planche_reactions.png (cellule ligne/colonne selon l'ordre 01..12)",
+   "fichier_detoure": "04_reflexion.png",
+   "fichier_rond": "rond/04_reflexion.jpg"
+  },
+  {
+   "id": "05_approbation",
+   "expression": "Approbation, pouce discret",
+   "quand_l_utiliser": "étape validée, bon choix, confirmation tranquille",
+   "emotion": "satisfaction légère",
+   "largeur": 314,
+   "hauteur": 349,
+   "source": "planche_reactions.png (cellule ligne/colonne selon l'ordre 01..12)",
+   "fichier_detoure": "05_approbation.png",
+   "fichier_rond": "rond/05_approbation.jpg"
+  },
+  {
+   "id": "06_pointer_vers_toi",
+   "expression": "Je te désigne",
+   "quand_l_utiliser": "adresse directe au spectateur, appel à l'action, « toi », abonnement, partage",
+   "emotion": "interpellation",
+   "largeur": 328,
+   "hauteur": 349,
+   "source": "planche_reactions.png (cellule ligne/colonne selon l'ordre 01..12)",
+   "fichier_detoure": "06_pointer_vers_toi.png",
+   "fichier_rond": "rond/06_pointer_vers_toi.jpg"
+  },
+  {
+   "id": "07_amusement",
+   "expression": "Amusement, clin d'œil",
+   "quand_l_utiliser": "remarque légère, astuce malicieuse, humour, « petit secret »",
+   "emotion": "complicité",
+   "largeur": 295,
+   "hauteur": 349,
+   "source": "planche_reactions.png (cellule ligne/colonne selon l'ordre 01..12)",
+   "fichier_detoure": "07_amusement.png",
+   "fichier_rond": "rond/07_amusement.jpg"
+  },
+  {
+   "id": "08_interrogation",
+   "expression": "Interrogation, main ouverte, sourcil",
+   "quand_l_utiliser": "question importante posée au spectateur, objection, « et alors ? », problème exposé",
+   "emotion": "interrogation",
+   "largeur": 332,
+   "hauteur": 349,
+   "source": "planche_reactions.png (cellule ligne/colonne selon l'ordre 01..12)",
+   "fichier_detoure": "08_interrogation.png",
+   "fichier_rond": "rond/08_interrogation.jpg"
+  },
+  {
+   "id": "09_perplexite",
+   "expression": "Perplexité, se gratte la tête",
+   "quand_l_utiliser": "erreur, incohérence, problème qui revient, « ça ne marche pas »",
+   "emotion": "doute",
+   "largeur": 345,
+   "hauteur": 349,
+   "source": "planche_reactions.png (cellule ligne/colonne selon l'ordre 01..12)",
+   "fichier_detoure": "09_perplexite.png",
+   "fichier_rond": "rond/09_perplexite.jpg"
+  },
+  {
+   "id": "10_confiance",
+   "expression": "Confiance, mains en pyramide",
+   "quand_l_utiliser": "conclusion solide, méthode maîtrisée, expertise, « gardez les commandes »",
+   "emotion": "assurance",
+   "largeur": 341,
+   "hauteur": 349,
+   "source": "planche_reactions.png (cellule ligne/colonne selon l'ordre 01..12)",
+   "fichier_detoure": "10_confiance.png",
+   "fichier_rond": "rond/10_confiance.jpg"
+  },
+  {
+   "id": "11_desapprobation",
+   "expression": "Désapprobation, main de refus",
+   "quand_l_utiliser": "mauvaise pratique à éviter, mythe à corriger, « non », « stop »",
+   "emotion": "désapprobation",
+   "largeur": 337,
+   "hauteur": 349,
+   "source": "planche_reactions.png (cellule ligne/colonne selon l'ordre 01..12)",
+   "fichier_detoure": "11_desapprobation.png",
+   "fichier_rond": "rond/11_desapprobation.jpg"
+  },
+  {
+   "id": "12_satisfaction",
+   "expression": "Satisfaction, pouce levé",
+   "quand_l_utiliser": "bonne nouvelle, résultat réussi, conclusion positive, « parfait »",
+   "emotion": "satisfaction forte",
+   "largeur": 346,
+   "hauteur": 349,
+   "source": "planche_reactions.png (cellule ligne/colonne selon l'ordre 01..12)",
+   "fichier_detoure": "12_satisfaction.png",
+   "fichier_rond": "rond/12_satisfaction.jpg"
+  }
+ ],
+ "modes": {
+  "rond": "DÉFAUT. Cellule carrée d'origine (fond gris clair de la planche) recadrée dans un cercle, anneau orange partiel, comme les exemples validés par le producteur (en bas à gauche, sans masquer le contenu). Ne pas recadrer plus serré que le cercle inscrit.",
+  "detoure": "Option : PNG détouré (fond transparent), pour une grande apparition sans cadre quand l'espace libre le permet. Détourage automatique par GrabCut : montres argentées et éclats blancs des manches partiellement perdus, à signaler."
+ }
+}

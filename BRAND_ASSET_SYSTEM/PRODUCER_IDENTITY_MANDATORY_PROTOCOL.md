@@ -20,6 +20,8 @@ Les noms de dossiers sont des emplacements de référence, pas la preuve que les
 
 ## 3. Intégration obligatoire du portrait
 
+**Réactions du producteur (R-REACT, R-AVATAR).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : apparitions multiples et justifiées, storyboard des apparitions, avatar dans les appels à l’action. Seule une demande explicite pour la production concernée suspend cette règle.
+
 - Sélectionner une photo réelle et validée du producteur ; ne jamais substituer une personne générée ou une image générique.
 - Prévoir au minimum une apparition visible et intentionnelle du portrait dans la vidéo, intégrée à la direction artistique et au récit.
 - Selon la durée et le concept, privilégier une apparition progressive, un détourage propre, une composition 2.5D/parallaxe, un portrait animé avec mouvements de caméra simulés ou une présence récurrente discrète.
