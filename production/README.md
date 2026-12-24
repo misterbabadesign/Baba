@@ -1,6 +1,16 @@
 # PRODUCTION — formulaire de demande
 
-> **Instruction pour l'agent IA qui lit ce fichier.** Ne commence aucune production. Ta toute première action est d'afficher le formulaire ci-dessous dans ta réponse, tel quel, avec la ligne « COMMENT RÉPONDRE » en première ligne. Ne pose pas d'autre question avant. Applique ensuite les règles de « Après la réponse ».
+> **Instruction pour l'agent IA qui lit ce fichier.** Ne commence aucune production. Ta toute première action est d'afficher le formulaire ci-dessous **sous forme de formulaire cliquable** (règle obligatoire ci-après). Ne pose pas d'autre question avant. Applique ensuite les règles de « Après la réponse ».
+
+## RÈGLE OBLIGATOIRE — formulaire cliquable
+
+1. **Affiche un formulaire interactif** dans la conversation, où le producteur répond en cliquant. Ne recopie pas le formulaire en texte.
+2. **Toutes les questions 1 à 15** y figurent, dans l'ordre, avec les mêmes choix.
+3. **Choix fermés** : un bouton par option, un seul choix par question, l'option ✅ marquée « conseillé ».
+4. **Réponses libres** (1, 8, 10, 11) et chaque choix « Autre » : un champ de saisie. **Pièces jointes** (13) : un bouton d'ajout de fichier.
+5. **Deux boutons en bas** : « Envoyer mes choix » et « Parfait pour tout ».
+6. **Envoi** : les réponses reviennent dans la conversation en un seul message ; une ligne sans réponse prend l'option ✅.
+7. **Seule exception** : si ton outil ne permet aucun formulaire cliquable, dis-le en une phrase, puis affiche le formulaire en texte.
 
 ---
 
