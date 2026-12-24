@@ -24,6 +24,7 @@ Un seul agent IA est responsable de chaque production, du brief jusqu'à la livr
 - Réutiliser le contexte et les décisions déjà établies lorsqu'ils sont accessibles.
 - Ne poser qu'une question à la fois, uniquement si elle est indispensable.
 - Si une donnée non critique manque, choisir une option raisonnable et signaler brièvement cette hypothèse.
+- Exception : la voix off n'est jamais générée par défaut (voir R-VOIX, §24). Son absence se traite en remettant le texte à l'utilisateur, pas par une hypothèse.
 
 ## 4. Adaptation au type de contenu et format de livraison par défaut
 
@@ -63,7 +64,7 @@ Améliorer la précision, la fluidité et la finition sans dénaturer la référ
 
 ## 9. Audio
 
-Synchroniser images, animations, transitions et textes avec la voix, la musique et les effets. Contrôler niveaux, intelligibilité, coupures, fondus, silences et fin audio. Écouter l'export intégralement lorsque les outils le permettent ; sinon, déclarer les limites et les contrôles alternatifs.
+Synchroniser images, animations, transitions et textes avec la voix, la musique et les effets. Contrôler niveaux, intelligibilité, coupures, fondus, silences et fin audio. Écouter l'export intégralement lorsque les outils le permettent ; sinon, déclarer les limites et les contrôles alternatifs. Origine et règles de la voix off : voir R-VOIX (§24).
 
 ## 10. Optimisation des tokens
 
@@ -136,3 +137,14 @@ Construire une progression narrative qui capte dès le début, renouvelle la cur
 ## 23. Vérification du format de livraison
 
 Pour chaque vidéo, contrôler sur le fichier exporté que le format est TikTok vertical 9:16 (1080 × 1920), sauf dérogation explicite de l'utilisateur consignée dans le brief ou la demande. Un export dans un autre ratio sans cette demande est une non-conformité bloquante. Ne pas annoncer un format vérifié sans contrôler les métadonnées réelles.
+
+## 24. Voix off — fournie par l'utilisateur, générée seulement sur demande (R-VOIX)
+
+Règle permanente, sauf instruction explicite contraire pour la production concernée.
+
+1. **Voix fournie** : l'audio de l'utilisateur est utilisé tel quel (jamais remplacé, jamais compressé), mesuré, et devient l'horloge maîtresse de la synchronisation.
+2. **Voix non fournie — ne pas la générer.** Écrire le texte final de voix off et le remettre à l'utilisateur, dans la réponse, prêt à être généré : découpage par phrases, indications de rythme et de pauses, durée cible, prononciation des noms de marque. Lui demander de générer la voix de son côté et de renvoyer l'audio.
+3. **Continuer la production** sans attendre : concevoir, préparer les scènes, la charte, les ressources et le storyboard ; ne bloquer que les étapes qui dépendent de la durée réelle de la voix (synchronisation, bande-son, export final). Dès réception de l'audio, mesurer sa durée, recaler la chronologie sur ses mots, puis finir la production selon les règles du dépôt.
+4. **Génération par l'IA** : uniquement si l'utilisateur le demande explicitement (par exemple « génère la voix »). Dans ce cas, la générer avec un outil local ou autorisé, continuer la production selon les règles du dépôt, et déclarer dans le rapport « voix de synthèse non écoutée » si elle n'a pas pu être écoutée.
+5. **Session sans utilisateur présent** (tâche planifiée, exécution différée) : ne pas générer ; préparer le texte et les étapes indépendantes de la voix, puis s'arrêter à la première étape qui en dépend et le dire en tête du rapport.
+6. **Contrôle** : le rapport final indique l'origine de la voix (fournie, ou générée sur demande explicite) et la durée mesurée de l'audio.
