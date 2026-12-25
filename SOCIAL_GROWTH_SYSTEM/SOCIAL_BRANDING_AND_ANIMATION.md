@@ -13,7 +13,7 @@ Créer une signature CTA cohérente et reconnaissable, intégrée à la directio
 
 ## Rappel intermédiaire
 
-Privilégier un cartouche compact, une animation de coin d'écran, une ligne typographique ou une apparition synchronisée à une transition. Il doit être visible mais secondaire. Ne pas couvrir un visage, un produit, un sous-titre, une donnée ou une action essentielle.
+Même style obligatoire que l'écran final (R-CTAV, `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` §8) : un cartouche ou une ligne de texte seule ne suffit pas. Ne pas couvrir un visage, un produit, un sous-titre, une donnée ou une action essentielle.
 
 ## Écran final
 
@@ -27,7 +27,7 @@ Prévoir une composition de conclusion qui peut contenir :
 
 ## Variété maîtrisée
 
-Faire varier la technique selon la direction artistique : révélation typographique, tracé lumineux, particules, profondeur 2.5D, transition par formes, interface graphique ou composition minimaliste. Conserver la cohérence de marque, mais ne pas réutiliser exactement le même mouvement dans chaque vidéo.
+La variété porte sur le décor, les couleurs (R-ARC) et les transitions autour du CTA. L'animation du CTA reste celle de R-CTAV.
 
 ## Formats et accessibilité
 

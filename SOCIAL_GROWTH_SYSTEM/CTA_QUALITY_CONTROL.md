@@ -22,10 +22,12 @@
 - [ ] La durée annoncée inclut les CTA, sauf distinction explicite du temps de contenu.
 - [ ] Les CTA ont été contrôlés sur le fichier vidéo exporté, et pas uniquement dans le storyboard.
 - [ ] Toute désactivation résulte d'une demande explicite de l'utilisateur pour cette production.
+- [ ] Chaque CTA, rappels intermédiaires compris, suit le style R-CTAV (images vérifiées).
+- [ ] Aucun élément superposé, sous-titres sous les événements, téléphone entier, spectre tout en bas (R-PAGE) ; téléphones réels (R-TEL).
 
 ## Critères bloquants
 
-La livraison finale ne peut pas être déclarée conforme si l'une des deux demandes (s'abonner/suivre ou partager) manque, si l'écran final est absent, ou si les rappels requis pour une vidéo de plus de 30 secondes manquent, sauf désactivation explicite par l'utilisateur.
+La livraison finale ne peut pas être déclarée conforme si l'une des deux demandes (s'abonner/suivre ou partager) manque, si l'écran final est absent, ou si les rappels requis pour une vidéo de plus de 30 secondes manquent, sauf désactivation explicite par l'utilisateur. Un CTA qui ne suit pas R-CTAV ou des éléments superposés (R-PAGE) bloquent aussi la livraison.
 
 ## Rapport à fournir
 

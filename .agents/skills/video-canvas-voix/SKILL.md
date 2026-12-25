@@ -19,7 +19,7 @@ Python (Pillow, NumPy, SciPy), Node avec Playwright et Chromium, FFmpeg, police 
 
 ## 5. Méthode d'exécution
 1. Lire les règles (registre) et `AI_SYSTEM/MEMOIRE_EXPERIENCES.md`.
-2. Écrire les scènes dans `scenes.js` sur une chronologie provisoire (« temps animation »). Le contenu fourni est un exemple (sujet MCP) : le remplacer.
+2. Écrire les scènes dans `scenes.js` sur une chronologie provisoire (« temps animation »). Le contenu fourni est un exemple (sujet MCP) : le remplacer, sans supprimer les CTA. Lire d'abord `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` §8 (R-CTAV) et `AI_SYSTEM/DIRECTIVE_MISE_EN_PAGE_VIDEO.md` (R-PAGE, R-TEL), et adapter les positions de l'exemple.
 3. Copier `scripts/` sous un nouveau nom dans le dépôt de travail avant de modifier, pour garder l'exemple.
 4. Sans voix : livrer le HTML et le texte, puis attendre (R-VOIX). `build.py` exige un audio : pour ce premier HTML, lui donner un silence de la durée cible.
 5. Voix reçue : mesurer la durée et les pauses (`silencedetect`, −35 dB, 0,12 s). Dans `timeline.js`, remplir `K` (paires [temps voix, temps animation]) et `CAP` (phrases mesurées). Déplacer aussi `BURST` et le repère `11.3` du flash.
