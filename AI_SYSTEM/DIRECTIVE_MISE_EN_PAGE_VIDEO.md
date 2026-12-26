@@ -41,7 +41,7 @@ Extraire une image environ toutes les 1,5 s et à chaque CTA, puis les regarder 
 
 Demandé par le producteur le 2026-12-26. Exigence permanente et bloquante avant livraison.
 
-- Les textes, images, vidéos, portraits, spectre et tout autre élément ne se superposent jamais, y compris pendant les transitions une fois l'élément en place.
+- Les textes, images, vidéos, portraits, spectre et tout autre élément ne se superposent jamais.
 - L'écran n'est ni rempli ni surchargé : garder de l'espace libre.
 - Ne pas tout afficher à la fois : une idée principale par plan. Trop d'informations d'un coup décourage le spectateur.
 - Les apparitions et les disparitions sont aussi rapides que possible (repère : 0,3 s au plus), et un élément sort avant que le suivant prenne sa place. Le temps de lecture reste suffisant.
