@@ -36,3 +36,19 @@ Le style est celui de `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` §8, à lire
 ## 5. Contrôle avant livraison
 
 Extraire une image environ toutes les 1,5 s et à chaque CTA, puis les regarder : aucun chevauchement, téléphone entier, style du CTA présent. Noter les timecodes des CTA dans le rapport.
+
+## 6. Écran aéré, une information à la fois
+
+Demandé par le producteur le 2026-12-26. Exigence permanente et bloquante avant livraison.
+
+- Les textes, images, vidéos, portraits, spectre et tout autre élément ne se superposent jamais, y compris pendant les transitions une fois l'élément en place.
+- L'écran n'est ni rempli ni surchargé : garder de l'espace libre.
+- Ne pas tout afficher à la fois : une idée principale par plan. Trop d'informations d'un coup décourage le spectateur.
+- Les apparitions et les disparitions sont aussi rapides que possible (repère : 0,3 s au plus), et un élément sort avant que le suivant prenne sa place. Le temps de lecture reste suffisant.
+
+## 7. Spectre centré et réactions mobiles
+
+Demandé par le producteur le 2026-12-26.
+
+- Le spectre audio est toujours centré horizontalement (centre x = 540).
+- Les réactions changent de position d'une apparition à l'autre, dans un espace libre, jamais deux fois de suite au même endroit et sans couvrir un texte ou le spectre.
