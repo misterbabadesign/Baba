@@ -1,0 +1,17 @@
+{
+  "production": "E005 — Actualité cinéma : scène retirée",
+  "accroche": "Affiche plein cadre, titre « UNE SCÈNE A DISPARU », bande de pellicule qui traverse",
+  "accroches_envisagees": [
+    "Pellicule qui traverse sur « Une scène a disparu »",
+    "Titre du film qui se fissure en timeline",
+    "Reflet du pandal sur une bobine"
+  ],
+  "choix": "Première, recommandée par le dossier fourni",
+  "transitions": [
+    "glissé",
+    "iris",
+    "zoom avec fondu"
+  ],
+  "moment_signature": "Coupe de pellicule : le segment disparaît et les deux bords se raccordent",
+  "technique_nouvelle": "Affiche entière sur son propre fond flouté et coups de zoom rythmés"
+}

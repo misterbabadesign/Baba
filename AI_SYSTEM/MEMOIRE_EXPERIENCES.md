@@ -103,3 +103,11 @@ Une leçon n'est ajoutée ici que si elle s'appuie sur au moins une entrée du j
 - **Mesures vérifiées :** master : 1800 images, −14,4 LUFS, crête −1,7 dBFS, décalage voix 0,000 s, aucune image noire.
 - **Limites / non vérifié :** ni écoute ni visionnage continu ; instants des mots estimés ; non testé sur téléphone ; règles lues en partie.
 - **À retenir :** lancer le code du Skill `video-canvas-voix` au lieu de repartir de zéro ; vérifier la taille du fichier avant l'envoi.
+
+### Entrée 005 — 2026-12-26 — Claude (claude.ai) — Actualité cinéma verticale avec affiches fournies
+- **Contexte :** dossier de production (ZIP : storyboard, 6 illustrations), voix off de 45 s, puis affiches jointes ; canvas, Playwright, FFmpeg ; sortie 1080×1920, 30 i/s, 48,6 s.
+- **A bien fonctionné :** voix comme horloge (durée du dossier, 60 s, abandonnée) ; affiches entières sur fond flouté au lieu d'un recadrage ; affiches et images de combat tenues à l'écart des passages à sujet religieux ; coups de zoom réguliers pour passer R-MOUV.
+- **Pièges rencontrés :** transcription impossible (modèle bloqué par le réseau) ; rappel CTA d'abord sans « partagez » (ajouté) ; visuels de fans mêlés aux affiches fournies (écartés, repérés aux crédits) ; MP4 de 36 Mio refusé, limite 30 Mio (réencodé à 24 Mo).
+- **Mesures vérifiées :** 1458 images, −14,4 LUFS, crête −1,9 dBFS, décodage sans erreur ; `controle_mouvement.py --fin 9.3` : 0 blocage après correction (7 avant).
+- **Limites / non vérifié :** ni écoute ni visionnage continu ; sous-titres tirés du script et calés sur les pauses ; droits des affiches non vérifiés ; rappel CTA vers 35 s ; non testé sur téléphone.
+- **À retenir :** lancer le contrôle de mouvement avant le premier MP4 ; vérifier les crédits de chaque affiche fournie ; viser moins de 30 Mio dès l'export.
