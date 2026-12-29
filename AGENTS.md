@@ -104,6 +104,10 @@ Pour chaque production vidéo, lire BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATO
 30. La conformité finale est bloquée si le portrait réel validé, le logo officiel, les CTA ou les contrôles techniques obligatoires manquent. Aucune note globale ne peut masquer un échec bloquant.
 
 
+## RÈGLE OBLIGATOIRE — R-REEL, R-DRAP, R-PERM, R-ECLAT
+
+Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REALISME_ET_REACTIVITE.md` : ne rien inventer ; pays avec leur drapeau et entreprises avec leur logo officiel ; animation et son à chaque apparition et temps fort ; réactions partout et imprévisibles, sans superposition. Pour les vidéos, R-PERM l'emporte sur la clause « jamais systématiques » de R-IMMERS ci-dessous (D13).
+
 ## MOTION IMMERSION SYSTEM — règle permanente R-IMMERS
 
 31. Pour chaque production vidéo ou expérience interactive, lire et appliquer `MOTION_IMMERSION_SYSTEM/README.md` et `MOTION_IMMERSION_SYSTEM/MOTION_IMMERSION_MASTER_PROTOCOL.md`. Pour le son, charger aussi `MOTION_IMMERSION_SYSTEM/AUDIO_REACTION_ENGINE.md` et le Skill `sound-design-musique`. Pour toute interface réellement interactive, appliquer `INTERACTION_ANIMATION_PROTOCOL.md`. Avant livraison, passer `IMMERSION_QUALITY_GATE.md` et appliquer `ANTI_REPETITION_PROTOCOL.md` pour chaque nouvelle production.
