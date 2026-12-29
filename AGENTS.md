@@ -26,6 +26,10 @@ S'applique à tous les agents IA et à toutes les vidéos, sauf demande explicit
 ### Refus de livraison
 Une vidéo faite de textes posés sur un fond uni ou un simple dégradé n'est **pas livrable**. Avant de livrer, l'agent contrôle les 8 points un par un, sur des images du fichier exporté, et signale ce qui n'a pas pu être vu en mouvement ou écouté. La lisibilité passe avant les effets. Ne jamais promettre qu'une vidéo deviendra virale.
 
+## RÈGLE OBLIGATOIRE — R-TIRAGE et R-SIGNOTE
+
+Pour toute création libre, lire et appliquer `CREATIVE_ENGINE/TIRAGE_DE_CONTRAINTES.md` : tirage avant le storyboard, puis note du moment signature avant l'export final. La demande du producteur, la vidéo de référence et les règles du registre passent avant le tirage.
+
 ## Démarrage obligatoire
 
 **Réactions du producteur (R-REACT, R-AVATAR, R-ARC).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : le portrait apparaît plusieurs fois dans la vidéo : à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action (rappel intermédiaire comme CTA final). La couleur de l'arc s'adapte automatiquement à la palette et à l'ambiance de chaque vidéo, selon R-ARC. Seule une demande explicite pour la production concernée suspend les obligations de présence.

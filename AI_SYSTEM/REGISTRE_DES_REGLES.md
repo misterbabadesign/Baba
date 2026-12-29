@@ -60,6 +60,8 @@ Le niveau 1 de `REGLES_PERMANENTES` §1 (demande, brief, format demandé, réfé
 | R-DRAP | Pays représentés par leur drapeau, entreprises par leur logo officiel | `AI_SYSTEM/DIRECTIVE_REALISME_ET_REACTIVITE.md` | Images de la vidéo exportée |
 | R-PERM | Animation et son (bip, cloche, clic) à chaque apparition et temps fort (D13) | `AI_SYSTEM/DIRECTIVE_REALISME_ET_REACTIVITE.md` | Storyboard des sons et images |
 | R-ECLAT | Réactions du producteur partout sur l'écran, de façon imprévisible, sans superposition | `AI_SYSTEM/DIRECTIVE_REALISME_ET_REACTIVITE.md` | Images de la vidéo exportée |
+| R-TIRAGE | Création libre : tirer métaphore, style et transition avant le storyboard ; la demande, la référence et les autres règles passent avant | `CREATIVE_ENGINE/TIRAGE_DE_CONTRAINTES.md` | Tirage retenu ou écarté, avec raison, dans le rapport |
+| R-SIGNOTE | Moment signature noté de 1 à 5 avant l'export final ; sous 4, correction ou réserve signalée | `CREATIVE_ENGINE/TIRAGE_DE_CONTRAINTES.md` | Note dans le rapport |
 
 ## 3. Décisions de cohérence
 
@@ -78,6 +80,7 @@ Chaque décision résout une contradiction constatée à l'audit. Celles marqué
 - **D11 — Statut opérationnel F-013, F-014 et MRI** *(validée le 2026-12-24)*. Le propriétaire confirme explicitement que F-013, F-014 et MRI (F-015) sont validés et opérationnels. Le registre indique cette validation du propriétaire sans prétendre que des tests indépendants non consignés ont été réalisés.
 - **D12 — Apparitions multiples** *(demandée par le propriétaire le 2026-12-29)*. Le portrait apparaît plusieurs fois dans chaque vidéo : à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action. Remplace D10 pour la fréquence ; la couleur de l'arc (D9) et l'intégrité du logo sont inchangées.
 - **D13 — Réactivité permanente** *(demandée par le propriétaire les 2026-12-24 et 2026-12-29)*. Pour les vidéos, R-PERM l'emporte sur la clause de R-IMMERS selon laquelle les bips et clochettes ne sont pas systématiques : animation et son accompagnent chaque apparition et temps fort. Confort, lisibilité et intelligibilité de la voix restent prioritaires.
+- **D14 — Tirage et note du moment signature** *(demandée par le propriétaire le 2026-12-29)*. Ajout de R-TIRAGE et R-SIGNOTE.
 
 ## 4. Statuts des connaissances (R-STAT)
 
