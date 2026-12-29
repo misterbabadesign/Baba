@@ -12,6 +12,8 @@
 6. **Envoi** : les réponses reviennent dans la conversation en un seul message ; une ligne sans réponse prend l'option ✅.
 7. **Seule exception** : si ton outil ne permet aucun formulaire cliquable, dis-le en une phrase, puis affiche le formulaire en texte.
 
+**Lecture obligatoire avant de produire :** `AGENTS.md`, `AI_SYSTEM/REGISTRE_DES_REGLES.md` et `AI_SYSTEM/DIRECTIVE_REALISME_ET_REACTIVITE.md`. Après la réponse au formulaire, citer les fichiers réellement lus ; signaler tout fichier inaccessible.
+
 **Qualité obligatoire (R-VIRAL, dans `AGENTS.md`) :** recherche des tendances avant de créer ; caméra, transitions, typographie cinétique et illustrations animées. Jamais de simple texte sur fond simple.
 
 ---
