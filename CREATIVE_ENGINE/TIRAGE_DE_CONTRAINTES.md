@@ -1,6 +1,6 @@
 # Tirage de contraintes
 
-Statut : proposition, à valider par le propriétaire. La demande du producteur, une vidéo de référence et les règles du registre passent avant le tirage.
+Règles demandées par le propriétaire le 2026-12-29. **R-TIRAGE** : pour toute création libre, tirage avant le storyboard. **R-SIGNOTE** : note du moment signature avant l'export final. La demande du producteur, une vidéo de référence et les règles du registre passent avant le tirage.
 
 ## Lancer le tirage
 

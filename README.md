@@ -8,7 +8,7 @@
 
 1. Donnez à votre agent ce lien : `https://github.com/misterbabadesign/Baba`
 2. Décrivez votre vidéo en une phrase et joignez vos fichiers.
-3. L'agent commence par [`AGENTS.md`](AGENTS.md) et vous confirme ce qu'il a réellement lu.
+3. L'agent commence par [`AGENTS.md`](AGENTS.md), applique pour toute création libre le [tirage de contraintes](CREATIVE_ENGINE/TIRAGE_DE_CONTRAINTES.md) et confirme ce qu'il a réellement lu.
 
 Pour un formulaire guidé : [`production/`](production/README.md). Un lien ne force pas un agent à lire le dépôt : s'il n'y a pas accès, il doit le dire.
 
@@ -18,8 +18,8 @@ Pour un formulaire guidé : [`production/`](production/README.md). Un lien ne fo
 
 ## Créer sans se répéter
 
-- [Tirage de contraintes](CREATIVE_ENGINE/TIRAGE_DE_CONTRAINTES.md) : métaphore, style et transition tirés au sort.
-- [Trois directions et note du moment signature](CREATIVE_ENGINE/TIRAGE_DE_CONTRAINTES.md#trois-pistes-puis-une-note)
+- [Tirage de contraintes](CREATIVE_ENGINE/TIRAGE_DE_CONTRAINTES.md) : métaphore, style et transition tirés au sort (R-TIRAGE).
+- [Trois directions et note du moment signature](CREATIVE_ENGINE/TIRAGE_DE_CONTRAINTES.md#trois-pistes-puis-une-note) (R-SIGNOTE).
 - [Fiches créatives](AI_SYSTEM/fiches_creatives/README.md) : la mémoire anti-répétition.
 
 ## Aller plus loin
