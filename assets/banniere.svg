@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Mister Design Motion Lab">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #fff; }
+    .a { animation: m 6s ease-in-out infinite alternate; }
+    .b { animation: m 4s ease-in-out infinite alternate-reverse; }
+    @keyframes m { from { transform: translateX(-60px); } to { transform: translateX(60px); } }
+    @media (prefers-reduced-motion: reduce) { .a, .b { animation: none; } }
+  </style>
+  <rect width="1200" height="300" fill="#14121f"/>
+  <circle class="a" cx="170" cy="70" r="110" fill="#7b5cff" opacity="0.55"/>
+  <circle class="b" cx="1040" cy="230" r="140" fill="#ff4f87" opacity="0.45"/>
+  <text x="600" y="150" text-anchor="middle" font-size="68" font-weight="700">Mister Design Motion Lab</text>
+  <text x="600" y="205" text-anchor="middle" font-size="28">Une phrase. Un agent. Une vidéo.</text>
+</svg>
