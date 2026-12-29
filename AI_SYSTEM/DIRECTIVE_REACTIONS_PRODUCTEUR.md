@@ -2,7 +2,7 @@
 
 S'applique à toutes les productions vidéo, sauf demande explicite contraire pour une production particulière.
 
-## 1. Présence récurrente
+## 1. Présence du portrait
 Le portrait validé du producteur apparaît au moins une fois dans chaque vidéo et dans chaque CTA (rappel intermédiaire comme CTA final). En dehors des CTA, l'agent choisit librement les apparitions supplémentaires selon la narration, la composition, les émotions de la voix off et les temps forts. Le portrait peut ainsi devenir un fil conducteur, sans imposer un nombre mécanique d'apparitions.
 
 ## 2. Choix des expressions
@@ -31,7 +31,7 @@ Préserver le visage réel, les traits, la morphologie, la couleur de peau, les 
 - Entrée animée : le cercle apparaît, l'arc se dessine, puis le portrait monte.
 
 ## 5. Rythme
-Apparitions régulières du début à la fin, adaptées à la durée et au contenu, synchronisées avec la narration, sans répétition mécanique.
+En dehors des CTA, aucune fréquence ni régularité n'est imposée. Les apparitions supplémentaires choisies par l'agent sont adaptées à la durée et au contenu, synchronisées avec la narration, sans répétition mécanique.
 
 ## 6. Logo
 Élément indépendant du portrait : dessin, couleurs, proportions et orthographe intacts ; présent sur l'écran final.
