@@ -23,6 +23,8 @@ Confirmer au producteur uniquement les fichiers réellement ouverts (R-HON).
 
 **Obligatoire pour toute vidéo, avant le storyboard :** lire R-VIRAL (`AGENTS.md`), la dernière fiche de `AI_SYSTEM/fiches_creatives/` et `MODEL_LIBRARY/REUSABLE_TECHNIQUES/`. **Avant livraison :** `python3 QUALITY_SYSTEM/controle_mouvement.py video.mp4 AI_SYSTEM/fiches_creatives/NNN.json` (R-MOUV, R-VARIE).
 
+**Obligatoire aussi (R-REEL, R-DRAP, R-PERM, R-ECLAT) :** `AI_SYSTEM/DIRECTIVE_REALISME_ET_REACTIVITE.md`.
+
 ## 2. Choisir les Skills (procédure en 5 temps)
 
 1. Reformuler le brief en une phrase : objectif, public, plateforme, durée, ressources reçues.

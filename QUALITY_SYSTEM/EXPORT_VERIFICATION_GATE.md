@@ -4,6 +4,8 @@
 
 **Contrôle bloquant R-MOUV / R-VARIE :** `QUALITY_SYSTEM/controle_mouvement.py` doit sortir sans blocage sur le MP4 final, sauf exception explicite du producteur, citée dans le rapport.
 
+**Contrôle bloquant R-REEL / R-DRAP / R-PERM / R-ECLAT :** appliquer le contrôle de `AI_SYSTEM/DIRECTIVE_REALISME_ET_REACTIVITE.md`.
+
 ## Principe
 Un storyboard complet ou un projet de montage ne prouve pas que le fichier exporté est conforme. La validation porte sur le fichier final réellement livré.
 

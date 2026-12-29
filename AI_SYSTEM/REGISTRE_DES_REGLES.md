@@ -56,6 +56,10 @@ Le niveau 1 de `REGLES_PERMANENTES` §1 (demande, brief, format demandé, réfé
 | R-STAT | Statuts des connaissances : Découverte, Documentée, Testée, Validée (voir §4) | Ce registre | Statut présent sur chaque leçon de Skill |
 | R-PROD | Quand le producteur renvoie vers `production/` (ex. « lis misterbabadesign/Baba/production »), l'agent affiche d'abord le formulaire de ce dossier, avec options recommandées ✅ ; « parfait » = option recommandée ; puis il lance la production sans autre question | `production/README.md` | Récapitulatif des choix (dont ceux pris par défaut) dans la réponse |
 | R-IMMERS | Réactivité sensorielle maîtrisée : réponses visuelles/sonores pertinentes aux événements majeurs, son non systématique, silence autorisé, anti-répétition et accessibilité prioritaires, distinction simulation/interaction réelle | `MOTION_IMMERSION_SYSTEM/` | `IMMERSION_QUALITY_GATE.md` et rapport final |
+| R-REEL | Rien d'inventé : faits vérifiés et attribués, cartes et dessins réalistes | `AI_SYSTEM/DIRECTIVE_REALISME_ET_REACTIVITE.md` | Sources dans le rapport |
+| R-DRAP | Pays représentés par leur drapeau, entreprises par leur logo officiel | `AI_SYSTEM/DIRECTIVE_REALISME_ET_REACTIVITE.md` | Images de la vidéo exportée |
+| R-PERM | Animation et son (bip, cloche, clic) à chaque apparition et temps fort (D13) | `AI_SYSTEM/DIRECTIVE_REALISME_ET_REACTIVITE.md` | Storyboard des sons et images |
+| R-ECLAT | Réactions du producteur partout sur l'écran, de façon imprévisible, sans superposition | `AI_SYSTEM/DIRECTIVE_REALISME_ET_REACTIVITE.md` | Images de la vidéo exportée |
 
 ## 3. Décisions de cohérence
 
@@ -73,6 +77,7 @@ Chaque décision résout une contradiction constatée à l'audit. Celles marqué
 - **D10 — Présence du portrait** *(validée le 2026-12-24, remplacée par D12)*. Le portrait du producteur apparaît au moins une fois dans chaque vidéo et obligatoirement dans chaque CTA, y compris les rappels intermédiaires. L'agent choisit librement les apparitions supplémentaires selon la composition et la narration.
 - **D11 — Statut opérationnel F-013, F-014 et MRI** *(validée le 2026-12-24)*. Le propriétaire confirme explicitement que F-013, F-014 et MRI (F-015) sont validés et opérationnels. Le registre indique cette validation du propriétaire sans prétendre que des tests indépendants non consignés ont été réalisés.
 - **D12 — Apparitions multiples** *(demandée par le propriétaire le 2026-12-29)*. Le portrait apparaît plusieurs fois dans chaque vidéo : à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action. Remplace D10 pour la fréquence ; la couleur de l'arc (D9) et l'intégrité du logo sont inchangées.
+- **D13 — Réactivité permanente** *(demandée par le propriétaire les 2026-12-24 et 2026-12-29)*. Pour les vidéos, R-PERM l'emporte sur la clause de R-IMMERS selon laquelle les bips et clochettes ne sont pas systématiques : animation et son accompagnent chaque apparition et temps fort. Confort, lisibilité et intelligibilité de la voix restent prioritaires.
 
 ## 4. Statuts des connaissances (R-STAT)
 
