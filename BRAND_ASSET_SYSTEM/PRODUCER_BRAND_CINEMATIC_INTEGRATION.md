@@ -1,7 +1,7 @@
 # INTÉGRATION CINÉMATIQUE — PORTRAIT ET LOGO MISTER DESIGN
 
 ## Règle non négociable
-Chaque vidéo livrée doit contenir les deux ressources personnelles validées : le portrait réel du producteur et le logo officiel Mister Design. Le portrait apparaît visiblement au moins une fois ; le logo apparaît dans l'écran final de signature. Une présence secondaire du logo dans le récit ou l'ouverture est encouragée lorsqu'elle sert la composition. Seule une instruction explicite de l'utilisateur peut désactiver un élément pour la vidéo concernée.
+Chaque vidéo livrée doit contenir les deux ressources personnelles validées : le portrait réel du producteur et le logo officiel Mister Design. Le portrait apparaît visiblement plusieurs fois, à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action ; le logo apparaît dans l'écran final de signature. Une présence secondaire du logo dans le récit ou l'ouverture est encouragée lorsqu'elle sert la composition. Seule une instruction explicite de l'utilisateur peut désactiver un élément pour la vidéo concernée.
 
 Ce protocole complète PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md et ne remplace pas les règles de protection des fichiers personnels.
 

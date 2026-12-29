@@ -7,11 +7,11 @@ description: Planifier, mettre en scène et contrôler le portrait du producteur
 
 ## 1. Identité
 
-**Réactions du producteur (R-REACT, R-AVATAR, R-ARC).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : portrait au moins une fois dans la vidéo et dans chaque CTA, y compris les rappels intermédiaires ; apparitions supplémentaires choisies par l'agent selon la composition ; arc adaptatif selon R-ARC.
+**Réactions du producteur (R-REACT, R-AVATAR, R-ARC).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : portrait plusieurs fois dans la vidéo : à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action, y compris les rappels intermédiaires ; arc adaptatif selon R-ARC.
 Intégration de marque : portrait réel validé, logo officiel, signature textuelle, écran final et appels à l'action. Les valeurs normatives sont dans le registre (R-ID, R-CTA, R-SIG). Protocoles sources : `BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md`, `BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md`, `SOCIAL_GROWTH_SYSTEM/CTA_TIMING_AND_DURATION_RULES.md`, `SOCIAL_GROWTH_SYSTEM/CTA_QUALITY_CONTROL.md`. Ce Skill donne la méthode, pas les valeurs.
 
 ## 2. Objectif
-Que chaque vidéo contienne, visibles et fidèles dans le fichier exporté, le portrait au moins une fois et dans chaque CTA, le logo et les CTA, intégrés à la direction artistique plutôt que collés.
+Que chaque vidéo contienne, visibles et fidèles dans le fichier exporté, le portrait à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action, le logo et les CTA, intégrés à la direction artistique plutôt que collés.
 
 ## 3. Quand l'utiliser
 Au storyboard de toute vidéo, puis au contrôle final. Pour une analyse MRI qui ne produit que du Markdown, ne pas l'activer (AGENTS règle 25).
@@ -30,7 +30,7 @@ Inventaire réel des ressources : pièces jointes, espace de production, dossier
 8. **Contrôler l'export** : relever les timecodes réels du portrait, du logo et des CTA sur le fichier final et remplir le rapport de `CTA_QUALITY_CONTROL.md`.
 
 ## 6. Principes d'excellence
-Une apparition du portrait au moins une fois dans la vidéo et dans chaque CTA ; les apparitions supplémentaires sont choisies librement par l'agent et justifiées par le sujet. Le portrait et le logo ne masquent ni message, ni produit, ni texte important. Taille lisible sur mobile, zones de sécurité respectées, pas de filigrane permanent intrusif par défaut.
+Des apparitions multiples du portrait, à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action. Le portrait et le logo ne masquent ni message, ni produit, ni texte important. Taille lisible sur mobile, zones de sécurité respectées, pas de filigrane permanent intrusif par défaut.
 
 ## 7. Erreurs à éviter
 Mention dans le storyboard prise pour preuve de présence. Logo recoloré, étiré ou réécrit. Portrait généré ou parole inventée. Faux identifiants, liens, QR codes ou nombres d'abonnés. CTA ajouté après coup qui allonge la durée sans le signaler.

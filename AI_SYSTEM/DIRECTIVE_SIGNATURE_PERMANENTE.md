@@ -23,7 +23,7 @@ Repères indicatifs en 1080 × 1920 (version gauche) : cercle d'environ 145 px c
 La bande haute est réservée dès le storyboard : titres, sous-titres, barres d'étapes et graphiques se composent en dessous. La signature ne recouvre jamais un contenu.
 
 ## 6. Exception au filigrane
-Cette signature est la seule présence permanente autorisée du portrait. Les réactions (R-REACT) restent ponctuelles.
+Cette signature est la seule présence permanente autorisée du portrait. Les réactions (R-REACT) sont multiples mais non permanentes.
 
 ## 7. Contrôle
 Sur la vidéo exportée : images au début, au milieu et à la fin ; texte exact et lisible, visage non déformé, aucun chevauchement.

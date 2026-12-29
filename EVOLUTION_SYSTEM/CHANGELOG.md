@@ -1,6 +1,6 @@
-## 2026-12-29 — Présence du portrait : suppression des formulations contraires à R-REACT
+## 2026-12-29 — Apparitions multiples du portrait
 
-- Procédure de nouvelle production, Skill master et directive des réactions alignés sur la décision D10 : portrait au moins une fois dans la vidéo et dans chaque CTA, sans fréquence ni régularité imposée en dehors.
+- Décision D12 (remplace D10 pour la fréquence) : apparitions multiples du portrait, à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action. Protocoles, prompts, Skills et contrôles qualité alignés.
 - Statut : sur la branche `correction/presence-portrait`, non fusionné dans `main`.
 
 ## 2026-12-24 — Réconciliation globale des règles de l'identité producteur et validation des capacités

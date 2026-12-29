@@ -2,8 +2,8 @@
 
 S'applique à toutes les productions vidéo, sauf demande explicite contraire pour une production particulière.
 
-## 1. Présence du portrait
-Le portrait validé du producteur apparaît au moins une fois dans chaque vidéo et dans chaque CTA (rappel intermédiaire comme CTA final). En dehors des CTA, l'agent choisit librement les apparitions supplémentaires selon la narration, la composition, les émotions de la voix off et les temps forts. Le portrait peut ainsi devenir un fil conducteur, sans imposer un nombre mécanique d'apparitions.
+## 1. Apparitions multiples du portrait
+Le portrait validé du producteur apparaît plusieurs fois dans chaque vidéo : à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action (rappel intermédiaire comme CTA final). Une seule apparition ne suffit jamais. L'agent choisit l'expression, la position et l'animation selon la narration, la composition et les émotions de la voix off. Le portrait est le fil conducteur de la vidéo.
 
 ## 2. Choix des expressions
 La planche de références est la bibliothèque gestuelle officielle. Aucune réaction au hasard : chaque apparition a une justification narrative.
@@ -31,7 +31,7 @@ Préserver le visage réel, les traits, la morphologie, la couleur de peau, les 
 - Entrée animée : le cercle apparaît, l'arc se dessine, puis le portrait monte.
 
 ## 5. Rythme
-En dehors des CTA, aucune fréquence ni régularité n'est imposée. Les apparitions supplémentaires choisies par l'agent sont adaptées à la durée et au contenu, synchronisées avec la narration, sans répétition mécanique.
+Une apparition à chaque action, du début à la fin, synchronisée avec la narration. Varier l'expression, la position et l'entrée pour éviter la répétition mécanique.
 
 ## 6. Logo
 Élément indépendant du portrait : dessin, couleurs, proportions et orthographe intacts ; présent sur l'écran final.
@@ -40,7 +40,7 @@ En dehors des CTA, aucune fréquence ni régularité n'est imposée. Les apparit
 Pour chaque apparition : timecode, expression, image de référence, raison, position, taille, durée, transitions d'entrée et de sortie.
 
 ## 8. Avatar des appels à l'action (R-AVATAR)
-Dans chaque CTA social, sans exception (abonnement/suivi, partage, rappel intermédiaire et écran final) : photo réelle validée du producteur en profil, dans le même style que les apparitions (cercle clair, arc adaptatif selon R-ARC, tête qui dépasse), sans retouche. Le CTA ne peut pas être dépourvu du portrait. L'agent adapte sa taille et sa position pour préserver la lisibilité et le contenu essentiel.
+Dans chaque CTA social, sans exception (abonnement/suivi, partage, rappel intermédiaire et écran final) : photo réelle validée du producteur en profil, dans le même style que les apparitions (cercle clair, arc adaptatif selon R-ARC, tête qui dépasse), sans retouche. Le CTA ne peut pas être dépourvu du portrait, qui reste visible pendant chaque action de l'appel (J'aime, S'abonner, cloche, partage). L'agent adapte sa taille et sa position pour préserver la lisibilité et le contenu essentiel.
 
 Animation de l'appel à l'abonnement, d'après le modèle fourni par le producteur (non versionné) :
 

@@ -11,7 +11,7 @@ Un storyboard complet ou un projet de montage ne prouve pas que le fichier expor
 1. **Brief et narration :** objectif, message, public, structure, durée, accroche, progression et conclusion.
 2. **Direction artistique :** cohérence visuelle, originalité, hiérarchie, lisibilité, finitions et absence d'effets gratuits.
 3. **Mouvement :** fluidité, trajectoires, easing, continuité, caméra, transitions, absence de jitter et synchronisation.
-4. **Portrait producteur :** fichier réel validé, apparition visible, fidélité d'identité, cadrage propre et timecode confirmé.
+4. **Portrait producteur :** fichier réel validé, apparitions visibles à chaque action et à chaque appel, fidélité d'identité, cadrage propre et timecode confirmé.
 5. **Logo Mister Design :** fichier officiel validé, présence finale, proportions/couleurs/orthographe intactes, lisibilité et timecode confirmé.
 6. **CTA social :** abonnement/suivi sur Facebook et TikTok ET partage, écran final dédié, rappels requis au-delà de 30 secondes, sauf dérogation explicite.
 7. **Audio :** intelligibilité, niveaux, coupures, fondus, synchronisation, droits et fin audio.

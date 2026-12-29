@@ -20,10 +20,10 @@ Les noms de dossiers sont des emplacements de référence, pas la preuve que les
 
 ## 3. Intégration obligatoire du portrait
 
-**Réactions du producteur (R-REACT, R-AVATAR, R-ARC).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : portrait au moins une fois dans la vidéo et dans chaque CTA, y compris les rappels intermédiaires. L'agent choisit les apparitions supplémentaires selon la composition. La couleur de l'arc s'adapte à chaque production selon R-ARC. Seule une demande explicite pour la production concernée suspend ces obligations.
+**Réactions du producteur (R-REACT, R-AVATAR, R-ARC).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : portrait plusieurs fois dans la vidéo : à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action, y compris les rappels intermédiaires. La couleur de l'arc s'adapte à chaque production selon R-ARC. Seule une demande explicite pour la production concernée suspend ces obligations.
 
 - Sélectionner une photo réelle et validée du producteur ; ne jamais substituer une personne générée ou une image générique.
-- Prévoir au minimum une apparition visible et intentionnelle du portrait dans la vidéo, intégrée à la direction artistique et au récit.
+- Prévoir des apparitions multiples, visibles et intentionnelles du portrait, à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action, intégrées à la direction artistique et au récit.
 - Selon la durée et le concept, privilégier une apparition progressive, un détourage propre, une composition 2.5D/parallaxe, un portrait animé avec mouvements de caméra simulés ou une présence récurrente discrète.
 - Préserver l'identité, les traits, la morphologie et les signes distinctifs. Ne pas inventer de parole, de gestes ou d'expressions réalistes.
 - Ne pas forcer le portrait dans une scène où il nuirait à la compréhension ; concevoir une apparition de marque dédiée et élégante, mais ne pas l'omettre.

@@ -126,7 +126,7 @@ Ces règles précisent et rendent obligatoires les exigences du Social Growth Sy
 
 - Dans chaque vidéo, demander explicitement au public de s'abonner/suivre Mister Design sur Facebook et TikTok ET de partager la vidéo. Les deux demandes doivent figurer dans l'écran final dédié.
 - Pour toute vidéo de plus de 30 secondes, intégrer des rappels environ toutes les 30 secondes, décalés uniquement pour respecter les moments narratifs essentiels.
-- Utiliser obligatoirement le portrait réel validé du producteur au moins une fois dans chaque vidéo et le logo Mister Design dans l'écran final.
+- Utiliser obligatoirement le portrait réel validé du producteur à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action de chaque vidéo et le logo Mister Design dans l'écran final.
 - Inventorier les pièces jointes, l'espace de production privé, le dossier « Photo du producteur ou  tu peux proposer » et le dossier « Les Logos ». Ouvrir et vérifier les fichiers avant de les déclarer disponibles.
 - Si le portrait ou le logo est inaccessible, demander le fichier ou l'accès manquant et bloquer la validation finale. Ne jamais omettre silencieusement ces éléments, inventer un portrait ou recréer approximativement le logo.
 - Seule une demande explicite de l'utilisateur pour la vidéo concernée peut désactiver l'un de ces éléments.
@@ -149,7 +149,7 @@ Charger .agents/skills/motion-design-master/SKILL.md comme point d'entrée opér
 - BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md pour une intégration artistique du portrait et du logo adaptée à chaque projet ;
 - QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md pour le contrôle bloquant du fichier exporté.
 
-Le portrait réel validé doit apparaître visiblement au moins une fois et le logo officiel doit figurer dans l'écran final. L'agent peut prévoir d'autres apparitions du logo si elles servent le récit. Il ne doit pas répéter mécaniquement la même mise en scène d'une vidéo à l'autre. En l'absence d'un fichier validé, demander la ressource et bloquer la conformité finale. Ne jamais publier les fichiers personnels dans le dépôt public sans autorisation.
+Le portrait réel validé doit apparaître visiblement à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action, et le logo officiel doit figurer dans l'écran final. L'agent peut prévoir d'autres apparitions du logo si elles servent le récit. Il ne doit pas répéter mécaniquement la même mise en scène d'une vidéo à l'autre. En l'absence d'un fichier validé, demander la ressource et bloquer la conformité finale. Ne jamais publier les fichiers personnels dans le dépôt public sans autorisation.
 
 
 ## Format de livraison par défaut — obligatoire
