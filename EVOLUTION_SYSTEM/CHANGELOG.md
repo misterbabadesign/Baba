@@ -1,3 +1,8 @@
+## 2026-12-29 — Apparitions multiples du portrait
+
+- Décision D12 (remplace D10 pour la fréquence) : apparitions multiples du portrait, à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action. Protocoles, prompts, Skills et contrôles qualité alignés.
+- Statut : sur la branche `correction/presence-portrait`, non fusionné dans `main`.
+
 ## 2026-12-24 — Réconciliation globale des règles de l'identité producteur et validation des capacités
 
 - Remplacement de la couleur fixe de l'arc du portrait par une adaptation automatique à la palette, au sujet et à l'ambiance de chaque vidéo ; cohérence conservée entre les apparitions, les CTA et la signature d'une même production, sans recoloration du logo officiel.

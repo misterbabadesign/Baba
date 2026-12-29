@@ -25,7 +25,7 @@ Le portrait validé du producteur reste obligatoire dans la vidéo et dans chaqu
 - ne pas inventer de mouvements réalistes du visage, de parole ou de gestes qui n'ont pas été fournis ou explicitement demandés ;
 - éviter les déformations, le morphing facial et les retouches qui changent l'apparence de la personne.
 
-L'apparition peut être ponctuelle, récurrente ou constituer un fil conducteur, selon le brief et la durée. Elle ne doit pas détourner l'attention du message principal.
+Les apparitions sont multiples (à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action) et forment un fil conducteur. Elle ne doit pas détourner l'attention du message principal.
 
 ## 3. Logo et identité de marque
 
@@ -55,7 +55,7 @@ Avant animation, établir une mini-timeline indiquant :
 - relation avec la voix off, les titres et les temps forts musicaux ;
 - durée minimale de lisibilité de la signature finale.
 
-Le portrait apparaît au moins une fois dans la vidéo et dans chaque CTA, y compris les rappels intermédiaires. En dehors de ces présences obligatoires, l'agent choisit librement une progression narrative (indice visuel, présence pendant le développement ou plan dédié) selon le brief, sans placement mécanique.
+Le portrait apparaît plusieurs fois dans la vidéo : à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action, y compris les rappels intermédiaires. Entre ces présences obligatoires, l'agent choisit librement une progression narrative (indice visuel, présence pendant le développement ou plan dédié) selon le brief, sans placement mécanique.
 
 ## 6. Ratios et déclinaisons
 
@@ -100,4 +100,4 @@ Lorsque la finalité de la référence est de créer un guide réutilisable pour
 
 ## 11. Règle obligatoire pour le portrait et le logo du propriétaire
 
-Pour toute production vidéo, l'intégration du portrait validé du producteur et du logo Mister Design n'est pas facultative. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md : portrait visible au moins une fois, logo présent dans l'écran final, vérification des fichiers réellement accessibles et blocage de la validation finale si l'un des deux manque. Les indications précédentes relatives à l'utilisation « lorsque l'utilisateur le souhaite » concernent uniquement le traitement créatif d'une référence particulière ; elles ne désactivent pas cette règle permanente. Seule une demande explicite de l'utilisateur pour une vidéo précise peut autoriser une exception.
+Pour toute production vidéo, l'intégration du portrait validé du producteur et du logo Mister Design n'est pas facultative. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md : portrait visible à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action, logo présent dans l'écran final, vérification des fichiers réellement accessibles et blocage de la validation finale si l'un des deux manque. Les indications précédentes relatives à l'utilisation « lorsque l'utilisateur le souhaite » concernent uniquement le traitement créatif d'une référence particulière ; elles ne désactivent pas cette règle permanente. Seule une demande explicite de l'utilisateur pour une vidéo précise peut autoriser une exception.

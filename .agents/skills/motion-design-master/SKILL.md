@@ -78,7 +78,7 @@ Après chaque production : ajouter une entrée au journal (R-MEM), puis, si une 
 
 ## Portes bloquantes (texte d'origine conservé)
 
-**Réactions du producteur (R-REACT, R-AVATAR).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : apparitions multiples et justifiées, storyboard des apparitions, avatar dans les appels à l’action. Seule une demande explicite pour la production concernée suspend cette règle. La présence « au moins une fois » citée plus bas est un minimum, complété par R-REACT.
+**Réactions du producteur (R-REACT, R-AVATAR).** Pour chaque vidéo, lire et appliquer `AI_SYSTEM/DIRECTIVE_REACTIONS_PRODUCTEUR.md` avant le storyboard : apparitions multiples du portrait, à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action, chacune inscrite au storyboard. Seule une demande explicite pour la production concernée suspend cette règle.
 
 Cette section reprend le texte antérieur de ce fichier, sans changement de sens. Les valeurs de référence sont dans le registre (R-ID, R-CTA, R-FMT, R-HON).
 

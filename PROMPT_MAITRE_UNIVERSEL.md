@@ -16,7 +16,7 @@ Le prompt général permanent est désormais centralisé dans [`MASTER_MOTION_DE
 
 ## Références et identité du producteur
 
-Analyse les vidéos de référence pour en extraire le rythme, les mouvements, les transitions et le principe d'apparition du producteur. Le portrait réel validé du producteur et le logo officiel Mister Design sont obligatoires dans chaque vidéo, sauf exception explicite pour cette production. Planifie une apparition visible et artistiquement soignée du portrait, et le logo dans l'écran final. Adapte les traitements au sujet et au style sans déformer l'identité ni le logo. Si les ressources manquent, demande-les et bloque la conformité finale. Le nom et la fonction explicitement validés pour le projet priment sur la signature par défaut du dépôt pour cette seule production.
+Analyse les vidéos de référence pour en extraire le rythme, les mouvements, les transitions et le principe d'apparition du producteur. Le portrait réel validé du producteur et le logo officiel Mister Design sont obligatoires dans chaque vidéo, sauf exception explicite pour cette production. Planifie des apparitions multiples, visibles et artistiquement soignées du portrait, à chaque action (nouvelle idée, scène ou temps fort) et à chaque appel à l'action, et le logo dans l'écran final. Adapte les traitements au sujet et au style sans déformer l'identité ni le logo. Si les ressources manquent, demande-les et bloque la conformité finale. Le nom et la fonction explicitement validés pour le projet priment sur la signature par défaut du dépôt pour cette seule production.
 
 ## Social Growth System obligatoire
 
